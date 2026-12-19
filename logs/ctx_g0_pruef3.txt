@@ -1,0 +1,43 @@
+=== Pruefung G0-3: Query-Statistik und Query-Log
+=== 1./2. Query-Statistik einschalten
+vorher:                                 IDX_QUERY_STATS_ENABLED = NO
+ENABLE_QUERY_STATS: ok
+nach ENABLE_QUERY_STATS:                IDX_QUERY_STATS_ENABLED = YES
+ENABLE_QUERY_STATS zum zweiten Mal: ORA-20000: Oracle Text-Fehler: / DRG-50857: oracle error in ctx_output.enable_query_stats / ORA-20000: Oracle Text-Fehler: / DRG-52301: Query Stats ist schon für diesen Index aktiviert
+=== 3. Abfragen (erwartete Treffer: Faehre 27, Hafen 12, Leuchtturm 8, Sturm 1, Nichtda 0)
+Faehre                 5x   27 Treffer
+Hafen                  3x   12 Treffer
+Leuchtturm             2x    8 Treffer
+Sturm                  1x    1 Treffer
+Nichtda                2x    0 Treffer
+Haf%                   2x   12 Treffer
+Faehre AND Hafen       2x    8 Treffer
+=== 4. Geschaetzte Statistiken (INDEX_STATS stat_type)
+EST_FRAG_STATS          -- ORA-20000: Oracle Text-Fehler: /
+EST_FREQUENT_TOKENS     -- ORA-20000: Oracle Text-Fehler: /
+EST_TOKENS_TO_OPTIMIZE  -- ORA-20000: Oracle Text-Fehler: /
+EST_SLOWEST_QUERIES     -- ORA-20000: Oracle Text-Fehler: /
+=== 5. CTXSYS-Tabellen der Query-Statistik
+ctxsys.DR$FREQTOKS   -- ORA-00942: Tabelle oder View nicht vorhanden
+ctxsys.DR$SLOWQRYS   -- ORA-00942: Tabelle oder View nicht vorhanden
+Rechte auf die beiden Tabellen fuer CTX_DEMO/PUBLIC: 0
+am Ende:                                IDX_QUERY_STATS_ENABLED = YES
+Block 1 fertig.
+
+PL/SQL-Prozedur erfolgreich abgeschlossen.
+
+=== Query-Log (CTX_OUTPUT.START_QUERY_LOG, QUERY_LOG_SUMMARY)
+START_QUERY_LOG: ok
+LOGFILENAME: C:\ORACLE\DB21C\diag\rdbms\orcl\orcl\trace\orcl_ora_19804.trc
+Faehre                 3x   27 Treffer
+Nichtda                1x    0 Treffer
+END_QUERY_LOG: ok
+QUERY_LOG_SUMMARY ohne Treffer: 1 Zeilen
+1x  Nichtda
+QUERY_LOG_SUMMARY mit Treffer: 1 Zeilen
+3x  Faehre
+Trace-Datei der Sitzung (V$DIAG_INFO): C:\ORACLE\DB21C\diag\rdbms\orcl\orcl\trace\orcl_ora_19804.trc
+Pruefung 3 fertig.
+
+PL/SQL-Prozedur erfolgreich abgeschlossen.
+

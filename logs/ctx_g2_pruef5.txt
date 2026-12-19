@@ -1,0 +1,765 @@
+=== Pruefung G2-5: TOKEN_INFO, $K/$N, Token-Typen, Partitionen, Kosten
+=== 1. TOKEN_INFO auf CTXS_PRUEF_DB_IX, dazu $K und $N
+TOKEN_INFO CTXS_PRUEF_DB_IX "FAEHRE" Typ 0, XML: 60 ms, 8003 Zeichen
+Element CTXREPORT                         1
+Element TOKEN_DATA                        1
+Element TOKEN_DATA_DOCID                  31
+Element TOKEN_DATA_OCCURENCE              62
+Element TOKEN_DATA_ROW                    3
+Element TOKEN_INDEX                       1
+Element TOKEN_INDEX_INFO                  3
+Element TOKEN_INFO                        1
+Element TOKEN_STAT                        12
+Element TOKEN_STAT_AVG                    5
+Element TOKEN_STATISTICS                  1
+Element TOKEN_STAT_MAX                    5
+Element TOKEN_STAT_MIN                    5
+| <CTXREPORT>
+| <TOKEN_INFO>
+| <TOKEN_INDEX>
+| <TOKEN_INDEX_INFO NAME="index">"CTX_DEMO"."CTXS_PRUEF_DB_IX"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="base table">"CTX_DEMO"."CTXS_PRUEF_DB"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="$I table">"CTX_DEMO"."DR$CTXS_PRUEF_DB_IX$I"</TOKEN_INDEX_INFO>
+| </TOKEN_INDEX>
+| <TOKEN_DATA>
+| <TOKEN_DATA_ROW ROW_NO="1" I_TABLE_ROWID="AAAeNAAAMAABpPrAAf"
+| DOC_ID_COUNT="20" FIRST_DOCID="1" LAST_DOCID="20">
+| <TOKEN_DATA_DOCID DOCID="1" BASE_ROWID="---- DELETED -----"
+| BYTE="1" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="2" BASE_ROWID="---- DELETED -----"
+| BYTE="4" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="3" BASE_ROWID="---- DELETED -----"
+| BYTE="7" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="4" BASE_ROWID="---- DELETED -----"
+| BYTE="10" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="5" BASE_ROWID="AAAeM9AAMAABpPfAAE"
+| BYTE="13" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="6" BASE_ROWID="AAAeM9AAMAABpPfAAF"
+| BYTE="16" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="7" BASE_ROWID="AAAeM9AAMAABpPfAAG"
+| BYTE="19" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="8" BASE_ROWID="AAAeM9AAMAABpPfAAH"
+| BYTE="22" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="9" BASE_ROWID="AAAeM9AAMAABpPfAAI"
+| BYTE="25" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="10" BASE_ROWID="AAAeM9AAMAABpPfAAJ"
+| BYTE="28" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="11" BASE_ROWID="AAAeM9AAMAABpPfAAK"
+| BYTE="31" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="12" BASE_ROWID="AAAeM9AAMAABpPfAAL"
+| BYTE="34" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="13" BASE_ROWID="AAAeM9AAMAABpPfAAM"
+| BYTE="37" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="14" BASE_ROWID="AAAeM9AAMAABpPfAAN"
+| BYTE="40" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="15" BASE_ROWID="AAAeM9AAMAABpPfAAO"
+| BYTE="43" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="16" BASE_ROWID="AAAeM9AAMAABpPfAAP"
+| BYTE="46" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="17" BASE_ROWID="AAAeM9AAMAABpPfAAQ"
+| BYTE="49" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="18" BASE_ROWID="AAAeM9AAMAABpPfAAR"
+| BYTE="52" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="19" BASE_ROWID="AAAeM9AAMAABpPfAAS"
+| BYTE="55" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="20" BASE_ROWID="AAAeM9AAMAABpPfAAT"
+| BYTE="58" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| </TOKEN_DATA_ROW>
+| <TOKEN_DATA_ROW ROW_NO="2" I_TABLE_ROWID="AAAeNAAAMAABpPvAAL"
+| DOC_ID_COUNT="10" FIRST_DOCID="31" LAST_DOCID="40">
+| <TOKEN_DATA_DOCID DOCID="31" BASE_ROWID="AAAeM9AAMAABpPfAAe"
+| BYTE="1" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="32" BASE_ROWID="AAAeM9AAMAABpPfAAf"
+| BYTE="4" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="33" BASE_ROWID="AAAeM9AAMAABpPfAAg"
+| BYTE="7" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="34" BASE_ROWID="AAAeM9AAMAABpPfAAh"
+| BYTE="10" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="35" BASE_ROWID="AAAeM9AAMAABpPfAAi"
+| BYTE="13" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="36" BASE_ROWID="AAAeM9AAMAABpPfAAj"
+| BYTE="16" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="37" BASE_ROWID="AAAeM9AAMAABpPfAAk"
+| BYTE="19" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="3"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="38" BASE_ROWID="AAAeM9AAMAABpPfAAl"
+| BYTE="22" LENGTH="3" FREQ="1">
+| ... (2099 Zeichen mehr)
+TOKEN_INFO CTXS_PRUEF_DB_IX "FAEHRE" Typ 0, TEXT: 0 ms, 5579 Zeichen
+| ===========================================================================
+|                       TOKEN INFO FOR FAEHRE (0:TEXT)
+| ===========================================================================
+|
+| index:      "CTX_DEMO"."CTXS_PRUEF_DB_IX"
+| base table: "CTX_DEMO"."CTXS_PRUEF_DB"
+| $I table:   "CTX_DEMO"."DR$CTXS_PRUEF_DB_IX$I"
+|
+| ---------------------------------------------------------------------------
+|                     ROW 1 ($I ROWID AAAeNAAAMAABpPrAAf)
+| ---------------------------------------------------------------------------
+|   DOCID COUNT: 20          FIRST: 1           LAST: 20
+|
+|   DOCID: 1 (<<<< DELETED  >>>>)  BYTE: 1  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 2 (<<<< DELETED  >>>>)  BYTE: 4  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 3 (<<<< DELETED  >>>>)  BYTE: 7  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 4 (<<<< DELETED  >>>>)  BYTE: 10  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 5 (AAAeM9AAMAABpPfAAE)  BYTE: 13  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 6 (AAAeM9AAMAABpPfAAF)  BYTE: 16  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 7 (AAAeM9AAMAABpPfAAG)  BYTE: 19  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 8 (AAAeM9AAMAABpPfAAH)  BYTE: 22  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 9 (AAAeM9AAMAABpPfAAI)  BYTE: 25  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 10 (AAAeM9AAMAABpPfAAJ)  BYTE: 28  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 11 (AAAeM9AAMAABpPfAAK)  BYTE: 31  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 12 (AAAeM9AAMAABpPfAAL)  BYTE: 34  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 13 (AAAeM9AAMAABpPfAAM)  BYTE: 37  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 14 (AAAeM9AAMAABpPfAAN)  BYTE: 40  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 15 (AAAeM9AAMAABpPfAAO)  BYTE: 43  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 16 (AAAeM9AAMAABpPfAAP)  BYTE: 46  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 17 (AAAeM9AAMAABpPfAAQ)  BYTE: 49  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 18 (AAAeM9AAMAABpPfAAR)  BYTE: 52  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 19 (AAAeM9AAMAABpPfAAS)  BYTE: 55  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 20 (AAAeM9AAMAABpPfAAT)  BYTE: 58  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|
+| ---------------------------------------------------------------------------
+|                     ROW 2 ($I ROWID AAAeNAAAMAABpPvAAL)
+| ---------------------------------------------------------------------------
+|   DOCID COUNT: 10          FIRST: 31          LAST: 40
+|
+|   DOCID: 31 (AAAeM9AAMAABpPfAAe)  BYTE: 1  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 32 (AAAeM9AAMAABpPfAAf)  BYTE: 4  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 33 (AAAeM9AAMAABpPfAAg)  BYTE: 7  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 34 (AAAeM9AAMAABpPfAAh)  BYTE: 10  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 35 (AAAeM9AAMAABpPfAAi)  BYTE: 13  LENGTH: 3  FREQ: 1
+|     AT POSITIONS:  3
+|     OCCURRENCES PER ROW: 1
+|
+|   DOCID: 36 (AAAeM9AAMAABpPfAAj)  BYTE: 16  LENGTH: 3  FREQ: 1
+| ... (1849 Zeichen mehr)
+TOKEN_INFO CTXS_PRUEF_DB_IX "4" Typ 0, XML: 0 ms, 2219 Zeichen
+Element CTXREPORT                         1
+Element TOKEN_DATA                        1
+Element TOKEN_DATA_DOCID                  2
+Element TOKEN_DATA_OCCURENCE              4
+Element TOKEN_DATA_ROW                    2
+Element TOKEN_INDEX                       1
+Element TOKEN_INDEX_INFO                  3
+Element TOKEN_INFO                        1
+Element TOKEN_STAT                        12
+Element TOKEN_STAT_AVG                    5
+Element TOKEN_STATISTICS                  1
+Element TOKEN_STAT_MAX                    5
+Element TOKEN_STAT_MIN                    5
+| <CTXREPORT>
+| <TOKEN_INFO>
+| <TOKEN_INDEX>
+| <TOKEN_INDEX_INFO NAME="index">"CTX_DEMO"."CTXS_PRUEF_DB_IX"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="base table">"CTX_DEMO"."CTXS_PRUEF_DB"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="$I table">"CTX_DEMO"."DR$CTXS_PRUEF_DB_IX$I"</TOKEN_INDEX_INFO>
+| </TOKEN_INDEX>
+| <TOKEN_DATA>
+| <TOKEN_DATA_ROW ROW_NO="1" I_TABLE_ROWID="AAAeNAAAMAABpPrAAY"
+| DOC_ID_COUNT="1" FIRST_DOCID="4" LAST_DOCID="4">
+| <TOKEN_DATA_DOCID DOCID="4" BASE_ROWID="---- DELETED -----"
+| BYTE="1" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="2"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| </TOKEN_DATA_ROW>
+| <TOKEN_DATA_ROW ROW_NO="2" I_TABLE_ROWID="AAAeNAAAMAABpPvAAQ"
+| DOC_ID_COUNT="1" FIRST_DOCID="41" LAST_DOCID="41">
+| <TOKEN_DATA_DOCID DOCID="41" BASE_ROWID="AAAeM9AAMAABpPfAAD"
+| BYTE="1" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="2"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| </TOKEN_DATA_ROW>
+| </TOKEN_DATA>
+| <TOKEN_STATISTICS>
+| <TOKEN_STAT NAME="Total $I rows">2</TOKEN_STAT>
+| <TOKEN_STAT NAME="Total docids">2</TOKEN_STAT>
+| <TOKEN_STAT NAME="Total occurrences">2</TOKEN_STAT>
+| <TOKEN_STAT NAME="Total token_info size">6</TOKEN_STAT>
+| <TOKEN_STAT NAME="Total garbage size">3 (50.00%)</TOKEN_STAT>
+| <TOKEN_STAT NAME="Optimal $I rows">1</TOKEN_STAT>
+| <TOKEN_STAT NAME="Row fragmentation">50.00%</TOKEN_STAT>
+| <TOKEN_STAT NAME="Docids per $I row">
+| <TOKEN_STAT_MIN>1</TOKEN_STAT_MIN>
+| <TOKEN_STAT_MAX>1</TOKEN_STAT_MAX>
+| <TOKEN_STAT_AVG>1.00</TOKEN_STAT_AVG>
+| </TOKEN_STAT>
+| <TOKEN_STAT NAME="Bytes per $I row">
+| <TOKEN_STAT_MIN>3</TOKEN_STAT_MIN>
+| <TOKEN_STAT_MAX>3</TOKEN_STAT_MAX>
+| <TOKEN_STAT_AVG>3.00</TOKEN_STAT_AVG>
+| </TOKEN_STAT>
+| <TOKEN_STAT NAME="Occurrences per docid">
+| <TOKEN_STAT_MIN>1</TOKEN_STAT_MIN>
+| <TOKEN_STAT_MAX>1</TOKEN_STAT_MAX>
+| <TOKEN_STAT_AVG>1.00</TOKEN_STAT_AVG>
+| </TOKEN_STAT>
+| <TOKEN_STAT NAME="Bytes per docid">
+| <TOKEN_STAT_MIN>3</TOKEN_STAT_MIN>
+| <TOKEN_STAT_MAX>3</TOKEN_STAT_MAX>
+| <TOKEN_STAT_AVG>3.00</TOKEN_STAT_AVG>
+| </TOKEN_STAT>
+| <TOKEN_STAT NAME="Occ bytes per docid">
+| <TOKEN_STAT_MIN>1</TOKEN_STAT_MIN>
+| <TOKEN_STAT_MAX>1</TOKEN_STAT_MAX>
+| <TOKEN_STAT_AVG>1.00</TOKEN_STAT_AVG>
+| </TOKEN_STAT>
+| </TOKEN_STATISTICS>
+| </TOKEN_INFO>
+| ... (13 Zeichen mehr)
+TOKEN_INFO CTXS_PRUEF_DB_IX "faehre" Typ 0, XML: 20 ms, 8003 Zeichen
+Element CTXREPORT                         1
+Element TOKEN_DATA                        1
+Element TOKEN_DATA_DOCID                  31
+Element TOKEN_DATA_OCCURENCE              62
+Element TOKEN_DATA_ROW                    3
+Element TOKEN_INDEX                       1
+Element TOKEN_INDEX_INFO                  3
+Element TOKEN_INFO                        1
+Element TOKEN_STAT                        12
+Element TOKEN_STAT_AVG                    5
+Element TOKEN_STATISTICS                  1
+Element TOKEN_STAT_MAX                    5
+Element TOKEN_STAT_MIN                    5
+TOKEN_INFO CTXS_PRUEF_DB_IX "GIBTSNICHT" Typ 0, XML: 0 ms, 358 Zeichen
+Element CTXREPORT                         1
+Element TOKEN_DATA                        1
+Element TOKEN_INDEX                       1
+Element TOKEN_INDEX_INFO                  3
+Element TOKEN_INFO                        1
+| <CTXREPORT>
+| <TOKEN_INFO>
+| <TOKEN_INDEX>
+| <TOKEN_INDEX_INFO NAME="index">"CTX_DEMO"."CTXS_PRUEF_DB_IX"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="base table">"CTX_DEMO"."CTXS_PRUEF_DB"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="$I table">"CTX_DEMO"."DR$CTXS_PRUEF_DB_IX$I"</TOKEN_INDEX_INFO>
+| </TOKEN_INDEX>
+| <TOKEN_DATA>
+| </TOKEN_DATA>
+| </TOKEN_INFO>
+| </CTXREPORT>
+Spalten DR$CTXS_PRUEF_DB_IX$K: DOCID NUMBER, TEXTKEY ROWID
+Spalten DR$CTXS_PRUEF_DB_IX$N: NLT_DOCID NUMBER, NLT_MARK CHAR
+$K:
+| <?xml version="1.0"?>
+| <ROWSET>
+|  <ROW>
+|   <DOCID>5</DOCID>
+|   <TEXTKEY>AAAeM9AAMAABpPfAAE</TEXTKEY>
+|  </ROW>
+|  <ROW>
+|   <DOCID>6</DOCID>
+|   <TEXTKEY>AAAeM9AAMAABpPfAAF</TEXTKEY>
+|  </ROW>
+|  <ROW>
+|   <DOCID>7</DOCID>
+|   <TEXTKEY>AAAeM9AAMAABpPfAAG</TEXTKEY>
+|  </ROW>
+|  <ROW>
+|   <DOCID>8</DOCID>
+|   <TEXTKEY>AAAeM9AAMAABpPfAAH</TEXTKEY>
+|  </ROW>
+|  <ROW>
+|   <DOCID>9</DOCID>
+|   <TEXTKEY>AAAeM9AAMAABpPfAAI</TEXTKEY>
+|  </ROW>
+|  <ROW>
+|   <DOCID>10</DOCID>
+|   <TEXTKEY>AAAeM9AAMAABpPfAAJ</TEXTKEY>
+|  </ROW>
+|  <ROW>
+|   <DOCID>11</DOCID>
+|   <TEXTKEY>AAAeM9AAMAABpPfAAK</TEXTKEY>
+|  </ROW>
+|  <ROW>
+|   <DOCID>12</DOCID>
+|   <TEXTKEY>AAAeM9AAMAABpPfAAL</TEXTKEY>
+|  </ROW>
+| </ROWSET>
+$N:
+| <?xml version="1.0"?>
+| <ROWSET>
+|  <ROW>
+|   <NLT_DOCID>1</NLT_DOCID>
+|   <NLT_MARK>U</NLT_MARK>
+|  </ROW>
+|  <ROW>
+|   <NLT_DOCID>2</NLT_DOCID>
+|   <NLT_MARK>U</NLT_MARK>
+|  </ROW>
+|  <ROW>
+|   <NLT_DOCID>3</NLT_DOCID>
+|   <NLT_MARK>U</NLT_MARK>
+|  </ROW>
+|  <ROW>
+|   <NLT_DOCID>4</NLT_DOCID>
+|   <NLT_MARK>U</NLT_MARK>
+|  </ROW>
+| </ROWSET>
+Tabelle (ROWID und ID der ersten Dokumente):
+| <?xml version="1.0"?>
+| <ROWSET>
+|  <ROW>
+|   <RID>AAAeM9AAMAABpPfAAD</RID>
+|   <ID>4</ID>
+|  </ROW>
+|  <ROW>
+|   <RID>AAAeM9AAMAABpPfAAE</RID>
+|   <ID>5</ID>
+|  </ROW>
+|  <ROW>
+|   <RID>AAAeM9AAMAABpPfAAF</RID>
+|   <ID>6</ID>
+|  </ROW>
+| </ROWSET>
+=== 2. TOKEN_INFO auf CONTEXT2, CTXCAT, CTXRULE
+Spalten DR$NOTIZ_IX$I: TOKEN_TEXT VARCHAR2, TOKEN_TYPE NUMBER, TOKEN_FIRST NUMBER, TOKEN_LAST NUMBER, TOKEN_COUNT NUMBER, TOKEN_INFO BLOB
+TOKEN_INFO NOTIZ_IX "TONNE" Typ 0, XML: 10 ms, 2363 Zeichen
+Element CTXREPORT                         1
+Element TOKEN_DATA                        2
+Element TOKEN_DATA_DOCID                  3
+Element TOKEN_DATA_OCCURENCE              6
+Element TOKEN_DATA_ROW                    1
+Element TOKEN_INDEX                       1
+Element TOKEN_INDEX_INFO                  4
+Element TOKEN_INFO                        1
+Element TOKEN_STAT                        12
+Element TOKEN_STAT_AVG                    5
+Element TOKEN_STATISTICS                  1
+Element TOKEN_STAT_MAX                    5
+Element TOKEN_STAT_MIN                    5
+| <CTXREPORT>
+| <TOKEN_INFO>
+| <TOKEN_INDEX>
+| <TOKEN_INDEX_INFO NAME="index">"CTX_DEMO"."NOTIZ_IX"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="base table">"CTX_DEMO"."NOTIZ"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="$I table">"CTX_DEMO"."DR$NOTIZ_IX$I"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="$G table">"CTX_DEMO"."DR$NOTIZ_IX$G"</TOKEN_INDEX_INFO>
+| </TOKEN_INDEX>
+| <TOKEN_DATA>
+| <TOKEN_DATA_ROW ROW_NO="1" I_TABLE_ROWID="AAAdc2AAMAABnCvAA2"
+| DOC_ID_COUNT="3" FIRST_DOCID="1" LAST_DOCID="10">
+| <TOKEN_DATA_DOCID DOCID="1" BASE_ROWID="AAAdZIAAMAABl3vAAA"
+| BYTE="1" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="2"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="2" BASE_ROWID="AAAdZIAAMAABl3vAAB"
+| BYTE="4" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="2"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| </TOKEN_DATA_DOCID>
+| <TOKEN_DATA_DOCID DOCID="10" BASE_ROWID="AAAdZIAAMAABl3vAAJ"
+| BYTE="7" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="2"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| ... (1318 Zeichen mehr)
+Spalten DR$SCHIFF_JSON_IX$I: TOKEN_TEXT VARCHAR2, TOKEN_TYPE NUMBER, TOKEN_FIRST NUMBER, TOKEN_LAST NUMBER, TOKEN_COUNT NUMBER, TOKEN_INFO BLOB
+TOKEN_INFO SCHIFF_JSON_IX "DR$NOTNULL" Typ 101: ORA-20000: Oracle Text-Fehler: / DRG-12700: Seed-Wort muss ein einzelnes Wort sein /
+Spalten DR$SEEWETTER_CAT_IX$I: DR$TOKEN VARCHAR2, DR$TOKEN_TYPE NUMBER, DR$ROWID ROWID, DR$TOKEN_INFO RAW, AUSGABE DATE, GEBIET VARCHAR2, WINDSTAERKE NUMBER
+SEEWETTER_CAT_IX (CTXCAT): kein Token aus $I: ORA-00904: "TOKEN_TYPE": ungültige ID
+TOKEN_INFO SEEWETTER_CAT_IX "SEEWETTER" Typ 0: ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt
+Spalten DR$KLASSE_REGEL_IX$I: TOKEN_TEXT VARCHAR2, TOKEN_TYPE NUMBER, TOKEN_FIRST NUMBER, TOKEN_LAST NUMBER, TOKEN_COUNT NUMBER, TOKEN_INFO BLOB, TOKEN_EXTRA VARCHAR2
+TOKEN_INFO KLASSE_REGEL_IX "15" Typ 0: ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt
+Spalten DR$KLASSE_SVM_IX$I: FEATURE_TEXT VARCHAR2, FEATURE_TYPE NUMBER, FEATURE_ID NUMBER, FEATURE_SCORE NUMBER, FEATURE_FIRST NUMBER, FEATURE_LAST NUMBER, FEATURE_COUNT NUMBER, FEATURE_INFO BLOB
+KLASSE_SVM_IX (CTXRULE): kein Token aus $I: ORA-00904: "TOKEN_TYPE": ungültige ID
+TOKEN_INFO KLASSE_SVM_IX "SEEWETTER" Typ 0: ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt
+Spalten DR$WARNREGEL_IX$I: TOKEN_TEXT VARCHAR2, TOKEN_TYPE NUMBER, TOKEN_FIRST NUMBER, TOKEN_LAST NUMBER, TOKEN_COUNT NUMBER, TOKEN_INFO BLOB, TOKEN_EXTRA VARCHAR2
+TOKEN_INFO WARNREGEL_IX "NEBEL" Typ 0: ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt
+=== 3. Token-Typen in allen $I (mit Beispiel) und Sektionen
+DR$CTXS_PRUEF_DB_IX$I              Typ    0:     47 Tokens,     58 Zeilen, z. B. 1
+DR$CTXS_PRUEF_DB_RX$I              Typ    0:      4 Tokens,      4 Zeilen, z. B. FAEHRE
+DR$CTXS_PRUEF_SA_B_IX$I            Typ    0:    207 Tokens,    207 Zeilen, z. B. 120
+DR$CTXS_PRUEF_SA_IX$I              Typ    0:    210 Tokens,    210 Zeilen, z. B. !
+DR$DATEI_IX$I                      Typ    0:    282 Tokens,    282 Zeilen, z. B. 01
+DR$DATEI_IX$I                      Typ    2:     17 Tokens,     17 Zeilen, z. B. A
+DR$DATEI_IX$I                      Typ    4:     68 Tokens,     68 Zeilen, z. B. 00
+DR$DATEI_IX$I                      Typ    5:     14 Tokens,     14 Zeilen, z. B. A@NAME
+DR$DATEI_IX$I                      Typ    6:    730 Tokens,    730 Zeilen, z. B. 01.
+DR$DATEI_IX$I                      Typ    9:     91 Tokens,     91 Zeilen, z. B. ALPHABET
+DR$DATEI_IX$I                      Typ  604:    156 Tokens,    156 Zeilen, z. B. 128
+DR$DATEI_IX$I                      Typ  904:      2 Tokens,      2 Zeilen, z. B. LAB
+DR$DOKUMENT_IX$I                   Typ    0:    282 Tokens,    282 Zeilen, z. B. 01
+DR$DOKUMENT_IX$I                   Typ    2:     17 Tokens,     17 Zeilen, z. B. A
+DR$DOKUMENT_IX$I                   Typ    4:     68 Tokens,     68 Zeilen, z. B. 00
+DR$DOKUMENT_IX$I                   Typ    5:     14 Tokens,     14 Zeilen, z. B. A@NAME
+DR$DOKUMENT_IX$I                   Typ    6:    730 Tokens,    730 Zeilen, z. B. 01.
+DR$DOKUMENT_IX$I                   Typ    9:     91 Tokens,     91 Zeilen, z. B. ALPHABET
+DR$DOKUMENT_IX$I                   Typ  604:    156 Tokens,    156 Zeilen, z. B. 128
+DR$DOKUMENT_IX$I                   Typ  904:      2 Tokens,      2 Zeilen, z. B. LAB
+DR$FUNKSPRUCH_IX#0001$I            Typ    0:     48 Tokens,     48 Zeilen, z. B. ALBATROS
+DR$FUNKSPRUCH_IX#0001$I            Typ    6:    158 Tokens,    158 Zeilen, z. B. ALB
+DR$FUNKSPRUCH_IX#0001$I            Typ    9:     14 Tokens,     14 Zeilen, z. B. EIS
+DR$FUNKSPRUCH_IX#0002$I            Typ    0:     46 Tokens,     46 Zeilen, z. B. 4
+DR$FUNKSPRUCH_IX#0002$I            Typ    6:    145 Tokens,    145 Zeilen, z. B. ALB
+DR$FUNKSPRUCH_IX#0002$I            Typ    9:     12 Tokens,     12 Zeilen, z. B. FAHRT
+DR$FUNKSPRUCH_IX#0003$I            Typ    0:     56 Tokens,     56 Zeilen, z. B. ALBATROS
+DR$FUNKSPRUCH_IX#0003$I            Typ    6:    179 Tokens,    179 Zeilen, z. B. ALB
+DR$FUNKSPRUCH_IX#0003$I            Typ    9:      6 Tokens,      6 Zeilen, z. B. EIS
+DR$HANDBUCH_HTML_IX$I              Typ    0:    106 Tokens,    106 Zeilen, z. B. ACHTUNG
+DR$HANDBUCH_HTML_IX$I              Typ    2:      3 Tokens,      3 Zeilen, z. B. HINWEIS
+DR$HANDBUCH_HTML_IX$I              Typ    6:    326 Tokens,    326 Zeilen, z. B. ACH
+DR$HANDBUCH_HTML_IX$I              Typ    9:     33 Tokens,     33 Zeilen, z. B. AUSTER
+DR$HANDBUCH_XML_IX$I               Typ    0:     82 Tokens,     82 Zeilen, z. B. AB
+DR$HANDBUCH_XML_IX$I               Typ    4:     11 Tokens,     11 Zeilen, z. B. BÜSUM
+DR$HANDBUCH_XML_IX$I               Typ    6:    248 Tokens,    248 Zeilen, z. B. AUS
+DR$HANDBUCH_XML_IX$I               Typ    7:      7 Tokens,      7 Zeilen, z. B. ansteuerung
+DR$HANDBUCH_XML_IX$I               Typ    8:      4 Tokens,      4 Zeilen, z. B. @art
+DR$HANDBUCH_XML_IX$I               Typ    9:     36 Tokens,     36 Zeilen, z. B. AUßEN
+DR$HANDBUCH_XML_IX$I               Typ  604:     34 Tokens,     34 Zeilen, z. B. BÜS
+DR$HANDBUCH_XML_IX$I               Typ  904:      2 Tokens,      2 Zeilen, z. B. HAFEN
+DR$KLASSE_REGEL_IX$I               Typ    0:     56 Tokens,     56 Zeilen, z. B. 15
+DR$LEUCHTTURM_IX$I                 Typ    0:    162 Tokens,    162 Zeilen, z. B. 10
+DR$LEUCHTTURM_IX$I                 Typ    2:      3 Tokens,      3 Zeilen, z. B. KENNUNG
+DR$LEUCHTTURM_IX$I                 Typ    6:    432 Tokens,    432 Zeilen, z. B. 182
+DR$LEUCHTTURM_IX$I                 Typ    9:     50 Tokens,     50 Zeilen, z. B. BACK
+DR$LEUCHTTURM_IX$I                 Typ  101:      1 Tokens,      1 Zeilen, z. B. DR$NOTNULL
+DR$LEUCHTTURM_IX$I                 Typ  102:      1 Tokens,      1 Zeilen, z. B. DR$NOTNULL
+DR$LEUCHTTURM_IX$I                 Typ  103:      1 Tokens,      1 Zeilen, z. B. DR$NOTNULL
+DR$LOGBUCH_IX$I                    Typ    0:    142 Tokens,    142 Zeilen, z. B. 00
+DR$LOGBUCH_IX$I                    Typ    6:    355 Tokens,    355 Zeilen, z. B. 02.
+DR$LOGBUCH_IX$I                    Typ    9:     26 Tokens,     26 Zeilen, z. B. BACK
+DR$MELDUNG_IX$I                    Typ    0:    692 Tokens,    692 Zeilen, z. B. 007
+DR$MELDUNG_IX$I                    Typ    6:   1590 Tokens,   1590 Zeilen, z. B. 007
+DR$MELDUNG_IX$I                    Typ    9:    180 Tokens,    180 Zeilen, z. B. AAL
+DR$NOTIZ_IX$I                      Typ    0:     64 Tokens,     64 Zeilen, z. B. ABSTAND
+DR$ORT_DOSSIER_IX$I                Typ    0:    755 Tokens,    755 Zeilen, z. B. 10
+DR$ORT_DOSSIER_IX$I                Typ    6:   1795 Tokens,   1795 Zeilen, z. B. 136
+DR$ORT_DOSSIER_IX$I                Typ    9:    145 Tokens,    145 Zeilen, z. B. AUSFLUG
+DR$ORT_TEXT_IX$I                   Typ    0:    453 Tokens,    453 Zeilen, z. B. 1362
+DR$ORT_TEXT_IX$I                   Typ    6:   1173 Tokens,   1173 Zeilen, z. B. 136
+DR$ORT_TEXT_IX$I                   Typ    9:    108 Tokens,    108 Zeilen, z. B. AUSFLUG
+DR$SAGE_IX$I                       Typ    0:    278 Tokens,    278 Zeilen, z. B. 1362
+DR$SAGE_IX$I                       Typ    9:     27 Tokens,     27 Zeilen, z. B. BANK
+DR$SCHIFF_JSON_IX$I                Typ    0:    128 Tokens,    128 Zeilen, z. B. 0
+DR$SCHIFF_JSON_IX$I                Typ    7:      8 Tokens,      8 Zeilen, z. B. anzahl
+DR$SCHIFF_JSON_IX$I                Typ  101:      1 Tokens,      1 Zeilen, z. B. DR$NOTNULL
+DR$SCHIFF_JSON_IX$I                Typ  102:      1 Tokens,      1 Zeilen, z. B. DR$NULL
+DR$SCHIFF_JSON_IX$I                Typ  103:      1 Tokens,      1 Zeilen, z. B. DR$NULL
+DR$WARNREGEL_IX$I                  Typ    0:     13 Tokens,     14 Zeilen, z. B. BÖEN
+Spalten CTX_USER_SECTIONS: SEC_SECTION_GROUP VARCHAR2, SEC_TYPE VARCHAR2, SEC_ID NUMBER, SEC_NAME VARCHAR2, SEC_TAG VARCHAR2, SEC_VISIBLE CHAR, SEC_DATATYPE VARCHAR2
+CD_ENTITAETEN_DE: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+CD_ENTITAETEN_EN: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+CD_POLICY_DE: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+CD_POLICY_EN: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+CTXS_PRUEF_DB_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+CTXS_PRUEF_DB_RX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+CTXS_PRUEF_SA_B_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+CTXS_PRUEF_SA_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+DATEI_IX: Section Group AUTO_SECTION_GROUP
+(keine Zeilen)
+DOKUMENT_IX: Section Group AUTO_SECTION_GROUP
+(keine Zeilen)
+FUNKSPRUCH_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+HANDBUCH_HTML_IX: Section Group HTML_SECTION_GROUP
+(keine Zeilen)
+HANDBUCH_XML_IX: Section Group PATH_SECTION_GROUP
+(keine Zeilen)
+KLASSE_REGEL_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+KLASSE_SVM_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+LEUCHTTURM_IX: Section Group BASIC_SECTION_GROUP
+(keine Zeilen)
+LOGBUCH_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+MELDUNG_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+NOTIZ_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+ORT_DOSSIER_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+ORT_TEXT_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+SAGE_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+SCHIFF_JSON_IX: Section Group PATH_SECTION_GROUP
+(keine Zeilen)
+SEEWETTER_CAT_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+WARNREGEL_IX: Section Group NULL_SECTION_GROUP
+(keine Zeilen)
+=== 4. Partitionierter Index
+Spalten CTX_USER_INDEX_PARTITIONS: IXP_ID NUMBER, IXP_INDEX_NAME VARCHAR2, IXP_INDEX_PARTITION_NAME VARCHAR2, IXP_TABLE_OWNER VARCHAR2, IXP_TABLE_NAME VARCHAR2, IXP_TABLE_PARTITION_NAME VARCHAR2, IXP_DOCID_COUNT NUMBER, IXP_STATUS VARCHAR2, IXP_SYNC_TYPE VARCHAR2, IXP_SYNC_MEMORY VARCHAR2, IXP_SYNC_PARA_DEGREE NUMBER, IXP_SYNC_INTERVAL VARCHAR2, IXP_SYNC_JOBNAME VARCHAR2, IXP_AUTO_OPT_TYPE VARCHAR2, IXP_AUTO_OPT_INTERVAL VARCHAR2, IXP_AUTO_OPT_PARA_DEGREE NUMBER
+| <?xml version="1.0"?>
+| <ROWSET>
+|  <ROW>
+|   <IXP_ID>1</IXP_ID>
+|   <IXP_INDEX_NAME>FUNKSPRUCH_IX</IXP_INDEX_NAME>
+|   <IXP_INDEX_PARTITION_NAME>P2024</IXP_INDEX_PARTITION_NAME>
+|   <IXP_TABLE_OWNER>CTX_DEMO</IXP_TABLE_OWNER>
+|   <IXP_TABLE_NAME>FUNKSPRUCH</IXP_TABLE_NAME>
+|   <IXP_TABLE_PARTITION_NAME>P2024</IXP_TABLE_PARTITION_NAME>
+|   <IXP_DOCID_COUNT>12</IXP_DOCID_COUNT>
+|   <IXP_STATUS>INDEXED</IXP_STATUS>
+|   <IXP_SYNC_TYPE>MANUAL</IXP_SYNC_TYPE>
+|   <IXP_SYNC_MEMORY>67108864</IXP_SYNC_MEMORY>
+|  </ROW>
+|  <ROW>
+|   <IXP_ID>2</IXP_ID>
+|   <IXP_INDEX_NAME>FUNKSPRUCH_IX</IXP_INDEX_NAME>
+|   <IXP_INDEX_PARTITION_NAME>P2025</IXP_INDEX_PARTITION_NAME>
+|   <IXP_TABLE_OWNER>CTX_DEMO</IXP_TABLE_OWNER>
+|   <IXP_TABLE_NAME>FUNKSPRUCH</IXP_TABLE_NAME>
+|   <IXP_TABLE_PARTITION_NAME>P2025</IXP_TABLE_PARTITION_NAME>
+|   <IXP_DOCID_COUNT>12</IXP_DOCID_COUNT>
+|   <IXP_STATUS>INDEXED</IXP_STATUS>
+|   <IXP_SYNC_TYPE>MANUAL</IXP_SYNC_TYPE>
+|   <IXP_SYNC_MEMORY>67108864</IXP_SYNC_MEMORY>
+|  </ROW>
+|  <ROW>
+|   <IXP_ID>3</IXP_ID>
+|   <IXP_INDEX_NAME>FUNKSPRUCH_IX</IXP_INDEX_NAME>
+|   <IXP_INDEX_PARTITION_NAME>P2026</IXP_INDEX_PARTITION_NAME>
+|   <IXP_TABLE_OWNER>CTX_DEMO</IXP_TABLE_OWNER>
+|   <IXP_TABLE_NAME>FUNKSPRUCH</IXP_TABLE_NAME>
+|   <IXP_TABLE_PARTITION_NAME>P2026</IXP_TABLE_PARTITION_NAME>
+|   <IXP_DOCID_COUNT>18</IXP_DOCID_COUNT>
+|   <IXP_STATUS>INDEXED</IXP_STATUS>
+|   <IXP_SYNC_TYPE>MANUAL</IXP_SYNC_TYPE>
+|   <IXP_SYNC_MEMORY>67108864</IXP_SYNC_MEMORY>
+|  </ROW>
+|  <ROW>
+|   <IXP_ID>4</IXP_ID>
+|   <IXP_INDEX_NAME>FUNKSPRUCH_IX</IXP_INDEX_NAME>
+|   <IXP_INDEX_PARTITION_NAME>PMAX</IXP_INDEX_PARTITION_NAME>
+|   <IXP_TABLE_OWNER>CTX_DEMO</IXP_TABLE_OWNER>
+|   <IXP_TABLE_NAME>FUNKSPRUCH</IXP_TABLE_NAME>
+|   <IXP_TABLE_PARTITION_NAME>PMAX</IXP_TABLE_PARTITION_NAME>
+|   <IXP_DOCID_COUNT>0</IXP_DOCID_COUNT>
+|   <IXP_STATUS>INDEXED</IXP_STATUS>
+|   <IXP_SYNC_TYPE>MANUAL</IXP_SYNC_TYPE>
+|   <IXP_SYNC_MEMORY>67108864</IXP_SYNC_MEMORY>
+|  </ROW>
+| </ROWSET>
+Partitionstabelle DR$FUNKSPRUCH_IX#0001$I
+Partitionstabelle DR$FUNKSPRUCH_IX#0002$I
+Partitionstabelle DR$FUNKSPRUCH_IX#0003$I
+Partitionstabelle DR$FUNKSPRUCH_IX#0004$I
+Index FUNKSPRUCH_IX, erste Partition P2024
+INDEX_STATS FUNKSPRUCH_IX: ORA-20000: Oracle Text-Fehler: / DRG-13102: Name von Index-Partition muss angegeben werden
+INDEX_STATS FUNKSPRUCH_IX Partition P2024: ORA-20000: Oracle Text-Fehler: /
+Token aus DR$FUNKSPRUCH_IX#0001$I: ALBATROS
+TOKEN_INFO FUNKSPRUCH_IX "ALBATROS" Typ 0: ORA-20000: Oracle Text-Fehler: / DRG-13102: Name von Index-Partition muss angegeben werden
+TOKEN_INFO FUNKSPRUCH_IX "ALBATROS" Typ 0 Partition P2024, XML: 10 ms, 2141 Zeichen
+Element CTXREPORT                         1
+Element TOKEN_DATA                        1
+Element TOKEN_DATA_DOCID                  2
+Element TOKEN_DATA_OCCURENCE              4
+Element TOKEN_DATA_ROW                    1
+Element TOKEN_INDEX                       1
+Element TOKEN_INDEX_INFO                  4
+Element TOKEN_INFO                        1
+Element TOKEN_STAT                        12
+Element TOKEN_STAT_AVG                    5
+Element TOKEN_STATISTICS                  1
+Element TOKEN_STAT_MAX                    5
+Element TOKEN_STAT_MIN                    5
+| <CTXREPORT>
+| <TOKEN_INFO>
+| <TOKEN_INDEX>
+| <TOKEN_INDEX_INFO NAME="index">"CTX_DEMO"."FUNKSPRUCH_IX"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="partition">P2024</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="base table">"CTX_DEMO"."FUNKSPRUCH"</TOKEN_INDEX_INFO>
+| <TOKEN_INDEX_INFO NAME="$I table">"CTX_DEMO"."DR$FUNKSPRUCH_IX#0001$I"</TOKEN_INDEX_INFO>
+| </TOKEN_INDEX>
+| <TOKEN_DATA>
+| <TOKEN_DATA_ROW ROW_NO="1" I_TABLE_ROWID="AAAddNAAMAABnD7AAE"
+| DOC_ID_COUNT="2" FIRST_DOCID="4" LAST_DOCID="7">
+| <TOKEN_DATA_DOCID DOCID="4" BASE_ROWID="AAAdZLAAMAABl7jAAD"
+| BYTE="1" LENGTH="3" FREQ="1">
+| <TOKEN_DATA_OCCURENCE OFFSET="1"/>
+| <TOKEN_DATA_OCCURENCE OCCURRENCES_PER_ROW="1"/>
+| ... (1484 Zeichen mehr)
+=== 5. Kosten auf dem groessten eigenen CONTEXT-Index
+ORT_DOSSIER_IX mit 2695 $I-Zeilen
+Top 20 TEXT nach Dokumenten                  0 ms, 20 Zeilen: LEUCHTTURM 21; WEISS 19; WEIß 19; S 18; HAFEN 16; INSEL 12; HIER 12; STEHT 12;
+Top 20 TEXT nach $I-Zeilen                   0 ms, 20 Zeilen: BEGLEITEN 1; GRÖSSTE 1; BLICKT 1; BRECHEN 1; BRONZE 1; CALM 1; CAN 1; COULD 1;
+Top 20 TEXT nach Groesse (Bytes)             0 ms, 20 Zeilen: LEUCHTTURM 93; WEISS 59; WEIß 59; S 55; HAFEN 55; INSEL 40; STEHT 40; HIER 36;
+Top 20 alle Typen nach Dokumenten           20 ms, 20 Zeilen: SCH (6) 26; LEUCHT (6) 21; LEUCH (6) 21; LEU (6) 21; LEUC (6) 21; LEUCHTTURM (0) 21; TURM (9) 21; LEUCHTEN (9) 21;
+Je Typ: Tokens                               0 ms, 3 Zeilen: 0 755; 6 1795; 9 145;
+Suche LIKE 'LEU%' nach Dokumenten            0 ms, 6 Zeilen: LEUCHTTURM 21; LEUCHTFEUER 4; LEUCHTFEÜR 4; LEUCHTTURMWÄRTER 3; LEUCHTET 1; LEUCHTTÜRME 1;
+INDEX_STATS ORT_DOSSIER_IX: ORA-20000: Oracle Text-Fehler: /
+INDEX_STATS ORT_DOSSIER_IX: ORA-20000: Oracle Text-Fehler: /
+TOKEN_INFO ORT_DOSSIER_IX "LEUCHTTURM" Typ 0, XML: 20 ms, 6868 Zeichen
+Element CTXREPORT                         1
+Element TOKEN_DATA                        1
+Element TOKEN_DATA_DOCID                  21
+Element TOKEN_DATA_OCCURENCE              72
+Element TOKEN_DATA_ROW                    1
+Element TOKEN_INDEX                       1
+Element TOKEN_INDEX_INFO                  3
+Element TOKEN_INFO                        1
+Element TOKEN_STAT                        12
+Element TOKEN_STAT_AVG                    5
+Element TOKEN_STATISTICS                  1
+Element TOKEN_STAT_MAX                    5
+Element TOKEN_STAT_MIN                    5
+Pruefung 5 fertig.
+
+PL/SQL-Prozedur erfolgreich abgeschlossen.
+

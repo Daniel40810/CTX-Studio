@@ -1,0 +1,459 @@
+{
+  "format": "ctxstudio-template/1",
+  "name": "Deutsch – Komposita & Umlaute",
+  "description": "Lexer mit Kompositazerlegung und alternativer Schreibweise (ae = ä), deutsche Wortliste mit Stemming, Fuzzy und Präfixindex (3–6 Zeichen) sowie eine deutsche Stoplist.",
+  "builtin": true,
+  "entries": [
+    {
+      "name": "{P}LEXER_DE",
+      "class": "LEXER",
+      "object": "BASIC_LEXER",
+      "attributes": {
+        "COMPOSITE": "GERMAN",
+        "ALTERNATE_SPELLING": "GERMAN",
+        "NEW_GERMAN_SPELLING": "TRUE",
+        "MIXED_CASE": "FALSE",
+        "INDEX_THEMES": "FALSE"
+      }
+    },
+    {
+      "name": "{P}WORTLISTE_DE",
+      "class": "WORDLIST",
+      "object": "BASIC_WORDLIST",
+      "attributes": {
+        "STEMMER": "GERMAN",
+        "FUZZY_MATCH": "GERMAN",
+        "PREFIX_INDEX": "TRUE",
+        "PREFIX_MIN_LENGTH": "3",
+        "PREFIX_MAX_LENGTH": "6"
+      }
+    },
+    {
+      "name": "{P}STOPP_DE",
+      "class": "STOPLIST",
+      "object": "BASIC_STOPLIST",
+      "stopwords": [
+        {
+          "type": "WORD",
+          "text": "aber"
+        },
+        {
+          "type": "WORD",
+          "text": "alle"
+        },
+        {
+          "type": "WORD",
+          "text": "allem"
+        },
+        {
+          "type": "WORD",
+          "text": "allen"
+        },
+        {
+          "type": "WORD",
+          "text": "aller"
+        },
+        {
+          "type": "WORD",
+          "text": "alles"
+        },
+        {
+          "type": "WORD",
+          "text": "als"
+        },
+        {
+          "type": "WORD",
+          "text": "also"
+        },
+        {
+          "type": "WORD",
+          "text": "am"
+        },
+        {
+          "type": "WORD",
+          "text": "an"
+        },
+        {
+          "type": "WORD",
+          "text": "andere"
+        },
+        {
+          "type": "WORD",
+          "text": "anderen"
+        },
+        {
+          "type": "WORD",
+          "text": "anderer"
+        },
+        {
+          "type": "WORD",
+          "text": "anderes"
+        },
+        {
+          "type": "WORD",
+          "text": "auch"
+        },
+        {
+          "type": "WORD",
+          "text": "auf"
+        },
+        {
+          "type": "WORD",
+          "text": "aus"
+        },
+        {
+          "type": "WORD",
+          "text": "bei"
+        },
+        {
+          "type": "WORD",
+          "text": "bin"
+        },
+        {
+          "type": "WORD",
+          "text": "bis"
+        },
+        {
+          "type": "WORD",
+          "text": "bist"
+        },
+        {
+          "type": "WORD",
+          "text": "da"
+        },
+        {
+          "type": "WORD",
+          "text": "damit"
+        },
+        {
+          "type": "WORD",
+          "text": "dann"
+        },
+        {
+          "type": "WORD",
+          "text": "das"
+        },
+        {
+          "type": "WORD",
+          "text": "dass"
+        },
+        {
+          "type": "WORD",
+          "text": "dem"
+        },
+        {
+          "type": "WORD",
+          "text": "den"
+        },
+        {
+          "type": "WORD",
+          "text": "der"
+        },
+        {
+          "type": "WORD",
+          "text": "des"
+        },
+        {
+          "type": "WORD",
+          "text": "dich"
+        },
+        {
+          "type": "WORD",
+          "text": "die"
+        },
+        {
+          "type": "WORD",
+          "text": "dir"
+        },
+        {
+          "type": "WORD",
+          "text": "doch"
+        },
+        {
+          "type": "WORD",
+          "text": "dort"
+        },
+        {
+          "type": "WORD",
+          "text": "du"
+        },
+        {
+          "type": "WORD",
+          "text": "durch"
+        },
+        {
+          "type": "WORD",
+          "text": "ein"
+        },
+        {
+          "type": "WORD",
+          "text": "eine"
+        },
+        {
+          "type": "WORD",
+          "text": "einem"
+        },
+        {
+          "type": "WORD",
+          "text": "einen"
+        },
+        {
+          "type": "WORD",
+          "text": "einer"
+        },
+        {
+          "type": "WORD",
+          "text": "eines"
+        },
+        {
+          "type": "WORD",
+          "text": "er"
+        },
+        {
+          "type": "WORD",
+          "text": "es"
+        },
+        {
+          "type": "WORD",
+          "text": "euch"
+        },
+        {
+          "type": "WORD",
+          "text": "euer"
+        },
+        {
+          "type": "WORD",
+          "text": "für"
+        },
+        {
+          "type": "WORD",
+          "text": "hat"
+        },
+        {
+          "type": "WORD",
+          "text": "hatte"
+        },
+        {
+          "type": "WORD",
+          "text": "hier"
+        },
+        {
+          "type": "WORD",
+          "text": "ich"
+        },
+        {
+          "type": "WORD",
+          "text": "ihr"
+        },
+        {
+          "type": "WORD",
+          "text": "ihre"
+        },
+        {
+          "type": "WORD",
+          "text": "im"
+        },
+        {
+          "type": "WORD",
+          "text": "in"
+        },
+        {
+          "type": "WORD",
+          "text": "ist"
+        },
+        {
+          "type": "WORD",
+          "text": "ja"
+        },
+        {
+          "type": "WORD",
+          "text": "jede"
+        },
+        {
+          "type": "WORD",
+          "text": "jedem"
+        },
+        {
+          "type": "WORD",
+          "text": "jeden"
+        },
+        {
+          "type": "WORD",
+          "text": "jeder"
+        },
+        {
+          "type": "WORD",
+          "text": "kann"
+        },
+        {
+          "type": "WORD",
+          "text": "kein"
+        },
+        {
+          "type": "WORD",
+          "text": "keine"
+        },
+        {
+          "type": "WORD",
+          "text": "man"
+        },
+        {
+          "type": "WORD",
+          "text": "mich"
+        },
+        {
+          "type": "WORD",
+          "text": "mir"
+        },
+        {
+          "type": "WORD",
+          "text": "mit"
+        },
+        {
+          "type": "WORD",
+          "text": "nach"
+        },
+        {
+          "type": "WORD",
+          "text": "nicht"
+        },
+        {
+          "type": "WORD",
+          "text": "noch"
+        },
+        {
+          "type": "WORD",
+          "text": "nun"
+        },
+        {
+          "type": "WORD",
+          "text": "nur"
+        },
+        {
+          "type": "WORD",
+          "text": "ob"
+        },
+        {
+          "type": "WORD",
+          "text": "oder"
+        },
+        {
+          "type": "WORD",
+          "text": "ohne"
+        },
+        {
+          "type": "WORD",
+          "text": "sehr"
+        },
+        {
+          "type": "WORD",
+          "text": "sein"
+        },
+        {
+          "type": "WORD",
+          "text": "seine"
+        },
+        {
+          "type": "WORD",
+          "text": "sich"
+        },
+        {
+          "type": "WORD",
+          "text": "sie"
+        },
+        {
+          "type": "WORD",
+          "text": "sind"
+        },
+        {
+          "type": "WORD",
+          "text": "so"
+        },
+        {
+          "type": "WORD",
+          "text": "über"
+        },
+        {
+          "type": "WORD",
+          "text": "um"
+        },
+        {
+          "type": "WORD",
+          "text": "und"
+        },
+        {
+          "type": "WORD",
+          "text": "uns"
+        },
+        {
+          "type": "WORD",
+          "text": "unter"
+        },
+        {
+          "type": "WORD",
+          "text": "vom"
+        },
+        {
+          "type": "WORD",
+          "text": "von"
+        },
+        {
+          "type": "WORD",
+          "text": "vor"
+        },
+        {
+          "type": "WORD",
+          "text": "war"
+        },
+        {
+          "type": "WORD",
+          "text": "waren"
+        },
+        {
+          "type": "WORD",
+          "text": "was"
+        },
+        {
+          "type": "WORD",
+          "text": "weil"
+        },
+        {
+          "type": "WORD",
+          "text": "wenn"
+        },
+        {
+          "type": "WORD",
+          "text": "wer"
+        },
+        {
+          "type": "WORD",
+          "text": "wie"
+        },
+        {
+          "type": "WORD",
+          "text": "wir"
+        },
+        {
+          "type": "WORD",
+          "text": "wird"
+        },
+        {
+          "type": "WORD",
+          "text": "wo"
+        },
+        {
+          "type": "WORD",
+          "text": "zu"
+        },
+        {
+          "type": "WORD",
+          "text": "zum"
+        },
+        {
+          "type": "WORD",
+          "text": "zur"
+        }
+      ]
+    }
+  ]
+}

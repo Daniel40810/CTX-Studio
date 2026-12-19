@@ -1,0 +1,26 @@
+=== CTX Studio Deluxe - Abbild 1.0.0 - 19.12.2026  0:38:48,59
+Projekt: C:\Users\Dan40810\Documents\NetBeansProjects\CTX_Studio
+JDK: C:\Program Files\Java\jdk-21  - gefunden ueber JAVA_HOME
+21.0.8
+ant: C:\Program Files\Apache NetBeans\extide\ant\bin\ant.bat
+
+--- 1 Bauen: ant clean jar
+    [javac] Hinweis: Einige Eingabedateien verwenden oder ?berschreiben eine veraltete API.
+    [javac] Hinweis: Wiederholen Sie die Kompilierung mit -Xlint:deprecation, um Details zu erhalten.
+
+BUILD SUCCESSFUL
+Total time: 6 seconds
+
+--- 2 Programmsymbol aus dem Code
+Symbol geschrieben: C:\Users\Dan40810\Documents\NetBeansProjects\CTX_Studio\build\symbol\CTX_Studio.ico (191776 Bytes, 10 Groessen)
+
+--- 3 Eingabe zusammenstellen
+Treiber: C:\Users\Dan40810\Documents\NetBeansProjects\CTX_Studio\lib\ojdbc11.jar
+
+--- 4 jpackage app-image
+Exe: C:\Users\Dan40810\Documents\NetBeansProjects\CTX_Studio\dist\abbild\CTX Studio Deluxe\CTX Studio Deluxe.exe
+
+--- 5 Installationsprogramm
+WiX Toolset 3 nicht gefunden - nur das Abbild, kein Installationsprogramm.
+
+Fertig: C:\Users\Dan40810\Documents\NetBeansProjects\CTX_Studio\dist\abbild\CTX Studio Deluxe\CTX Studio Deluxe.exe

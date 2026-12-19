@@ -1,0 +1,22 @@
+Küstenschutz
+  NT1 Deich
+    NT2 Sommerdeich
+    NT2 Seedeich
+  NT1 Lahnung
+Warft
+  RT Deich
+  SN Aufgeschütteter Siedlungshügel
+  SN in der Marsch
+Wurt
+  USE Warft
+Halligwarft
+  BT Warft
+  ENGLISH: dwelling mound
+Deichstraße
+  BT Deich
+Sturmflut
+  SYN Mandränke
+  SYN Groote Mandränke
+Tonne
+  BT Seezeichen
+  XY unbekannt

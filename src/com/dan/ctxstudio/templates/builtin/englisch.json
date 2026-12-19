@@ -1,0 +1,317 @@
+{
+  "format": "ctxstudio-template/1",
+  "name": "Englisch – Stemming",
+  "description": "Einfacher englischer Lexer ohne Themenindex, Wortliste mit englischem Stemming und Fuzzy sowie eine englische Stoplist.",
+  "builtin": true,
+  "entries": [
+    {
+      "name": "{P}LEXER_EN",
+      "class": "LEXER",
+      "object": "BASIC_LEXER",
+      "attributes": {
+        "MIXED_CASE": "FALSE",
+        "INDEX_THEMES": "FALSE"
+      }
+    },
+    {
+      "name": "{P}WORDLIST_EN",
+      "class": "WORDLIST",
+      "object": "BASIC_WORDLIST",
+      "attributes": {
+        "STEMMER": "ENGLISH",
+        "FUZZY_MATCH": "ENGLISH"
+      }
+    },
+    {
+      "name": "{P}STOP_EN",
+      "class": "STOPLIST",
+      "object": "BASIC_STOPLIST",
+      "stopwords": [
+        {
+          "type": "WORD",
+          "text": "a"
+        },
+        {
+          "type": "WORD",
+          "text": "about"
+        },
+        {
+          "type": "WORD",
+          "text": "after"
+        },
+        {
+          "type": "WORD",
+          "text": "all"
+        },
+        {
+          "type": "WORD",
+          "text": "also"
+        },
+        {
+          "type": "WORD",
+          "text": "an"
+        },
+        {
+          "type": "WORD",
+          "text": "and"
+        },
+        {
+          "type": "WORD",
+          "text": "any"
+        },
+        {
+          "type": "WORD",
+          "text": "are"
+        },
+        {
+          "type": "WORD",
+          "text": "as"
+        },
+        {
+          "type": "WORD",
+          "text": "at"
+        },
+        {
+          "type": "WORD",
+          "text": "be"
+        },
+        {
+          "type": "WORD",
+          "text": "because"
+        },
+        {
+          "type": "WORD",
+          "text": "been"
+        },
+        {
+          "type": "WORD",
+          "text": "but"
+        },
+        {
+          "type": "WORD",
+          "text": "by"
+        },
+        {
+          "type": "WORD",
+          "text": "can"
+        },
+        {
+          "type": "WORD",
+          "text": "could"
+        },
+        {
+          "type": "WORD",
+          "text": "do"
+        },
+        {
+          "type": "WORD",
+          "text": "for"
+        },
+        {
+          "type": "WORD",
+          "text": "from"
+        },
+        {
+          "type": "WORD",
+          "text": "had"
+        },
+        {
+          "type": "WORD",
+          "text": "has"
+        },
+        {
+          "type": "WORD",
+          "text": "have"
+        },
+        {
+          "type": "WORD",
+          "text": "he"
+        },
+        {
+          "type": "WORD",
+          "text": "her"
+        },
+        {
+          "type": "WORD",
+          "text": "his"
+        },
+        {
+          "type": "WORD",
+          "text": "how"
+        },
+        {
+          "type": "WORD",
+          "text": "if"
+        },
+        {
+          "type": "WORD",
+          "text": "in"
+        },
+        {
+          "type": "WORD",
+          "text": "into"
+        },
+        {
+          "type": "WORD",
+          "text": "is"
+        },
+        {
+          "type": "WORD",
+          "text": "it"
+        },
+        {
+          "type": "WORD",
+          "text": "its"
+        },
+        {
+          "type": "WORD",
+          "text": "more"
+        },
+        {
+          "type": "WORD",
+          "text": "my"
+        },
+        {
+          "type": "WORD",
+          "text": "no"
+        },
+        {
+          "type": "WORD",
+          "text": "not"
+        },
+        {
+          "type": "WORD",
+          "text": "of"
+        },
+        {
+          "type": "WORD",
+          "text": "on"
+        },
+        {
+          "type": "WORD",
+          "text": "one"
+        },
+        {
+          "type": "WORD",
+          "text": "or"
+        },
+        {
+          "type": "WORD",
+          "text": "our"
+        },
+        {
+          "type": "WORD",
+          "text": "out"
+        },
+        {
+          "type": "WORD",
+          "text": "she"
+        },
+        {
+          "type": "WORD",
+          "text": "so"
+        },
+        {
+          "type": "WORD",
+          "text": "some"
+        },
+        {
+          "type": "WORD",
+          "text": "than"
+        },
+        {
+          "type": "WORD",
+          "text": "that"
+        },
+        {
+          "type": "WORD",
+          "text": "the"
+        },
+        {
+          "type": "WORD",
+          "text": "their"
+        },
+        {
+          "type": "WORD",
+          "text": "them"
+        },
+        {
+          "type": "WORD",
+          "text": "then"
+        },
+        {
+          "type": "WORD",
+          "text": "there"
+        },
+        {
+          "type": "WORD",
+          "text": "these"
+        },
+        {
+          "type": "WORD",
+          "text": "they"
+        },
+        {
+          "type": "WORD",
+          "text": "this"
+        },
+        {
+          "type": "WORD",
+          "text": "to"
+        },
+        {
+          "type": "WORD",
+          "text": "up"
+        },
+        {
+          "type": "WORD",
+          "text": "was"
+        },
+        {
+          "type": "WORD",
+          "text": "we"
+        },
+        {
+          "type": "WORD",
+          "text": "were"
+        },
+        {
+          "type": "WORD",
+          "text": "what"
+        },
+        {
+          "type": "WORD",
+          "text": "when"
+        },
+        {
+          "type": "WORD",
+          "text": "which"
+        },
+        {
+          "type": "WORD",
+          "text": "who"
+        },
+        {
+          "type": "WORD",
+          "text": "will"
+        },
+        {
+          "type": "WORD",
+          "text": "with"
+        },
+        {
+          "type": "WORD",
+          "text": "would"
+        },
+        {
+          "type": "WORD",
+          "text": "you"
+        },
+        {
+          "type": "WORD",
+          "text": "your"
+        }
+      ]
+    }
+  ]
+}

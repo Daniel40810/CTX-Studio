@@ -1,0 +1,466 @@
+{
+  "format": "ctxstudio-template/1",
+  "name": "Mehrsprachig Deutsch/Englisch",
+  "description": "MULTI_LEXER mit deutschem (DEFAULT, GERMAN, Sprachspalte „de“) und englischem Sub-Lexer („en“), Wortliste mit automatischer Spracherkennung fürs Stemming und eine MULTI_STOPLIST. Der Index braucht eine Sprachspalte.",
+  "builtin": true,
+  "entries": [
+    {
+      "name": "{P}LEXER_DE",
+      "class": "LEXER",
+      "object": "BASIC_LEXER",
+      "attributes": {
+        "COMPOSITE": "GERMAN",
+        "ALTERNATE_SPELLING": "GERMAN",
+        "NEW_GERMAN_SPELLING": "TRUE",
+        "MIXED_CASE": "FALSE",
+        "INDEX_THEMES": "FALSE"
+      }
+    },
+    {
+      "name": "{P}LEXER_EN",
+      "class": "LEXER",
+      "object": "BASIC_LEXER",
+      "attributes": {
+        "MIXED_CASE": "FALSE",
+        "INDEX_THEMES": "FALSE"
+      }
+    },
+    {
+      "name": "{P}LEXER_MULTI",
+      "class": "LEXER",
+      "object": "MULTI_LEXER",
+      "subLexers": [
+        {
+          "language": "DEFAULT",
+          "lexer": "{P}LEXER_DE"
+        },
+        {
+          "language": "ENGLISH",
+          "lexer": "{P}LEXER_EN",
+          "altValue": "en"
+        },
+        {
+          "language": "GERMAN",
+          "lexer": "{P}LEXER_DE",
+          "altValue": "de"
+        }
+      ]
+    },
+    {
+      "name": "{P}WORTLISTE_MULTI",
+      "class": "WORDLIST",
+      "object": "BASIC_WORDLIST",
+      "attributes": {
+        "STEMMER": "AUTO",
+        "FUZZY_MATCH": "AUTO"
+      }
+    },
+    {
+      "name": "{P}STOPP_MULTI",
+      "class": "STOPLIST",
+      "object": "MULTI_STOPLIST",
+      "stopwords": [
+        {
+          "type": "WORD",
+          "text": "aber",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "alle",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "allem",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "allen",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "aller",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "alles",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "als",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "also",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "am",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "an",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "andere",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "anderen",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "anderer",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "anderes",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "auch",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "auf",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "aus",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "bei",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "bin",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "bis",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "bist",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "da",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "damit",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "dann",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "das",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "dass",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "dem",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "den",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "der",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "des",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "dich",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "die",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "dir",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "doch",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "dort",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "du",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "durch",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "ein",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "eine",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "einem",
+          "language": "GERMAN"
+        },
+        {
+          "type": "WORD",
+          "text": "a",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "about",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "after",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "all",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "also",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "an",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "and",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "any",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "are",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "as",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "at",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "be",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "because",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "been",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "but",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "by",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "can",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "could",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "do",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "for",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "from",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "had",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "has",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "have",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "he",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "her",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "his",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "how",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "if",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "in",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "into",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "is",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "it",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "its",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "more",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "my",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "no",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "not",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "of",
+          "language": "ENGLISH"
+        },
+        {
+          "type": "WORD",
+          "text": "on",
+          "language": "ENGLISH"
+        }
+      ]
+    }
+  ]
+}

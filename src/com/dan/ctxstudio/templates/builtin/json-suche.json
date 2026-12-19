@@ -1,0 +1,17 @@
+{
+  "format": "ctxstudio-template/1",
+  "name": "JSON-Suche",
+  "description": "PATH_SECTION_GROUP mit JSON_ENABLE für Volltextsuche in JSON-Spalten (JSON-Typ oder IS-JSON-Constraint). Oracle verweigert JSON_ENABLE auf Spalten ohne JSON. Das Gruppen-Attribut ist im Dictionary nicht lesbar und lebt daher nur in dieser Vorlage.",
+  "builtin": true,
+  "entries": [
+    {
+      "name": "{P}SG_JSON",
+      "class": "SECTION_GROUP",
+      "object": "PATH_SECTION_GROUP",
+      "sections": [],
+      "groupAttributes": {
+        "JSON_ENABLE": "TRUE"
+      }
+    }
+  ]
+}

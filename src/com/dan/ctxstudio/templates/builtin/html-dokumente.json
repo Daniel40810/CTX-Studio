@@ -1,0 +1,44 @@
+{
+  "format": "ctxstudio-template/1",
+  "name": "HTML-Dokumente",
+  "description": "HTML_SECTION_GROUP mit Zonen für Titel und Überschriften, Feld für den Autor aus <meta name=\"author\"> sowie Satz- und Absatzsuche (WITHIN SENTENCE/PARAGRAPH).",
+  "builtin": true,
+  "entries": [
+    {
+      "name": "{P}SG_HTML",
+      "class": "SECTION_GROUP",
+      "object": "HTML_SECTION_GROUP",
+      "sections": [
+        {
+          "kind": "ZONE",
+          "name": "TITEL",
+          "tag": "title"
+        },
+        {
+          "kind": "ZONE",
+          "name": "H1",
+          "tag": "h1"
+        },
+        {
+          "kind": "ZONE",
+          "name": "H2",
+          "tag": "h2"
+        },
+        {
+          "kind": "FIELD",
+          "name": "AUTOR",
+          "tag": "meta@author",
+          "visible": false
+        },
+        {
+          "kind": "SPECIAL",
+          "name": "SENTENCE"
+        },
+        {
+          "kind": "SPECIAL",
+          "name": "PARAGRAPH"
+        }
+      ]
+    }
+  ]
+}

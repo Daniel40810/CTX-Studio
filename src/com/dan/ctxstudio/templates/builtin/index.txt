@@ -1,0 +1,6 @@
+# Werksvorlagen – Reihenfolge beliebig
+deutsch.json
+englisch.json
+mehrsprachig-de-en.json
+html-dokumente.json
+json-suche.json

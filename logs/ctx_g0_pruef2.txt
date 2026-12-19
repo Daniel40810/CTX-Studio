@@ -1,0 +1,1089 @@
+=== Pruefung G0-2: Berichte (INDEX_STATS/INDEX_SIZE als XML, $I direkt, Uebersicht)
+=== A. Spalten von CTX_USER_INDEXES und CTX_USER_INDEX_ERRORS
+CTX_USER_INDEX_ERRORS   ERR_INDEX_NAME                  VARCHAR2
+CTX_USER_INDEX_ERRORS   ERR_TIMESTAMP                   DATE
+CTX_USER_INDEX_ERRORS   ERR_TEXTKEY                     VARCHAR2
+CTX_USER_INDEX_ERRORS   ERR_TEXT                        VARCHAR2
+CTX_USER_INDEXES        IDX_ID                          NUMBER
+CTX_USER_INDEXES        IDX_NAME                        VARCHAR2
+CTX_USER_INDEXES        IDX_TABLE_OWNER                 VARCHAR2
+CTX_USER_INDEXES        IDX_TABLE                       VARCHAR2
+CTX_USER_INDEXES        IDX_KEY_NAME                    VARCHAR2
+CTX_USER_INDEXES        IDX_TEXT_NAME                   VARCHAR2
+CTX_USER_INDEXES        IDX_DOCID_COUNT                 NUMBER
+CTX_USER_INDEXES        IDX_STATUS                      VARCHAR2
+CTX_USER_INDEXES        IDX_LANGUAGE_COLUMN             VARCHAR2
+CTX_USER_INDEXES        IDX_FORMAT_COLUMN               VARCHAR2
+CTX_USER_INDEXES        IDX_CHARSET_COLUMN              VARCHAR2
+CTX_USER_INDEXES        IDX_TYPE                        VARCHAR2
+CTX_USER_INDEXES        IDX_SYNC_TYPE                   VARCHAR2
+CTX_USER_INDEXES        IDX_SYNC_MEMORY                 VARCHAR2
+CTX_USER_INDEXES        IDX_SYNC_PARA_DEGREE            NUMBER
+CTX_USER_INDEXES        IDX_SYNC_INTERVAL               VARCHAR2
+CTX_USER_INDEXES        IDX_SYNC_JOBNAME                VARCHAR2
+CTX_USER_INDEXES        IDX_AUTO_OPT_TYPE               VARCHAR2
+CTX_USER_INDEXES        IDX_AUTO_OPT_INTERVAL           VARCHAR2
+CTX_USER_INDEXES        IDX_AUTO_OPT_PARA_DEGREE        NUMBER
+CTX_USER_INDEXES        IDX_QUERY_STATS_ENABLED         VARCHAR2
+Werte fuer CTXS_PRUEF_DB_IX:
+| <?xml version="1.0"?>
+| <ROWSET>
+|  <ROW>
+|   <IDX_ID>1689</IDX_ID>
+|   <IDX_NAME>CTXS_PRUEF_DB_IX</IDX_NAME>
+|   <IDX_TABLE_OWNER>CTX_DEMO</IDX_TABLE_OWNER>
+|   <IDX_TABLE>CTXS_PRUEF_DB</IDX_TABLE>
+|   <IDX_KEY_NAME>ID</IDX_KEY_NAME>
+|   <IDX_TEXT_NAME>TEXT</IDX_TEXT_NAME>
+|   <IDX_DOCID_COUNT>41</IDX_DOCID_COUNT>
+|   <IDX_STATUS>INDEXED</IDX_STATUS>
+|   <IDX_TYPE>CONTEXT</IDX_TYPE>
+|   <IDX_SYNC_MEMORY>67108864</IDX_SYNC_MEMORY>
+|   <IDX_QUERY_STATS_ENABLED>NO</IDX_QUERY_STATS_ENABLED>
+|  </ROW>
+| </ROWSET>
+=== B. Uebersicht aller eigenen Indizes (so, wie G1 sie laden wuerde)
+INDEX                           TYP         DOCIDS  $I-ZEILEN   TOKENS       KB  FEHLER
+CD_ENTITAETEN_DE                CONTEXT          0          -        -        0       0
+CD_ENTITAETEN_EN                CONTEXT          0          -        -        0       0
+CD_POLICY_DE                    CONTEXT          0          -        -        0       0
+CD_POLICY_EN                    CONTEXT          0          -        -        0       0
+CTXS_PRUEF_DB_IX                CONTEXT         41         58       47      896       0
+CTXS_PRUEF_SA_B_IX              CONTEXT         40        207      207      640       0
+CTXS_PRUEF_SA_IX                CONTEXT         40        210      210      640       0
+DATEI_IX                        CONTEXT         10       1360     1360     1024       0
+DOKUMENT_IX                     CONTEXT         11       1360     1360     1024       0
+FUNKSPRUCH_IX                   CONTEXT          0          -        -        0       0
+HANDBUCH_HTML_IX                CONTEXT          8        468      468      832       0
+HANDBUCH_XML_IX                 CONTEXT          8        424      424      768       0
+KLASSE_REGEL_IX                 CTXRULE         56         56       56      704       0
+KLASSE_SVM_IX                   CTXRULE          6          -        -      832       0
+LEUCHTTURM_IX                   CONTEXT         21        650      650     1792       0
+LOGBUCH_IX                      CONTEXT          4        523      523      768       0
+MELDUNG_IX                      CONTEXT        168       2462     2462     1216       0
+NOTIZ_IX                        CONTEXT2        10         64       64      640       0
+ORT_DOSSIER_IX                  CONTEXT         42       2695     2695     1216       0
+ORT_TEXT_IX                     CONTEXT         42       1734     1734     1152       0
+SAGE_IX                         CONTEXT         12        305      305      768       0
+SCHIFF_JSON_IX                  CONTEXT2        15        139      139     1216       0
+SEEWETTER_CAT_IX                CTXCAT          10          -        -      512       0
+WARNREGEL_IX                    CTXRULE         10         14       13      704       0
+Dauer der Uebersicht: 7590 ms
+Groesster eigener CONTEXT-Index: ORT_DOSSIER_IX mit 2695 $I-Zeilen
+=== C. INDEX_SIZE als XML gegen USER_SEGMENTS
+INDEX_SIZE CTXS_PRUEF_DB_IX, XML: 70 ms, 5668 Zeichen
+Elemente:
+CTXREPORT                         1
+INDEX_SIZE                        1
+SIZE_BLOCKS_ALLOCATED             14
+SIZE_BLOCKS_USED                  14
+SIZE_BYTES_ALLOCATED              14
+SIZE_BYTES_USED                   14
+SIZE_INDEX_NAME                   1
+SIZE_LOB_COLUMN                   1
+SIZE_OBJECT                       13
+SIZE_OBJECT_NAME                  13
+SIZE_OBJECT_TYPE                  13
+SIZE_TABLE_NAME                   7
+SIZE_TABLESPACE_NAME              13
+Benannte Elemente (Attribut NAME):
+| <CTXREPORT>
+| <INDEX_SIZE>
+| <SIZE_INDEX_NAME>CTX_DEMO.CTXS_PRUEF_DB_IX</SIZE_INDEX_NAME>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$B</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>TABLE</SIZE_OBJECT_TYPE>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>8</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>65536</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$C</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>TABLE</SIZE_OBJECT_TYPE>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>8</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>65536</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$I</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>TABLE</SIZE_OBJECT_TYPE>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>8</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>65536</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.SYS_LOB0000123712C00006$$</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>LOB SEGMENT</SIZE_OBJECT_TYPE>
+| <SIZE_TABLE_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$I</SIZE_TABLE_NAME>
+| <SIZE_LOB_COLUMN>TOKEN_INFO</SIZE_LOB_COLUMN>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>32</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>32</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>262144</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>262144</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$X</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>INDEX (NORMAL)</SIZE_OBJECT_TYPE>
+| <SIZE_TABLE_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$I</SIZE_TABLE_NAME>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>4</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>32768</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.SYS_IL0000123712C00006$$</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>INDEX (LOB)</SIZE_OBJECT_TYPE>
+| <SIZE_TABLE_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$I</SIZE_TABLE_NAME>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>4</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>32768</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$K</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>TABLE</SIZE_OBJECT_TYPE>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>8</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>65536</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$KD</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>INDEX (NORMAL)</SIZE_OBJECT_TYPE>
+| <SIZE_TABLE_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$K</SIZE_TABLE_NAME>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>4</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>32768</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$KR</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>INDEX (NORMAL)</SIZE_OBJECT_TYPE>
+| <SIZE_TABLE_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$K</SIZE_TABLE_NAME>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>4</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>32768</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.SYS_IOT_TOP_123716</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>INDEX (IOT)</SIZE_OBJECT_TYPE>
+| <SIZE_TABLE_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$N</SIZE_TABLE_NAME>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>4</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>32768</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$Q</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>TABLE</SIZE_OBJECT_TYPE>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>8</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>8</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>65536</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>65536</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$U</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>TABLE</SIZE_OBJECT_TYPE>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>0</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>0</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>0</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>0</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_OBJECT>
+| <SIZE_OBJECT_NAME>CTX_DEMO.SYS_C0026297</SIZE_OBJECT_NAME>
+| <SIZE_OBJECT_TYPE>INDEX (NORMAL)</SIZE_OBJECT_TYPE>
+| <SIZE_TABLE_NAME>CTX_DEMO.DR$CTXS_PRUEF_DB_IX$U</SIZE_TABLE_NAME>
+| <SIZE_TABLESPACE_NAME>USERS</SIZE_TABLESPACE_NAME>
+| <SIZE_BLOCKS_ALLOCATED>0</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>0</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>0</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>0</SIZE_BYTES_USED>
+| </SIZE_OBJECT>
+| <SIZE_BLOCKS_ALLOCATED>112</SIZE_BLOCKS_ALLOCATED>
+| <SIZE_BLOCKS_USED>92</SIZE_BLOCKS_USED>
+| <SIZE_BYTES_ALLOCATED>917504</SIZE_BYTES_ALLOCATED>
+| <SIZE_BYTES_USED>753664</SIZE_BYTES_USED>
+| </INDEX_SIZE>
+| </CTXREPORT>
+USER_SEGMENTS fuer CTXS_PRUEF_DB_IX: 896 KB
+INDEX_SIZE ORT_DOSSIER_IX, XML: 30 ms, 6063 Zeichen
+Elemente:
+CTXREPORT                         1
+INDEX_SIZE                        1
+SIZE_BLOCKS_ALLOCATED             15
+SIZE_BLOCKS_USED                  15
+SIZE_BYTES_ALLOCATED              15
+SIZE_BYTES_USED                   15
+SIZE_INDEX_NAME                   1
+SIZE_LOB_COLUMN                   1
+SIZE_OBJECT                       14
+SIZE_OBJECT_NAME                  14
+SIZE_OBJECT_TYPE                  14
+SIZE_TABLE_NAME                   8
+SIZE_TABLESPACE_NAME              14
+Benannte Elemente (Attribut NAME):
+USER_SEGMENTS fuer ORT_DOSSIER_IX: 1216 KB
+=== D. INDEX_STATS: Testindex als XML und Text, groesster Index als XML mit und ohne frag_stats
+INDEX_STATS CTXS_PRUEF_DB_IX, frag_stats TRUE, XML: 10 ms, 16698 Zeichen
+Elemente:
+CTXREPORT                         1
+INDEX_STATS                       1
+STAT_FRAG_STATS                   1
+STAT_INDEX_NAME                   1
+STAT_INDEX_STATS                  1
+STAT_STATISTIC                    19
+STAT_TOKEN                        100
+STAT_TOKEN_LIST                   5
+STAT_TOKEN_STAT_BY_TYPE           1
+STAT_TOKEN_STAT_BY_TYPE_LIST      1
+STAT_TOKEN_STATISTIC              100
+STAT_TOKEN_STATS                  1
+STAT_TOKEN_TEXT                   100
+STAT_TOKEN_TYPE                   81
+Benannte Elemente (Attribut NAME):
+STAT_STATISTIC                "allocated docids"                                1x
+STAT_STATISTIC                "average frequency"                               1x
+STAT_STATISTIC                "average frequency per token"                     1x
+STAT_STATISTIC                "average $I rows per token"                       1x
+STAT_STATISTIC                "average rows"                                    1x
+STAT_STATISTIC                "average size"                                    1x
+STAT_STATISTIC                "average size per token"                          1x
+STAT_STATISTIC                "estimated garbage size"                          1x
+STAT_STATISTIC                "estimated $I rows if optimal"                    1x
+STAT_STATISTIC                "estimated row fragmentation"                     1x
+STAT_STATISTIC                "garbage docids"                                  1x
+STAT_STATISTIC                "$I rows"                                         2x
+STAT_STATISTIC                "indexed documents"                               1x
+STAT_STATISTIC                "total rows"                                      1x
+STAT_STATISTIC                "total size"                                      1x
+STAT_STATISTIC                "total size of $I data"                           1x
+STAT_STATISTIC                "unique tokens"                                   2x
+STAT_TOKEN_LIST               "most fragmented tokens"                          1x
+STAT_TOKEN_LIST               "most frequent tokens"                            2x
+STAT_TOKEN_LIST               "tokens with largest size"                        1x
+STAT_TOKEN_LIST               "tokens with most $I rows"                        1x
+| <CTXREPORT>
+| <INDEX_STATS>
+| <STAT_INDEX_NAME>&quot;CTX_DEMO&quot;.&quot;CTXS_PRUEF_DB_IX&quot;</STAT_INDEX_NAME>
+| <STAT_INDEX_STATS>
+| <STAT_STATISTIC NAME="indexed documents">37</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="allocated docids">41</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="$I rows">58</STAT_STATISTIC>
+| </STAT_INDEX_STATS>
+| <STAT_TOKEN_STATS>
+| <STAT_STATISTIC NAME="unique tokens">47</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="average $I rows per token">1.23</STAT_STATISTIC>
+| <STAT_TOKEN_LIST NAME="tokens with most $I rows">
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>MOLE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>KUESTE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>FAEHRE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>DOKUMENT</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEUCHTTURM</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>2</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>HAFEN</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>2</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>4</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>2</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>27</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>26</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>25</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>24</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>23</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>22</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>21</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>20</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>2</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>19</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>18</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>17</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>16</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| </STAT_TOKEN_LIST>
+| <STAT_STATISTIC NAME="average size per token">13</STAT_STATISTIC>
+| <STAT_TOKEN_LIST NAME="tokens with largest size">
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>MOLE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>123</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>KUESTE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>123</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>DOKUMENT</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>123</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>FAEHRE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>93</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>HAFEN</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>39</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEUCHTTURM</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>24</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>4</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>6</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>27</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>26</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>25</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>24</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>23</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>22</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>21</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>20</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>2</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>19</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>18</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>17</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>16</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>3</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| </STAT_TOKEN_LIST>
+| <STAT_STATISTIC NAME="average frequency per token">4.62</STAT_STATISTIC>
+| <STAT_TOKEN_LIST NAME="most frequent tokens">
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>MOLE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>41</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>KUESTE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>41</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>DOKUMENT</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>41</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>FAEHRE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>31</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>HAFEN</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>13</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEUCHTTURM</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>8</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>4</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>2</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>27</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>26</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>25</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>24</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>23</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>22</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>21</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>20</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>2</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>19</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>18</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>17</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>16</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| </STAT_TOKEN_LIST>
+| <STAT_TOKEN_STAT_BY_TYPE_LIST>
+| <STAT_TOKEN_STAT_BY_TYPE>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_STATISTIC NAME="unique tokens">47</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="total rows">58</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="average rows">1.23</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="total size">651</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="average size">13</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="average frequency">4.62</STAT_STATISTIC>
+| <STAT_TOKEN_LIST NAME="most frequent tokens">
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>MOLE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>41</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>KUESTE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>41</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>DOKUMENT</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>41</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>FAEHRE</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>31</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>HAFEN</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>13</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEUCHTTURM</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>8</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>4</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>2</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>27</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>26</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>25</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>24</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>23</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>22</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>21</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>20</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>2</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>19</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>18</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| ... (4038 Zeichen mehr)
+INDEX_STATS CTXS_PRUEF_DB_IX, frag_stats TRUE, TEXT: 20 ms, 9655 Zeichen
+| ===========================================================================
+|                STATISTICS FOR "CTX_DEMO"."CTXS_PRUEF_DB_IX"
+| ===========================================================================
+|
+| indexed documents:                                                     37
+| allocated docids:                                                      41
+| $I rows:                                                               58
+|
+| ---------------------------------------------------------------------------
+|                              TOKEN STATISTICS
+| ---------------------------------------------------------------------------
+|
+| unique tokens:                                                         47
+| average $I rows per token:                                           1.23
+| tokens with most $I rows:
+|   MOLE (0:TEXT)                                                         3
+|   KUESTE (0:TEXT)                                                       3
+|   FAEHRE (0:TEXT)                                                       3
+|   DOKUMENT (0:TEXT)                                                     3
+|   LEUCHTTURM (0:TEXT)                                                   2
+|   HAFEN (0:TEXT)                                                        2
+|   4 (0:TEXT)                                                            2
+|   27 (0:TEXT)                                                           1
+|   26 (0:TEXT)                                                           1
+|   25 (0:TEXT)                                                           1
+|   24 (0:TEXT)                                                           1
+|   23 (0:TEXT)                                                           1
+|   22 (0:TEXT)                                                           1
+|   21 (0:TEXT)                                                           1
+|   20 (0:TEXT)                                                           1
+|   2 (0:TEXT)                                                            1
+|   19 (0:TEXT)                                                           1
+|   18 (0:TEXT)                                                           1
+|   17 (0:TEXT)                                                           1
+|   16 (0:TEXT)                                                           1
+|
+| average size per token:                                                13
+| tokens with largest size:
+|   MOLE (0:TEXT)                                                       123
+|   KUESTE (0:TEXT)                                                     123
+|   DOKUMENT (0:TEXT)                                                   123
+|   FAEHRE (0:TEXT)                                                      93
+|   HAFEN (0:TEXT)                                                       39
+|   LEUCHTTURM (0:TEXT)                                                  24
+|   4 (0:TEXT)                                                            6
+|   27 (0:TEXT)                                                           3
+|   26 (0:TEXT)                                                           3
+|   25 (0:TEXT)                                                           3
+|   24 (0:TEXT)                                                           3
+|   23 (0:TEXT)                                                           3
+|   22 (0:TEXT)                                                           3
+|   21 (0:TEXT)                                                           3
+|   20 (0:TEXT)                                                           3
+|   2 (0:TEXT)                                                            3
+|   19 (0:TEXT)                                                           3
+|   18 (0:TEXT)                                                           3
+|   17 (0:TEXT)                                                           3
+|   16 (0:TEXT)                                                           3
+|
+| average frequency per token:                                         4.62
+| most frequent tokens:
+|   MOLE (0:TEXT)                                                        41
+|   KUESTE (0:TEXT)                                                      41
+|   DOKUMENT (0:TEXT)                                                    41
+|   FAEHRE (0:TEXT)                                                      31
+|   HAFEN (0:TEXT)                                                       13
+|   LEUCHTTURM (0:TEXT)                                                   8
+|   4 (0:TEXT)                                                            2
+|   27 (0:TEXT)                                                           1
+|   26 (0:TEXT)                                                           1
+|   25 (0:TEXT)                                                           1
+|   24 (0:TEXT)                                                           1
+|   23 (0:TEXT)                                                           1
+|   22 (0:TEXT)                                                           1
+|   21 (0:TEXT)                                                           1
+|   20 (0:TEXT)                                                           1
+|   2 (0:TEXT)                                                            1
+|   19 (0:TEXT)                                                           1
+|   18 (0:TEXT)                                                           1
+|   17 (0:TEXT)                                                           1
+|   16 (0:TEXT)                                                           1
+|
+| token statistics by type:
+|   token type:                                                      0:TEXT
+|     unique tokens:                                                     47
+|     total rows:                                                        58
+|     average rows:                                                    1.23
+|     total size:                                                       651
+|     average size:                                                      13
+|     average frequency:                                               4.62
+|     most frequent tokens:
+|       MOLE                                                             41
+|       KUESTE                                                           41
+|       DOKUMENT                                                         41
+|       FAEHRE                                                           31
+|       HAFEN                                                            13
+|       LEUCHTTURM                                                        8
+|       4                                                                 2
+|       27                                                                1
+|       26                                                                1
+|       25                                                                1
+|       24                                                                1
+|       23                                                                1
+|       22                                                                1
+|       21                                                                1
+|       20                                                                1
+|       2                                                                 1
+|       19                                                                1
+|       18                                                                1
+|       17                                                                1
+|       16                                                                1
+|
+|
+| ---------------------------------------------------------------------------
+|                          FRAGMENTATION STATISTICS
+| ---------------------------------------------------------------------------
+|
+| total size of $I data:                                                651
+|
+| $I rows:                                                               58
+| estimated $I rows if optimal:                                          47
+| estimated row fragmentation:                                         19 %
+|
+| garbage docids:                                                         4
+| estimated garbage size:                                                52
+|
+| most fragmented tokens:
+|   MOLE (0:TEXT)                                                      67 %
+|   KUESTE (0:TEXT)                                                    67 %
+|   FAEHRE (0:TEXT)                                                    67 %
+|   DOKUMENT (0:TEXT)                                                  67 %
+|   LEUCHTTURM (0:TEXT)                                                50 %
+|   HAFEN (0:TEXT)                                                     50 %
+|   4 (0:TEXT)                                                         50 %
+|   27 (0:TEXT)                                                         0 %
+|   26 (0:TEXT)                                                         0 %
+|   25 (0:TEXT)                                                         0 %
+|   24 (0:TEXT)                                                         0 %
+|   23 (0:TEXT)                                                         0 %
+|   22 (0:TEXT)                                                         0 %
+|   21 (0:TEXT)                                                         0 %
+|   20 (0:TEXT)                                                         0 %
+|   2 (0:TEXT)                                                          0 %
+|   19 (0:TEXT)                                                         0 %
+|   18 (0:TEXT)                                                         0 %
+|   17 (0:TEXT)                                                         0 %
+|   16 (0:TEXT)                                                         0 %
+|
+INDEX_STATS ORT_DOSSIER_IX, frag_stats TRUE, XML: 20 ms, 22585 Zeichen
+Elemente:
+CTXREPORT                         1
+INDEX_STATS                       1
+STAT_FRAG_STATS                   1
+STAT_INDEX_NAME                   1
+STAT_INDEX_STATS                  1
+STAT_STATISTIC                    31
+STAT_TOKEN                        140
+STAT_TOKEN_LIST                   7
+STAT_TOKEN_STAT_BY_TYPE           3
+STAT_TOKEN_STAT_BY_TYPE_LIST      1
+STAT_TOKEN_STATISTIC              140
+STAT_TOKEN_STATS                  1
+STAT_TOKEN_TEXT                   140
+STAT_TOKEN_TYPE                   83
+Benannte Elemente (Attribut NAME):
+STAT_STATISTIC                "allocated docids"                                1x
+STAT_STATISTIC                "average frequency"                               3x
+STAT_STATISTIC                "average frequency per token"                     1x
+STAT_STATISTIC                "average $I rows per token"                       1x
+STAT_STATISTIC                "average rows"                                    3x
+STAT_STATISTIC                "average size"                                    3x
+STAT_STATISTIC                "average size per token"                          1x
+STAT_STATISTIC                "estimated garbage size"                          1x
+STAT_STATISTIC                "estimated $I rows if optimal"                    1x
+STAT_STATISTIC                "estimated row fragmentation"                     1x
+STAT_STATISTIC                "garbage docids"                                  1x
+STAT_STATISTIC                "$I rows"                                         2x
+STAT_STATISTIC                "indexed documents"                               1x
+STAT_STATISTIC                "total rows"                                      3x
+STAT_STATISTIC                "total size"                                      3x
+STAT_STATISTIC                "total size of $I data"                           1x
+STAT_STATISTIC                "unique tokens"                                   4x
+STAT_TOKEN_LIST               "most fragmented tokens"                          1x
+STAT_TOKEN_LIST               "most frequent tokens"                            4x
+STAT_TOKEN_LIST               "tokens with largest size"                        1x
+STAT_TOKEN_LIST               "tokens with most $I rows"                        1x
+| <CTXREPORT>
+| <INDEX_STATS>
+| <STAT_INDEX_NAME>&quot;CTX_DEMO&quot;.&quot;ORT_DOSSIER_IX&quot;</STAT_INDEX_NAME>
+| <STAT_INDEX_STATS>
+| <STAT_STATISTIC NAME="indexed documents">42</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="allocated docids">42</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="$I rows">2,695</STAT_STATISTIC>
+| </STAT_INDEX_STATS>
+| <STAT_TOKEN_STATS>
+| <STAT_STATISTIC NAME="unique tokens">2,695</STAT_STATISTIC>
+| <STAT_STATISTIC NAME="average $I rows per token">1.00</STAT_STATISTIC>
+| <STAT_TOKEN_LIST NAME="tokens with most $I rows">
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>4</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>3</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1990</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1990</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>199</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1827</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1827</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>182</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>17</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1634</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1634</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>163</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>15</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1401</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1401</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>140</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1362</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>1362</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>136</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>10</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>0:TEXT</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>1</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| </STAT_TOKEN_LIST>
+| <STAT_STATISTIC NAME="average size per token">6</STAT_STATISTIC>
+| <STAT_TOKEN_LIST NAME="tokens with largest size">
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEUCHT</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>104</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEUCH</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>104</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEUC</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>104</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEU</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>104</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>TURM</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>9:STEM</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>102</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>SCH</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>6:PREFIX</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>99</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| <STAT_TOKEN>
+| <STAT_TOKEN_TEXT>LEUCHTEN</STAT_TOKEN_TEXT>
+| <STAT_TOKEN_TYPE>9:STEM</STAT_TOKEN_TYPE>
+| <STAT_TOKEN_STATISTIC>99</STAT_TOKEN_STATISTIC>
+| </STAT_TOKEN>
+| ... (17686 Zeichen mehr)
+INDEX_STATS ORT_DOSSIER_IX, frag_stats FALSE, XML: 10 ms, 15192 Zeichen
+Elemente:
+CTXREPORT                         1
+INDEX_STATS                       1
+STAT_INDEX_NAME                   1
+STAT_INDEX_STATS                  1
+STAT_STATISTIC                    18
+STAT_TOKEN                        100
+STAT_TOKEN_LIST                   5
+STAT_TOKEN_STAT_BY_TYPE           3
+STAT_TOKEN_STAT_BY_TYPE_LIST      1
+STAT_TOKEN_STATISTIC              100
+STAT_TOKEN_STATS                  1
+STAT_TOKEN_TEXT                   100
+STAT_TOKEN_TYPE                   43
+Benannte Elemente (Attribut NAME):
+STAT_STATISTIC                "allocated docids"                                1x
+STAT_STATISTIC                "average frequency"                               3x
+STAT_STATISTIC                "average frequency per token"                     1x
+STAT_STATISTIC                "average $I rows per token"                       1x
+STAT_STATISTIC                "average rows"                                    3x
+STAT_STATISTIC                "$I rows"                                         1x
+STAT_STATISTIC                "indexed documents"                               1x
+STAT_STATISTIC                "total rows"                                      3x
+STAT_STATISTIC                "unique tokens"                                   4x
+STAT_TOKEN_LIST               "most frequent tokens"                            4x
+STAT_TOKEN_LIST               "tokens with most $I rows"                        1x
+=== E. Tokens direkt aus DR$...$I
+Erwartet fuer CTXS_PRUEF_DB_IX (lebend / Eintraege in $I): DOKUMENT, KUESTE, MOLE 37 / 41;
+FAEHRE 27 / 31; HAFEN 12 / 13; LEUCHTTURM 8 / 8; STURM 1 / 1
+TOKEN                         TYP    ZEILEN  SUMME TOKEN_COUNT
+DOKUMENT                      0           3                 41
+KUESTE                        0           3                 41
+MOLE                          0           3                 41
+FAEHRE                        0           3                 31
+HAFEN                         0           2                 13
+LEUCHTTURM                    0           2                  8
+4                             0           2                  2
+STURM                         0           1                  1
+1                             0           1                  1
+10                            0           1                  1
+11                            0           1                  1
+12                            0           1                  1
+Je Token-Typ:  TYP  TOKENS  ZEILEN  SUMME TOKEN_COUNT
+0        47      58                217
+(0 ms)
+$K: 37 Zeilen, $N (geloeschte DocIDs bis zum Optimieren): 4 Zeilen
+ORT_DOSSIER_IX:
+TOKEN                         TYP    ZEILEN  SUMME TOKEN_COUNT
+SCH                           6           1                 26
+LEU                           6           1                 21
+LEUC                          6           1                 21
+LEUCH                         6           1                 21
+LEUCHT                        6           1                 21
+LEUCHTEN                      9           1                 21
+LEUCHTTURM                    0           1                 21
+TURM                          9           1                 21
+WEI                           6           1                 21
+WEIS                          6           1                 19
+Je Token-Typ:  TYP  TOKENS  ZEILEN  SUMME TOKEN_COUNT
+0       755     755               1219
+6      1795    1795               3562
+9       145     145                303
+(20 ms)
+=== F. Fehler je Tag und Index (CTX_USER_INDEX_ERRORS)
+Insgesamt 0 Fehler,  bis
+Pruefung 2 fertig.
+
+PL/SQL-Prozedur erfolgreich abgeschlossen.
+

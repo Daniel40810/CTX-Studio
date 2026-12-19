@@ -1,0 +1,75 @@
+﻿N;TXT
+1001;ok create
+1002;ok rule1
+1003;ok rule2
+1004;ok rule4
+1005;ok rule5 innen
+1006;ok compile
+1007;nach compile: R1 lang=all typ=Schiff st=compiled cmt= | ((Kutter|Fähre|Seenotkreuzer) [A-ZÄÖÜ][a-zäöüß]+)
+1008;nach compile: R2 lang=german typ=leuchtturm st=compiled cmt=Probe-Kommentar | (Leuchtturm [A-Z][a-z]+)
+1009;nach compile: R4 lang=all typ=entfernung st=compiled cmt= | ([0-9]+ (Seemeilen|sm))
+1010;nach compile: R5 lang=all typ=ziel st=compiled cmt= | nach ([A-Z][a-z]+)
+1011;"ex1 [0]: <entities><entity id=""0"" offset=""4"" length=""12"" source=""UserRule"" ruleid=""1""><text>Kutter Hanna</text><type>Schiff</type></entity><entity id=""1"" offset=""81"" length=""17"" source=""UserRule"" ruleid=""1""><text>Kutter Möwedreht</text><type>Schiff</type></entity><entity id=""2"" offset=""23"" length=""12"" source=""UserRule"" ruleid=""4""><text>12 Seemeilen</text><type>entfernung</type></entity><entity id=""3"" offset=""41"" length=""5"" source=""UserRule"" ruleid=""5""><text>Husum</text><type>ziel</type></entity></entities>"
+1012;ok stop1
+1013;ok stop2 typ
+1014;stop vor compile: R1 lang=all typ=Schiff st=compiled cmt= | ((Kutter|Fähre|Seenotkreuzer) [A-ZÄÖÜ][a-zäöüß]+)
+1015;stop vor compile: R2 lang=german typ=leuchtturm st=compiled cmt=Probe-Kommentar | (Leuchtturm [A-Z][a-z]+)
+1016;stop vor compile: R4 lang=all typ=entfernung st=compiled cmt= | ([0-9]+ (Seemeilen|sm))
+1017;stop vor compile: R5 lang=all typ=ziel st=compiled cmt= | nach ([A-Z][a-z]+)
+1018;stop vor compile: S Kutter Möwe / schiff st=not compiled Probe
+1019;stop vor compile: S  / entfernung st=not compiled ganzer Typ
+1020;"ex2 stop vor compile [0]: <entities><entity id=""0"" offset=""4"" length=""12"" source=""UserRule"" ruleid=""1""><text>Kutter Hanna</text><type>Schiff</type></entity><entity id=""1"" offset=""81"" length=""17"" source=""UserRule"" ruleid=""1""><text>Kutter Möwedreht</text><type>Schiff</type></entity><entity id=""2"" offset=""23"" length=""12"" source=""UserRule"" ruleid=""4""><text>12 Seemeilen</text><type>entfernung</type></entity><entity id=""3"" offset=""41"" length=""5"" source=""UserRule"" ruleid=""5""><text>Husum</text><type>ziel</type></entity></entities>"
+1021;ok compile stops
+1022;stop nach compile: R1 lang=all typ=Schiff st=compiled cmt= | ((Kutter|Fähre|Seenotkreuzer) [A-ZÄÖÜ][a-zäöüß]+)
+1023;stop nach compile: R2 lang=german typ=leuchtturm st=compiled cmt=Probe-Kommentar | (Leuchtturm [A-Z][a-z]+)
+1024;stop nach compile: R4 lang=all typ=entfernung st=compiled cmt= | ([0-9]+ (Seemeilen|sm))
+1025;stop nach compile: R5 lang=all typ=ziel st=compiled cmt= | nach ([A-Z][a-z]+)
+1026;stop nach compile: S Kutter Möwe / schiff st=compiled Probe
+1027;stop nach compile: S  / entfernung st=compiled ganzer Typ
+1028;"ex3 stop nach compile [0]: <entities><entity id=""0"" offset=""4"" length=""12"" source=""UserRule"" ruleid=""1""><text>Kutter Hanna</text><type>schiff</type></entity><entity id=""1"" offset=""81"" length=""17"" source=""UserRule"" ruleid=""1""><text>Kutter Möwedreht</text><type>schiff</type></entity><entity id=""2"" offset=""41"" length=""5"" source=""UserRule"" ruleid=""5""><text>Husum</text><type>ziel</type></entity></entities>"
+1029;!! dict: ORA-20000: Oracle Text-Fehler: DRG-13710: Syntaxfehler im Dictionary 
+1030;"ex4 dict vor compile [0]: <entities><entity id=""0"" offset=""4"" length=""12"" source=""UserRule"" ruleid=""1""><text>Kutter Hanna</text><type>schiff</type></entity><entity id=""1"" offset=""81"" length=""17"" source=""UserRule"" ruleid=""1""><text>Kutter Möwedreht</text><type>schiff</type></entity><entity id=""2"" offset=""41"" length=""5"" source=""UserRule"" ruleid=""5""><text>Husum</text><type>ziel</type></entity></entities>"
+1031;ok compile dict
+1032;"ex5 dict nach compile [0]: <entities><entity id=""0"" offset=""4"" length=""12"" source=""UserRule"" ruleid=""1""><text>Kutter Hanna</text><type>schiff</type></entity><entity id=""1"" offset=""81"" length=""17"" source=""UserRule"" ruleid=""1""><text>Kutter Möwedreht</text><type>schiff</type></entity><entity id=""2"" offset=""58"" length=""11"" source=""UserDictionary""><text>Westerhever</text><type>leuchtturm</type></entity><entity id=""3"" offset=""41"" length=""5"" source=""UserRule"" ruleid=""5""><text>Husum</text><type>ziel</type></entity><entity id=""4"" offset=""74"" length=""5"" source=""UserDictionary""><text>Amrum</text><type>insel</type></entity><entity id=""5"" offset=""41"" length=""5"" source=""UserDictionary""><text>Husum</text><type>hafen</type></entity></entities>"
+1033;"ex5b german [0]: <entities><entity id=""0"" offset=""4"" length=""12"" source=""UserRule"" ruleid=""1""><text>Kutter Hanna</text><type>schiff</type></entity><entity id=""1"" offset=""81"" length=""17"" source=""UserRule"" ruleid=""1""><text>Kutter Möwedreht</text><type>schiff</type></entity><entity id=""2"" offset=""103"" length=""17"" source=""UserRule"" ruleid=""2""><text>Leuchtturm Kampen</text><type>leuchtturm</type></entity><entity id=""3"" offset=""58"" length=""11"" source=""UserDictionary""><text>Westerhever</text><type>leuchtturm</type></entity><entity id=""4"" offset=""41"" length=""5"" source=""UserRule"" ruleid=""5""><text>Husum</text><type>ziel</type></entity><entity id=""5"" offset=""74"" length=""5"" source=""UserDictionary""><text>Amrum</text><type>insel</type></entity><entity id=""6"" offset=""41"" length=""5"" source=""UserDictionary""><text>Husum</text><type>hafen</type></entity></entities>"
+1034;"!! dict2 ohne drop: ORA-20000: Oracle Text-Fehler: ORA-20000: Oracle Text-Fehler: DRG-13712: User Dictionary bereits geladen ORA-06512: in ""CTXSYS.DRUE"", Zeile 186 ORA-06512: in ""CTXSYS.DRIENTL"", Zeile 66 ORA-06512: in Zeile 1  "
+1035;ok compile dict2
+1036;"ex6 nach dict2 [0]: <entities><entity id=""0"" offset=""0"" length=""11"" source=""UserDictionary""><text>Westerhever</text><type>leuchtturm</type></entity><entity id=""1"" offset=""13"" length=""5"" source=""UserDictionary""><text>Amrum</text><type>insel</type></entity></entities>"
+1037;ok dict drop
+1038;ok compile drop
+1039;ex7 nach drop [0]: <entities></entities>
+1040;ok dict ohne language
+1041;"!! dict mit umlaut: ORA-20000: Oracle Text-Fehler: ORA-20000: Oracle Text-Fehler: DRG-13712: User Dictionary bereits geladen ORA-06512: in ""CTXSYS.DRUE"", Zeile 186 ORA-06512: in ""CTXSYS.DRIENTL"", Zeile 66 ORA-06512: in Zeile 1  "
+1042;ok compile u
+1043;"ex8 umlaut [0]: <entities><entity id=""0"" offset=""0"" length=""4"" source=""UserDictionary""><text>Sylt</text><type>insel</type></entity></entities>"
+1044;ok rule3 kaputt
+1045;ok compile kaputt
+1046;kaputt: R1 lang=all typ=Schiff st=compiled cmt= | ((Kutter|Fähre|Seenotkreuzer) [A-ZÄÖÜ][a-zäöüß]+)
+1047;kaputt: R2 lang=german typ=leuchtturm st=compiled cmt=Probe-Kommentar | (Leuchtturm [A-Z][a-z]+)
+1048;kaputt: R3 lang=all typ=wetter st=compiled cmt= | ((Sturm
+1049;kaputt: R4 lang=all typ=entfernung st=compiled cmt= | ([0-9]+ (Seemeilen|sm))
+1050;kaputt: R5 lang=all typ=ziel st=compiled cmt= | nach ([A-Z][a-z]+)
+1051;kaputt: S Kutter Möwe / schiff st=compiled Probe
+1052;kaputt: S  / entfernung st=compiled ganzer Typ
+1053;"!! ex9 kaputt: ORA-20000: Oracle Text-Fehler: DRG-10502: Index CTXS_PRUEF_EXT ist nicht vorhanden DRG-13707: Rule Engine konnte nicht geladen werden DRG-13735: Syntaxfehler in der Extraktionsregel: ""3"" "
+1054;"!! rule6 kaputt xml: ORA-20000: Oracle Text-Fehler: DRG-10502: Index CTXS_PRUEF_EXT ist nicht vorhanden DRG-13707: Rule Engine konnte nicht geladen werden DRG-13735: Syntaxfehler in der Extraktionsregel: ""3"" "
+1055;"!! rule7 doppelt: ORA-20000: Oracle Text-Fehler: DRG-10502: Index CTXS_PRUEF_EXT ist nicht vorhanden DRG-13707: Rule Engine konnte nicht geladen werden DRG-13735: Syntaxfehler in der Extraktionsregel: ""3"" "
+1056;ok remove 3
+1057;!! remove 6: ORA-20000: Oracle Text-Fehler: DRG-13702: Regel nicht gefunden
+1058;ok stop remove
+1059;nach remove: R1 lang=all typ=Schiff st=compiled cmt= | ((Kutter|Fähre|Seenotkreuzer) [A-ZÄÖÜ][a-zäöüß]+)
+1060;nach remove: R2 lang=german typ=leuchtturm st=compiled cmt=Probe-Kommentar | (Leuchtturm [A-Z][a-z]+)
+1061;nach remove: R3 lang=all typ=wetter st=to be deleted cmt= | ((Sturm
+1062;nach remove: R4 lang=all typ=entfernung st=compiled cmt= | ([0-9]+ (Seemeilen|sm))
+1063;nach remove: R5 lang=all typ=ziel st=compiled cmt= | nach ([A-Z][a-z]+)
+1064;nach remove: S Kutter Möwe / schiff st=compiled Probe
+1065;nach remove: S  / entfernung st=to be deleted ganzer Typ
+1066;ok compile r
+1067;nach compile r: R1 lang=all typ=Schiff st=compiled cmt= | ((Kutter|Fähre|Seenotkreuzer) [A-ZÄÖÜ][a-zäöüß]+)
+1068;nach compile r: R2 lang=german typ=leuchtturm st=compiled cmt=Probe-Kommentar | (Leuchtturm [A-Z][a-z]+)
+1069;nach compile r: R4 lang=all typ=entfernung st=compiled cmt= | ([0-9]+ (Seemeilen|sm))
+1070;nach compile r: R5 lang=all typ=ziel st=compiled cmt= | nach ([A-Z][a-z]+)
+1071;nach compile r: S Kutter Möwe / schiff st=compiled Probe
+1072;"ex10 [0]: <entities><entity id=""0"" offset=""4"" length=""12"" source=""UserRule"" ruleid=""1""><text>Kutter Hanna</text><type>schiff</type></entity><entity id=""1"" offset=""81"" length=""17"" source=""UserRule"" ruleid=""1""><text>Kutter Möwedreht</text><type>schiff</type></entity><entity id=""2"" offset=""23"" length=""12"" source=""UserRule"" ruleid=""4""><text>12 Seemeilen</text><type>entfernung</type></entity><entity id=""3"" offset=""41"" length=""5"" source=""UserRule"" ruleid=""5""><text>Husum</text><type>ziel</type></entity></entities>"
+1073;"ex cd_de [0]: <entities><entity id=""0"" offset=""4"" length=""11"" source=""UserRule"" ruleid=""6""><text>Fahre Amrum</text><type>schiffsname</type></entity></entities>"
+1074;ok drop

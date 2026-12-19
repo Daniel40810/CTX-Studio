@@ -1,0 +1,143 @@
+﻿N;TXT
+6001;190 start=212 import DRG-13710
+6002;190 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6003;191 start=213 import DRG-13710
+6004;191 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6005;192 start=214 import DRG-13710
+6006;192 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6007;193 start=215 import DRG-13710
+6008;193 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6009;194 start=216 import DRG-13710
+6010;194 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6011;195 start=217 import DRG-13710
+6012;195 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6013;196 start=218 import DRG-13710
+6014;196 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6015;197 start=219 import DRG-13710
+6016;197 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6017;198 start=220 import DRG-13710
+6018;198 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6019;199 start=221 import DRG-13710
+6020;199 -> <entities></entities>
+6021;200 start=222 import DRG-13710
+6022;200 -> <entities></entities>
+6023;201 start=223 import DRG-13710
+6024;201 -> <entities></entities>
+6025;202 start=224 import DRG-13710
+6026;202 -> <entities></entities>
+6027;203 start=225 import DRG-13710
+6028;203 -> <entities></entities>
+6029;204 start=226 import DRG-13710
+6030;204 -> <entities></entities>
+6031;205 start=227 import DRG-13710
+6032;205 -> <entities></entities>
+6033;206 start=228 import DRG-13710
+6034;206 -> <entities></entities>
+6035;207 start=229 import DRG-13710
+6036;207 -> <entities></entities>
+6037;208 start=230 import DRG-13710
+6038;208 -> <entities></entities>
+6039;209 start=231 import DRG-13710
+6040;209 -> <entities></entities>
+6041;210 start=232 import DRG-13710
+6042;210 -> <entities></entities>
+6043;211 start=233 import DRG-13710
+6044;211 -> <entities></entities>
+6045;212 start=234 import DRG-13710
+6046;212 -> <entities></entities>
+6047;213 start=235 import DRG-13710
+6048;213 -> <entities></entities>
+6049;214 start=236 import DRG-13710
+6050;214 -> <entities></entities>
+6051;215 start=237 import ok
+6052;215 -> <entities>[<text>Aaa</text><type>t</type>]</entities>
+6053;216 start=238 import ok
+6054;216 -> <entities>[<text>Aaa</text><type>a</type>]</entities>
+6055;217 start=239 import DRG-13710
+6056;217 -> <entities></entities>
+6057;218 start=240 import DRG-13710
+6058;218 -> <entities></entities>
+6059;219 start=241 import DRG-13710
+6060;219 -> <entities></entities>
+6061;220 start=242 import DRG-13710
+6062;220 -> <entities></entities>
+6063;221 start=243 import DRG-13710
+6064;221 -> <entities></entities>
+6065;222 start=244 import DRG-13710
+6066;222 -> <entities></entities>
+6067;223 start=245 import DRG-13710
+6068;223 -> <entities></entities>
+6069;224 start=246 import DRG-13710
+6070;224 -> <entities></entities>
+6071;225 start=247 import DRG-13710
+6072;225 -> <entities></entities>
+6073;226 start=248 import DRG-13710
+6074;226 -> <entities></entities>
+6075;227 start=249 import DRG-13710
+6076;227 -> <entities></entities>
+6077;228 start=250 import DRG-13710
+6078;228 -> <entities></entities>
+6079;229 start=251 import DRG-13710
+6080;229 -> <entities></entities>
+6081;230 start=252 import DRG-13710
+6082;230 -> <entities></entities>
+6083;231 start=253 import ok
+6084;231 -> <entities>[<text>Aa</text><type>ta</type>]</entities>
+6085;232 start=254 import ok
+6086;232 -> <entities>[<text>Aa</text><type>ta</type>]</entities>
+6087;233 start=255 import ok
+6088;233 -> <entities>[<text>Aa</text><type>ta</type>]</entities>
+6089;234 start=256 import DRG-13710
+6090;234 -> <entities></entities>
+6091;235 start=257 import DRG-13710
+6092;235 -> <entities></entities>
+6093;236 start=258 import DRG-13710
+6094;236 -> <entities></entities>
+6095;237 start=259 import DRG-13710
+6096;237 -> <entities></entities>
+6097;238 start=260 import DRG-13710
+6098;238 -> <entities></entities>
+6099;239 start=261 import DRG-13710
+6100;239 -> <entities></entities>
+6101;240 start=262 import DRG-13710
+6102;240 -> <entities></entities>
+6103;241 start=263 import DRG-13710
+6104;241 -> <entities></entities>
+6105;242 start=264 import DRG-13710
+6106;242 -> <entities></entities>
+6107;243 start=265 import DRG-13710
+6108;243 -> <entities></entities>
+6109;244 start=266 import DRG-13710
+6110;244 -> <entities></entities>
+6111;245 start=267 import DRG-13710
+6112;245 -> <entities></entities>
+6113;246 start=268 import DRG-13710
+6114;246 -> <entities></entities>
+6115;247 start=269 import DRG-13710
+6116;247 -> <entities></entities>
+6117;248 start=270 import DRG-13710
+6118;248 -> <entities></entities>
+6119;249 start=271 import ok
+6120;249 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6121;250 start=272 import ok
+6122;250 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6123;251 start=273 import ok
+6124;251 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6125;252 start=274 import ok
+6126;252 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6127;253 start=275 import ok
+6128;253 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6129;254 start=276 import ok
+6130;254 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6131;255 start=277 import ok
+6132;255 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6133;256 start=278 import ok
+6134;256 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6135;257 start=279 import ok
+6136;257 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6137;258 start=280 import ok
+6138;258 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6139;259 start=281 import ok
+6140;259 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>
+6141;260 start=282 import ok
+6142;260 -> <entities>[<text>Aaa</text><type>ta</type>]</entities>

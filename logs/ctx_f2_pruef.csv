@@ -1,0 +1,152 @@
+﻿N;TXT
+1;view: CTX_USER_EXTRACT_POLICIES (EPL_NAME)
+2;view: CTX_USER_EXTRACT_POLICY_VALUES (EPV_POLICY_NAME,EPV_CLASS,EPV_OBJECT,EPV_ATTRIBUTE,EPV_VALUE)
+3;view: CTX_USER_EXTRACT_RULES (ERL_POLICY_NAME,ERL_RULE_ID,ERL_RULE_SUBID,ERL_LANGUAGE,ERL_RULE,ERL_MODIFIER,ERL_TYPE,ERL_BREF,ERL_STATUS,ERL_COMMENTS)
+4;view: CTX_USER_EXTRACT_STOP_ENTITIES (ESE_POLICY_NAME,ESE_NAME,ESE_TYPE,ESE_STATUS,ESE_COMMENTS)
+5;view: CTX_USER_EXTRACT_TYPE (ERT_POL_ID,ERT_RULE_ID,ERT_TYPE_ID,ERT_TYPE,ERT_REFID)
+6;arg: ADD_EXTRACT_RULE# 1 POLICY_NAME VARCHAR2 IN def=N
+7;arg: ADD_EXTRACT_RULE# 2 RULE_ID NUMBER IN def=N
+8;arg: ADD_EXTRACT_RULE# 3 EXTRACTION_RULE VARCHAR2 IN def=N
+9;arg: ADD_STOP_ENTITY# 1 POLICY_NAME VARCHAR2 IN def=N
+10;arg: ADD_STOP_ENTITY# 2 ENTITY_NAME VARCHAR2 IN def=Y
+11;arg: ADD_STOP_ENTITY# 3 ENTITY_TYPE VARCHAR2 IN def=Y
+12;arg: ADD_STOP_ENTITY# 4 COMMENTS VARCHAR2 IN def=Y
+13;arg: COMPILE# 1 POLICY_NAME VARCHAR2 IN def=N
+14;arg: COMPILE# 2 COMPILE_CHOICE NUMBER IN def=Y
+15;arg: COMPILE# 3 LOCKING NUMBER IN def=Y
+16;arg: CREATE_EXTRACT_POLICY# 1 POLICY_NAME VARCHAR2 IN def=N
+17;arg: CREATE_EXTRACT_POLICY# 2 LEXER VARCHAR2 IN def=Y
+18;arg: CREATE_EXTRACT_POLICY# 3 INCLUDE_SUPPLIED_RULES PL/SQL BOOLEAN IN def=Y
+19;arg: CREATE_EXTRACT_POLICY# 4 INCLUDE_SUPPLIED_DICTIONARY PL/SQL BOOLEAN IN def=Y
+20;arg: DROP_EXTRACT_POLICY# 1 POLICY_NAME VARCHAR2 IN def=N
+21;arg: EXTRACT# 1 POLICY_NAME VARCHAR2 IN def=N
+22;arg: EXTRACT# 2 DOCUMENT CLOB IN def=N
+23;arg: EXTRACT# 3 LANGUAGE VARCHAR2 IN def=N
+24;arg: EXTRACT# 4 RESULT CLOB IN/OUT def=N
+25;arg: EXTRACT# 5 ENTITY_TYPE_LIST CLOB IN def=Y
+26;arg: EXTRACT# 6 LOCKING NUMBER IN def=Y
+27;arg: IMPORT_DICTIONARY# 1 POLICY_NAME VARCHAR2 IN def=N
+28;arg: IMPORT_DICTIONARY# 2 DATA CLOB IN def=N
+29;arg: IMPORT_DICTIONARY# 3 ISDROP PL/SQL BOOLEAN IN def=Y
+30;arg: REMOVE_EXTRACT_RULE# 1 POLICY_NAME VARCHAR2 IN def=N
+31;arg: REMOVE_EXTRACT_RULE# 2 RULE_ID NUMBER IN def=N
+32;arg: REMOVE_STOP_ENTITY# 1 POLICY_NAME VARCHAR2 IN def=N
+33;arg: REMOVE_STOP_ENTITY# 2 ENTITY_NAME VARCHAR2 IN def=Y
+34;arg: REMOVE_STOP_ENTITY# 3 ENTITY_TYPE VARCHAR2 IN def=Y
+35;"src: 4: LOCK_WAIT         	constant number := 0;"
+36;"src: 5: LOCK_NOWAIT       	constant number := 1;"
+37;"src: 6: LOCK_NOWAIT_ERROR 	constant number := 2;"
+38;"src: 8: COMPILE_ALL         	constant number := 0;"
+39;"src: 9: COMPILE_RULES       	constant number := 1;"
+40;"src: 10: COMPILE_STOP_ENTITIES	constant number := 2;"
+41;"src: 12: STATUS_NOTCOMPILED      constant number := 0;"
+42;"src: 13: STATUS_TOBEDELETED      constant number := 1;"
+43;"src: 14: STATUS_COMPILED         constant number := 2;"
+44;"src: 15: STATUS_SUBSET           constant number := 3;"
+45;docargs: CTX_DOC.SENTIMENT
+46;docargs: CTX_DOC.SENTIMENT_AGGREGATE
+47;saargs: SA_DROP_MODEL 1 MODEL_NAME VARCHAR2 def=N
+48;saargs: SA_TRAIN_MODEL 1 CLSFIER_NAME VARCHAR2 def=N
+49;saargs: SA_TRAIN_MODEL 2 INDEX_NAME VARCHAR2 def=N
+50;saargs: SA_TRAIN_MODEL 3 DOCID VARCHAR2 def=N
+51;saargs: SA_TRAIN_MODEL 4 CATTAB VARCHAR2 def=N
+52;saargs: SA_TRAIN_MODEL 5 CATDOCID VARCHAR2 def=N
+53;saargs: SA_TRAIN_MODEL 6 CATID VARCHAR2 def=N
+54;saargs: SA_TRAIN_MODEL 7 PREF_NAME VARCHAR2 def=Y
+55;val: CD_ENTITAETEN_DE LEXER/AUTO_LEXER ALTERNATE_SPELLING=NONE
+56;val: CD_ENTITAETEN_DE LEXER/AUTO_LEXER BASE_LETTER=NO
+57;val: CD_ENTITAETEN_DE LEXER/AUTO_LEXER LANGUAGE=english
+58;val: CD_ENTITAETEN_DE LEXER/AUTO_LEXER MIXED_CASE=YES
+59;val: CD_ENTITAETEN_DE LEXER/AUTO_LEXER PRINTJOINS=-*
+60;val: CD_ENTITAETEN_DE LEXER/AUTO_LEXER TIMEOUT=0
+61;val: CD_ENTITAETEN_DE STORAGE/ENTITY_STORAGE INCLUDE_DICTIONARY=NO
+62;val: CD_ENTITAETEN_DE STORAGE/ENTITY_STORAGE INCLUDE_RULES=NO
+63;val: CD_ENTITAETEN_EN LEXER/AUTO_LEXER ALTERNATE_SPELLING=NONE
+64;val: CD_ENTITAETEN_EN LEXER/AUTO_LEXER BASE_LETTER=NO
+65;val: CD_ENTITAETEN_EN LEXER/AUTO_LEXER LANGUAGE=english
+66;val: CD_ENTITAETEN_EN LEXER/AUTO_LEXER MIXED_CASE=YES
+67;val: CD_ENTITAETEN_EN LEXER/AUTO_LEXER PRINTJOINS=-*
+68;val: CD_ENTITAETEN_EN LEXER/AUTO_LEXER TIMEOUT=0
+69;val: CD_ENTITAETEN_EN STORAGE/ENTITY_STORAGE INCLUDE_DICTIONARY=YES
+70;val: CD_ENTITAETEN_EN STORAGE/ENTITY_STORAGE INCLUDE_RULES=YES
+71;rule: CD_ENTITAETEN_DE 1/0 lang=all typ=leuchtfeuer_kennung st=compiled bref=0 mod= | ((Blitzgruppe|Blitz|Unterbrochen|Gleichtakt|Funkel|Festfeuer)( (weis|rot|grun))+ [0-9]+(,[0-9]+)? s)
+72;rule: CD_ENTITAETEN_DE 2/0 lang=all typ=leuchtfeuer_kennung st=compiled bref=0 mod= | ((Oc|Fl|Iso|Q|VQ|Mo)(\([0-9]+\))?( [WRG]+)? [0-9]+(,[0-9]+)?s)
+73;rule: CD_ENTITAETEN_DE 3/0 lang=all typ=koordinate st=compiled bref=0 mod= | ([0-9]{1,2}#[0-9]{1,2}(,[0-9]+)?'[NS] [0-9]{1,3}#[0-9]{1,2}(,[0-9]+)?'[EOW])
+74;rule: CD_ENTITAETEN_DE 4/0 lang=all typ=datum st=compiled bref=0 mod= | ([0-9]{1,2}\.[0-9]{1,2}\.[0-9]{4})
+75;rule: CD_ENTITAETEN_DE 5/0 lang=all typ=datum st=compiled bref=0 mod= | ([0-9]{1,2}\. (Januar|Februar|Marz|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember) [0-9]{4})
+76;rule: CD_ENTITAETEN_DE 6/0 lang=all typ=schiffsname st=compiled bref=0 mod= | ((MS|FK|SK|Kutter|Fahre|Seenotkreuzer|Tonnenleger) [A-Z][a-z]+(-[A-Z][a-z]+)?)
+77;stop: CD_ENTITAETEN_DE Kutter Mowe / schiffsname st=compiled Probe: dieser Schiffsname wird ausgeblendet
+78;stop: CD_ENTITAETEN_EN  / day st=compiled Wochentage nicht als Entität ausgeben
+79;typ: 1369 1 0 leuchtfeuer_kennung 0
+80;typ: 1369 2 0 leuchtfeuer_kennung 0
+81;typ: 1369 3 0 koordinate 0
+82;typ: 1369 4 0 datum 0
+83;typ: 1369 5 0 datum 0
+84;typ: 1369 6 0 schiffsname 0
+85;ok create
+86;val neu: TIMEOUT=0 (LEXER/AUTO_LEXER)
+87;val neu: PRINTJOINS=-* (LEXER/AUTO_LEXER)
+88;val neu: BASE_LETTER=NO (LEXER/AUTO_LEXER)
+89;val neu: MIXED_CASE=YES (LEXER/AUTO_LEXER)
+90;val neu: ALTERNATE_SPELLING=NONE (LEXER/AUTO_LEXER)
+91;val neu: LANGUAGE=english (LEXER/AUTO_LEXER)
+92;val neu: INCLUDE_DICTIONARY=NO (STORAGE/ENTITY_STORAGE)
+93;val neu: INCLUDE_RULES=NO (STORAGE/ENTITY_STORAGE)
+94;ok rule1 xSchiff
+95;ok rule2 ohne x
+96;ok rule3 kaputt
+97;ok rule4 seemeilen
+98;rules vor: 1/0 lang=all typ=xSchiff st=not compiled | ((Kutter|Fähre|Seenotkreuzer) [A-Z][a-zäöü]+)
+99;rules vor: 2/0 lang=all typ=Leuchtturm st=not compiled | (Leuchtturm [A-Z][a-z]+)
+100;rules vor: 3/0 lang=all typ=xWetter st=not compiled | ((Sturm
+101;rules vor: 4/0 lang=all typ=xEntfernung st=not compiled | (([0-9]+) (Seemeilen|sm))
+102;ok compile
+103;rules nach: 1/0 typ=xSchiff st=compiled cmt=
+104;rules nach: 2/0 typ=Leuchtturm st=compiled cmt=
+105;rules nach: 3/0 typ=xWetter st=compiled cmt=
+106;rules nach: 4/0 typ=xEntfernung st=compiled cmt=
+107;"!! stop add: ORA-20000: Oracle Text-Fehler: DRG-10502: Index CTXS_PRUEF_EXT ist nicht vorhanden DRG-13707: Rule Engine konnte nicht geladen werden DRG-13735: Syntaxfehler in der Extraktionsregel: ""3"" "
+108;"!! stop add ohne typ: ORA-20000: Oracle Text-Fehler: DRG-10502: Index CTXS_PRUEF_EXT ist nicht vorhanden DRG-13707: Rule Engine konnte nicht geladen werden DRG-13735: Syntaxfehler in der Extraktionsregel: ""3"" "
+109;"!! dict: ORA-20000: Oracle Text-Fehler: DRG-13710: Syntaxfehler im Dictionary ORA-20000: Oracle Text-Fehler: DRG-10502: Index CTXS_PRUEF_EXT ist nicht vorhanden DRG-13707: Rule Engine konnte nicht geladen werden DRG-13735: Syntaxfehler in der Extraktionsregel: ""3""  ORA-06512: in ""CTXSYS.DRUE"", Zeile 186 ORA-06512: in ""CTXSYS.DRIENT "
+110;"!! compile2: ORA-20000: Oracle Text-Fehler: DRG-50857: oracle error in ctx_entity.compile ORA-20000: Oracle Text-Fehler: DRG-10502: Index CTXS_PRUEF_EXT ist nicht vorhanden DRG-13707: Rule Engine konnte nicht geladen werden DRG-13735: Syntaxfehler in der Extraktionsregel: ""3"" "
+111;rules nach2: 1 st=compiled
+112;rules nach2: 2 st=compiled
+113;rules nach2: 3 st=compiled
+114;rules nach2: 4 st=compiled
+115;obj: TABLE CTXS_PRUEF_OUT
+116;!! extract german: ORA-06537: OUT-Bind-Variable an IN-Position gebunden
+117;!! extract english: ORA-06537: OUT-Bind-Variable an IN-Position gebunden
+118;!! extract cd_de: ORA-06537: OUT-Bind-Variable an IN-Position gebunden
+119;ok remove rule3
+120;!! remove stop: ORA-20000: Oracle Text-Fehler: DRG-13711: Stopp-Entity nicht gefunden
+121;nach remove: R1 st=compiled
+122;nach remove: R2 st=compiled
+123;nach remove: R3 st=to be deleted
+124;nach remove: R4 st=compiled
+125;ok compile3
+126;nach compile3: R1 st=compiled
+127;nach compile3: R2 st=compiled
+128;nach compile3: R4 st=compiled
+129;!! extract nach remove: ORA-06537: OUT-Bind-Variable an IN-Position gebunden
+130;"!! dict ersetzen: ORA-20000: Oracle Text-Fehler: ORA-20000: Oracle Text-Fehler: DRG-13713: Kein User Dictionary geladen ORA-06512: in ""CTXSYS.DRUE"", Zeile 186 ORA-06512: in ""CTXSYS.DRIENTL"", Zeile 252 ORA-06512: in Zeile 1  "
+131;ok compile4
+132;!! extract nach dict ersetzen: ORA-06537: OUT-Bind-Variable an IN-Position gebunden
+133;ok create2 supplied
+134;val2: TIMEOUT=0 (LEXER/AUTO_LEXER)
+135;val2: PRINTJOINS=-* (LEXER/AUTO_LEXER)
+136;val2: BASE_LETTER=NO (LEXER/AUTO_LEXER)
+137;val2: MIXED_CASE=YES (LEXER/AUTO_LEXER)
+138;val2: ALTERNATE_SPELLING=NONE (LEXER/AUTO_LEXER)
+139;val2: LANGUAGE=english (LEXER/AUTO_LEXER)
+140;val2: INCLUDE_DICTIONARY=YES (STORAGE/ENTITY_STORAGE)
+141;val2: INCLUDE_RULES=YES (STORAGE/ENTITY_STORAGE)
+142;rules2: 0 Regeln, typen 0
+143;!! extract2 ohne compile: ORA-06537: OUT-Bind-Variable an IN-Position gebunden
+144;ok drop2
+145;ok drop1
+146;obj danach: 0
+147;autolex CD_ENTITAETEN_EN auf DR$POLICY_TAB
+148;!! senti 1: ORA-00942: Tabelle oder View nicht vorhanden
+149;!! senti 2: ORA-00942: Tabelle oder View nicht vorhanden
+150;!! senti 3: ORA-00942: Tabelle oder View nicht vorhanden
+151;!! senti 4: ORA-00942: Tabelle oder View nicht vorhanden

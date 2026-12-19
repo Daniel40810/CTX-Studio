@@ -1,0 +1,28 @@
+﻿N;TXT
+7001;T1 temp S=245: ok (7.8s) fehlt k an 270
+7002;T2 tabelle S=245: ok (4.0s) fehlt k an 270
+7003;T3 umlaut S=250: ok (3.9s) nichts
+7004;T4 kopf+40 S=245: ok (3.9s) fehlt k an 270
+7005;T5 kopf+40 S=285: ok (3.9s) intakt
+7006;S=271: ok (3.9s) intakt
+7007;S=297: ok (3.9s) intakt
+7008;S=323: ok (4.1s) intakt
+7009;S=349: ok (3.9s) intakt
+7010;S=375: ok (3.9s) intakt
+7011;S=401: ok (3.9s) intakt
+7012;S=427: ok (3.9s) intakt
+7013;S=453: DRG-13710 (3.9s) intakt
+7014;S=479: DRG-13710 (3.9s) nichts
+7015;S=505: ok (3.9s) fehlt v an 541
+7016;S=531: DRG-13710 (3.9s) nichts
+7017;S=557: ok (3.8s) intakt
+7018;S=583: ok (4.0s) intakt
+7019;S=609: ok (3.9s) intakt
+7020;S=635: ok (3.9s) intakt
+7021;S=661: ok (3.9s) intakt
+7022;S=687: ok (4.0s) intakt
+7023;S=713: ok (3.9s) intakt
+7024;S=739: DRG-13710 (3.9s) intakt
+7025;S=765: DRG-13710 (4.0s) nichts
+7026;S=791: ok (3.9s) fehlt g an 812
+7027;fertig

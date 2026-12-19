@@ -1,0 +1,23 @@
+﻿N;TXT
+3001;V1 3x3typ: ok
+3002;V1 3x3typ -> <entities>[<text>Aaa</text><type>ta</type></entity>[<text>Bbb</text><type>tb</type></entity>[<text>Ccc</text><type>tc</type></entity></entities>
+3003;V2 3x1typ: ok
+3004;V2 3x1typ -> <entities>[<text>Aaa</text><type>ta</type></entity>[<text>Bbb</text><type>ta</type></entity>[<text>Ccc</text><type>ta</type></entity></entities>
+3005;V3 5x1typ: ORA-20000: Oracle Text-Fehler: DRG-13710: Syntaxfehler im Dictionary 
+3006;V3 5x1typ -> <entities>[<text>Aaa</text><type>ta</type></entity>[<text>Bbb</text><type>ta</type></entity>[<text>Ccc</text><type>ta</type></entity>[<text>Ddd</text><type>ta</type></entity></entities>
+3007;V4 2x2typ: ok
+3008;V4 2x2typ -> <entities>[<text>Aaa</text><type>ta</type></entity>[<text>Bbb</text><type>tb</type></entity></entities>
+3009;V5 umlaut: ok
+3010;V5 umlaut -> <entities>[<text>Föhr</text><type>ta</type></entity></entities>
+3011;V6 umbruch: ok
+3012;V6 umbruch -> <entities>[<text>Aaa</text><type>ta</type></entity></entities>
+3013;V7 mehrwort: ok
+3014;V7 mehrwort -> <entities>[<text>Hallig Hooge</text><type>ta</type></entity></entities>
+3015;V8 dup nachbar: ok
+3016;V8 dup nachbar -> <entities>[<text>Aaa</text><type>ta</type></entity>[<text>Bbb</text><type>ta</type></entity>[<text>Aaa</text><type>tb</type></entity></entities>
+3017;V9 4x4typ: ok
+3018;V9 4x4typ -> <entities>[<text>Aaa</text><type>ta</type></entity>[<text>Bbb</text><type>tb</type></entity>[<text>Ccc</text><type>tc</type></entity>[<text>Ddd</text><type>td</type></entity></entities>
+3019;V10 alt: ok
+3020;V10 alt -> <entities>[<text>Aaa</text><type>ta</type></entity>[<text>Bbb</text><type>ta</type><normal><value>AAA</value></normal></entity></entities>
+3021;V11 multitype: ok
+3022;V11 multitype -> <entities>[<text>Aaa</text><type>ta</type></entity>[<text>Aaa</text><type>tb</type></entity></entities>

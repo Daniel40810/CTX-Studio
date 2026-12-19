@@ -1,0 +1,17 @@
+=== Pruefung G0-1: Testindex mit bekannten Haeufigkeiten
+Schub 1: 30 Dokumente, Index angelegt       $I-Zeilen   36, Tokens   36
+Schub 2: +10 Dokumente, SYNC                $I-Zeilen   52, Tokens   46
+Schub 3: -3 Dokumente, 1 geaendert, SYNC    $I-Zeilen   58, Tokens   47
+Dokumente in der Tabelle: 37 (erwartet 37)
+IDX_DOCID_COUNT: 41
+DR$CTXS_PRUEF_DB_IX$B            1 Zeilen
+DR$CTXS_PRUEF_DB_IX$C            0 Zeilen
+DR$CTXS_PRUEF_DB_IX$I           58 Zeilen
+DR$CTXS_PRUEF_DB_IX$K           37 Zeilen
+DR$CTXS_PRUEF_DB_IX$N            4 Zeilen
+DR$CTXS_PRUEF_DB_IX$Q            0 Zeilen
+DR$CTXS_PRUEF_DB_IX$U            0 Zeilen
+Pruefung 1 fertig.
+
+PL/SQL-Prozedur erfolgreich abgeschlossen.
+

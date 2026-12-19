@@ -1,0 +1,48 @@
+=== Pruefung G2-7: CTX_REPORT nach einem Fehler im selben und im naechsten Aufruf
+Sitzung: SID 856, Benutzer CTX_DEMO
+Aufruf A: ein Aufruf, nur Erfolge (geht ein zweites INDEX_STATS im selben Aufruf?)
+A1 INDEX_STATS Testindex                                                ok, 20 ms, 5687 Zeichen
+A2 INDEX_STATS Testindex nochmal                                        ok, 0 ms, 5687 Zeichen
+A3 INDEX_STATS NOTIZ_IX (CONTEXT2)                                      ok, 0 ms, 5621 Zeichen
+A4 TOKEN_INFO Testindex FAEHRE                                          ok, 0 ms, 8003 Zeichen
+A5 INDEX_SIZE Testindex                                                 ok, 0 ms, 5668 Zeichen
+A6 INDEX_STATS Testindex                                                ok, 20 ms, 5687 Zeichen
+Aufruf B: ein Aufruf: Fehler von INDEX_STATS (DRG-13102), danach alles im selben Aufruf
+B1 INDEX_STATS FUNKSPRUCH_IX ohne Partition (Fehler erwartet)           ORA-20000: Oracle Text-Fehler: / DRG-13102: Name von Index-Partition muss angegeben werden / ORA-06512: in "CTXSYS.DRUE", Zeile 186 / ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+B2 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+B3 INDEX_STATS FUNKSPRUCH_IX Partition P2024                            ok, 0 ms, 7830 Zeichen
+B4 TOKEN_INFO Testindex FAEHRE                                          ok, 0 ms, 8003 Zeichen
+B5 INDEX_SIZE Testindex                                                 ok, 20 ms, 5668 Zeichen
+B6 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+Aufruf C: neuer Aufruf
+C1 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+Aufruf D: ein Aufruf: Fehler von TOKEN_INFO auf SDATA-Marker (DRG-12700)
+D1 TOKEN_INFO SCHIFF_JSON_IX DR$NOTNULL Typ 101 (Fehler erwartet)       ORA-20000: Oracle Text-Fehler: / DRG-12700: Seed-Wort muss ein einzelnes Wort sein /  / ORA-06512: in "CTXSYS.DRUE", Zeile 186 / ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 740
+D2 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+D3 TOKEN_INFO Testindex FAEHRE                                          ok, 0 ms, 8003 Zeichen
+Aufruf E: neuer Aufruf
+E1 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+Aufruf F: ein Aufruf: Fehler von TOKEN_INFO auf CTXCAT (DRG-11119)
+F1 TOKEN_INFO SEEWETTER_CAT_IX (Fehler erwartet)                        ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt / ORA-06512: in "CTXSYS.DRUE", Zeile 186 / ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 740
+F2 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+Aufruf G: neuer Aufruf
+G1 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+Aufruf H: ein Aufruf: Fehler von INDEX_STATS auf CTXCAT (DRG-11119)
+H1 INDEX_STATS SEEWETTER_CAT_IX (Fehler erwartet)                       ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt / ORA-06512: in "CTXSYS.DRUE", Zeile 186 / ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+H2 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+H3 TOKEN_INFO Testindex FAEHRE                                          ok, 0 ms, 8003 Zeichen
+Aufruf I: neuer Aufruf
+I1 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+Aufruf J: wie Pruefung 5, Abschnitt 5, aber als eigener Aufruf ohne Fehler davor
+J1 INDEX_STATS ORT_DOSSIER_IX, part_name => NULL, list_size 20          ok, 0 ms, 22585 Zeichen
+J2 INDEX_STATS ORT_DOSSIER_IX, part_name => NULL, list_size 100         ok, 30 ms, 101221 Zeichen
+Aufruf K: ein Aufruf: EST_FRAG_STATS mit normalem INDEX_STATS gemischt
+K1 INDEX_STATS Testindex EST_FRAG_STATS                                 ok, 10 ms, 178 Zeichen
+K2 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+K3 INDEX_STATS Testindex EST_FRAG_STATS                                 ok, 0 ms, 178 Zeichen
+Aufruf L: ein Aufruf: Fehler, danach EST_FRAG_STATS (wie in G0?)
+L1 INDEX_STATS FUNKSPRUCH_IX ohne Partition (Fehler erwartet)           ORA-20000: Oracle Text-Fehler: / DRG-13102: Name von Index-Partition muss angegeben werden / ORA-06512: in "CTXSYS.DRUE", Zeile 186 / ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+L2 INDEX_STATS Testindex EST_FRAG_STATS                                 ok, 0 ms, 178 Zeichen
+Aufruf M: neuer Aufruf
+M1 INDEX_STATS Testindex                                                ok, 0 ms, 5687 Zeichen
+Pruefung 7 fertig.

@@ -1,0 +1,162 @@
+=== Pruefung G0-4, Sitzung A
+=== 1. EST-Auswertungen mit vollem Fehlerstapel
+IDX_QUERY_STATS_ENABLED = YES
+EST_FRAG_STATS XML            Fehler, voller Stapel:
+ORA-20000: Oracle Text-Fehler:
+ORA-06512: in "CTXSYS.DRUE", Zeile 186
+ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+bt: ORA-06512: in "CTXSYS.DRUE", Zeile 186
+bt: ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+bt: ORA-06512: in Zeile 56
+EST_FRAG_STATS TEXT           Fehler, voller Stapel:
+ORA-20000: Oracle Text-Fehler:
+ORA-06512: in "CTXSYS.DRUE", Zeile 186
+ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+bt: ORA-06512: in "CTXSYS.DRUE", Zeile 186
+bt: ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+bt: ORA-06512: in Zeile 56
+EST_FREQUENT_TOKENS XML       Fehler, voller Stapel:
+ORA-20000: Oracle Text-Fehler:
+ORA-06512: in "CTXSYS.DRUE", Zeile 186
+ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+bt: ORA-06512: in "CTXSYS.DRUE", Zeile 186
+bt: ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+bt: ORA-06512: in Zeile 56
+EST_SLOWEST_QUERIES XML       Fehler, voller Stapel:
+ORA-20000: Oracle Text-Fehler:
+ORA-06512: in "CTXSYS.DRUE", Zeile 186
+ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+bt: ORA-06512: in "CTXSYS.DRUE", Zeile 186
+bt: ORA-06512: in "CTXSYS.CTX_REPORT", Zeile 586
+bt: ORA-06512: in Zeile 56
+=== 2. Query-Log in Sitzung A
+Sitzung A: SID 856, Trace C:\ORACLE\DB21C\diag\rdbms\orcl\orcl\trace\orcl_ora_19804.trc
+vor START_QUERY_LOG, mit Treffern                   1 Zeilen
+3x  Faehre
+START_QUERY_LOG ok, LOGFILENAME C:\ORACLE\DB21C\diag\rdbms\orcl\orcl\trace\orcl_ora_19804.trc
+Abfrage Leuchtturm     2x    8 Treffer
+Abfrage Gibtsnicht     1x    0 Treffer
+waehrend des Loggens, mit Treffern                  2 Zeilen
+3x  Faehre
+2x  Leuchtturm
+Abfrage Mole           1x   37 Treffer
+END_QUERY_LOG ok
+nach END, mit Treffern (erwartet Leuchtturm 2, Mole 3 Zeilen
+3x  Faehre
+2x  Leuchtturm
+1x  Mole
+nach END, ohne Treffer (erwartet Gibtsnicht 1)      2 Zeilen
+1x  Nichtda
+1x  Gibtsnicht
+nach END, seltenste mit Treffern                    3 Zeilen
+1x  Mole
+2x  Leuchtturm
+3x  Faehre
+nach END, alle Indizes (indexname NULL)             3 Zeilen
+3x  Faehre
+2x  Leuchtturm
+1x  Mole
+nach END, anderer Logname                           3 Zeilen
+3x  Faehre
+2x  Leuchtturm
+1x  Mole
+=== 3. Woher die 7,6 s der Uebersicht kommen
+a) Belegung je Index (4 Unterabfragen):     7290 ms fuer 24 Indizes, 17344 KB
+b) $I zaehlen je Index:                        0 ms
+c) Fehler zaehlen je Index:                    0 ms
+d) eine Sammelabfrage fuer alle Indizes:    1620 ms, 27 Indizes
+abweichend: (ohne Namen)                      16896 KB gegen einzeln 0 KB
+Summe 39424 KB, Abweichungen gegen a): 1
+CTXS_PRUEF_DB_IX                      896 KB   11 Segmente
+CTXS_PRUEF_SA_B_IX                    640 KB    7 Segmente
+CTXS_PRUEF_SA_IX                      640 KB    7 Segmente
+DATEI_IX                             1024 KB   10 Segmente
+DOKUMENT_IX                          1024 KB   10 Segmente
+DR$CTXS_PRUEF_SA_DOKU$RS              640 KB    7 Segmente
+DR$CTXS_PRUEF_SA_SENT$RS              640 KB    7 Segmente
+DR$CTXS_PRUEF_SA_SENT_2$RS            640 KB    7 Segmente
+FUNKSPRUCH_IX#0001                    832 KB   10 Segmente
+FUNKSPRUCH_IX#0002                    832 KB   10 Segmente
+FUNKSPRUCH_IX#0003                    960 KB   12 Segmente
+FUNKSPRUCH_IX#0004                    640 KB    7 Segmente
+HANDBUCH_HTML_IX                      832 KB    9 Segmente
+HANDBUCH_XML_IX                       768 KB    9 Segmente
+KLASSE_REGEL_IX                       704 KB    8 Segmente
+KLASSE_SVM_IX                         832 KB    8 Segmente
+LEUCHTTURM_IX                        1792 KB   17 Segmente
+LOGBUCH_IX                            768 KB    9 Segmente
+MELDUNG_IX                           1216 KB    9 Segmente
+NOTIZ_IX                              640 KB    7 Segmente
+ORT_DOSSIER_IX                       1216 KB    9 Segmente
+ORT_TEXT_IX                          1152 KB   11 Segmente
+SAGE_IX                               768 KB    9 Segmente
+SCHIFF_JSON_IX                       1216 KB   13 Segmente
+SEEWETTER_CAT_IX                      512 KB    8 Segmente
+WARNREGEL_IX                          704 KB    8 Segmente
+(ohne Namen)                        16896 KB   44 Segmente
+e) INDEX_SIZE je Index:                      470 ms, 20 ok, 4 Fehler
+=== 4. INDEX_STATS, INDEX_SIZE und $I auf CONTEXT2, CTXCAT, CTXRULE
+NOTIZ_IX (CONTEXT2)
+Tabellen: $B $C $G $I $K $N $Q $U
+$I: 64 Zeilen
+INDEX_STATS: ORA-20000: Oracle Text-Fehler: /
+INDEX_SIZE ok, 40 ms, 18 Objekte
+SCHIFF_JSON_IX (CONTEXT2)
+Tabellen: $B $C $DG $G $I $K $N $Q $SN $ST $U
+$I: 139 Zeilen
+INDEX_STATS: ORA-20000: Oracle Text-Fehler: /
+INDEX_SIZE ok, 10 ms, 28 Objekte
+SEEWETTER_CAT_IX (CTXCAT)
+Tabellen: $I
+$I: 240 Zeilen
+INDEX_STATS: ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt
+INDEX_SIZE ok, 0 ms, 8 Objekte
+KLASSE_REGEL_IX (CTXRULE)
+Tabellen: $I $K $N $U
+$I: 56 Zeilen
+INDEX_STATS: ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt
+INDEX_SIZE ok, 10 ms, 10 Objekte
+KLASSE_SVM_IX (CTXRULE)
+Tabellen: $I $K $N $U
+$I: 692 Zeilen
+INDEX_STATS: ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt
+INDEX_SIZE ok, 0 ms, 10 Objekte
+WARNREGEL_IX (CTXRULE)
+Tabellen: $I $K $N $U
+$I: 14 Zeilen
+INDEX_STATS: ORA-20000: Oracle Text-Fehler: / DRG-11119: Vorgang wird von diesem Indextyp nicht unterstützt
+INDEX_SIZE ok, 20 ms, 10 Objekte
+=== 5. Testfehler fuer den Fehler-Trend (CTXRULE mit falschen Regeln)
+--  alten Testindex entfernen (falls da): ORA-01418: Angegebener Index ist nicht vorhanden
+--  alte Regeltabelle entfernen (falls da): ORA-00942: Tabelle oder View nicht vorhanden
+ok  CREATE INDEX ctxs_pruef_db_rx (CTXRULE, 2 gute und 3 falsche Regeln)
+Fehler nach CREATE INDEX:
+2026-12-18 22:41:03  AAAeNPAAMAABpRnAAC  DRG-11301: Fehler beim Indexieren von Dokument / DRG-11302: Dokument ist möglicherweise partiell indexiert / DRG-50901: Syntaxfehler bei Textabfrageparser in Ze
+2026-12-18 22:41:03  AAAeNPAAMAABpRnAAD  DRG-11301: Fehler beim Indexieren von Dokument / DRG-11302: Dokument ist möglicherweise partiell indexiert / DRG-50901: Syntaxfehler bei Textabfrageparser in Ze
+2026-12-18 22:41:03  AAAeNPAAMAABpRnAAE  DRG-11301: Fehler beim Indexieren von Dokument / DRG-11302: Dokument ist möglicherweise partiell indexiert / DRG-50901: Syntaxfehler bei Textabfrageparser in Ze
+ok  SYNC mit 1 guten und 1 falschen Regel
+Fehler nach SYNC:
+2026-12-18 22:41:03  AAAeNPAAMAABpRnAAC  DRG-11301: Fehler beim Indexieren von Dokument / DRG-11302: Dokument ist möglicherweise partiell indexiert / DRG-50901: Syntaxfehler bei Textabfrageparser in Ze
+2026-12-18 22:41:03  AAAeNPAAMAABpRnAAD  DRG-11301: Fehler beim Indexieren von Dokument / DRG-11302: Dokument ist möglicherweise partiell indexiert / DRG-50901: Syntaxfehler bei Textabfrageparser in Ze
+2026-12-18 22:41:03  AAAeNPAAMAABpRnAAE  DRG-11301: Fehler beim Indexieren von Dokument / DRG-11302: Dokument ist möglicherweise partiell indexiert / DRG-50901: Syntaxfehler bei Textabfrageparser in Ze
+MATCHES auf "Die Faehre im Hafen am Leuchtturm": 3 Regeln greifen (erwartet 3)
+Trend-Grundlage: 2026-12-18 22:41  CTXS_PRUEF_DB_RX        3
+Sitzung A fertig.
+
+PL/SQL-Prozedur erfolgreich abgeschlossen.
+
+=== Pruefung G0-4, Sitzung B
+=== 6. Query-Log in einer neuen Sitzung B
+Sitzung B: SID 856, Trace C:\ORACLE\DB21C\diag\rdbms\orcl\orcl\trace\orcl_ora_28752.trc
+Sitzung A hatte: C:\ORACLE\DB21C\diag\rdbms\orcl\orcl\trace\orcl_ora_19804.trc
+B ohne eigenes Loggen, mit Treffern                 0 Zeilen
+B ohne eigenes Loggen, ohne Treffer                 0 Zeilen
+B mit vollem Pfad der Trace-Datei von A             0 Zeilen
+B mit Dateiname der Trace-Datei von A               0 Zeilen
+Abfrage Hafen          2x   12 Treffer
+B nach eigenem Loggen (erwartet nur Hafen 2)        1 Zeilen
+2x  Hafen
+Pruefung 4 fertig.
+
+PL/SQL-Prozedur erfolgreich abgeschlossen.
+

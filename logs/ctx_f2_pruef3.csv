@@ -1,0 +1,75 @@
+﻿N;TXT
+2001;ok create
+2002;ok rule 10 d10
+2003;ok rule 11 d11
+2004;ok rule 12 d12
+2005;ok rule 13 d13
+2006;ok rule 14 d14
+2007;ok rule 15 d15
+2008;ok rule 16 d16
+2009;ok rule 17 d17
+2010;ok rule 18 d18
+2011;ok rule 19 d19
+2012;ok rule 20 d20
+2013;ok compile
+2014;"regex [0]: <entities><entity id=""0"" offset=""22"" length=""10"" source=""UserRule"" ruleid=""12""><text>4 Mai 2025</text><type>d12</type></entity><entity id=""1"" offset=""39"" length=""10"" source=""UserRule"" ruleid=""13""><text>12.05.2025</text><type>d13</type></entity><entity id=""2"" offset=""24"" length=""3"" source=""UserRule"" ruleid=""16""><text>Mai</text><type>d16</type></entity><entity id=""3"" offset=""6"" length=""3"" source=""UserRule"" ruleid=""16""><text>Mai</text><type>d16</type></entity><entity id=""4"" offset=""72"" length=""14"" source=""UserRule"" ruleid=""17""><text>funk@kueste.de</text><type>d17</type></entity><entity id=""5"" offset=""88"" length=""12"" source=""UserRule"" ruleid=""18""><text>kutter moewe</text><type>d18</type></entity><entity id=""6"" offset=""116"" length=""11"" source=""UserRule"" ruleid=""19""><text>Hafen Husum</text><type>d19</type></entity><entity id=""7"" offset=""135"" length=""5"" source=""UserRule"" ruleid=""20""><text>Föhr</text><type>d20</type></entity></entities>"
+2015;ok remove 18
+2016;!! rule 18 d18neu: ORA-20000: Oracle Text-Fehler: ORA-00001: Unique Constraint (CTXSYS.SYS_C006994) verletzt  
+2017;nach readd vor compile: R10/0 typ=d10 st=compiled | ([0-9]+\. Mai [0-9]+)
+2018;nach readd vor compile: R11/0 typ=d11 st=compiled | ([0-9]{1,2}\. Mai [0-9]{4})
+2019;nach readd vor compile: R12/0 typ=d12 st=compiled | ([0-9]+ Mai [0-9]+)
+2020;nach readd vor compile: R13/0 typ=d13 st=compiled | ([0-9]{1,2}\.[0-9]{1,2}\.[0-9]{4})
+2021;nach readd vor compile: R14/0 typ=d14 st=compiled | (Blitz( (weis|rot))+ [0-9]+ s)
+2022;nach readd vor compile: R15/0 typ=d15 st=compiled | (Blitz weis [0-9]+ s)
+2023;nach readd vor compile: R16/0 typ=d16 st=compiled | (Mai)
+2024;nach readd vor compile: R17/0 typ=d17 st=compiled | (\w+@\w+\.\w+)
+2025;nach readd vor compile: R18/0 typ=d18 st=to be deleted | (kutter [a-z]+)
+2026;nach readd vor compile: R19/0 typ=d19 st=compiled | (Hafen [A-Z][a-z]+)
+2027;nach readd vor compile: R20/0 typ=d20 st=compiled | Insel ([A-Z][a-zö]+)
+2028;ok compile2
+2029;nach readd compile: R10/0 typ=d10 st=compiled | ([0-9]+\. Mai [0-9]+)
+2030;nach readd compile: R11/0 typ=d11 st=compiled | ([0-9]{1,2}\. Mai [0-9]{4})
+2031;nach readd compile: R12/0 typ=d12 st=compiled | ([0-9]+ Mai [0-9]+)
+2032;nach readd compile: R13/0 typ=d13 st=compiled | ([0-9]{1,2}\.[0-9]{1,2}\.[0-9]{4})
+2033;nach readd compile: R14/0 typ=d14 st=compiled | (Blitz( (weis|rot))+ [0-9]+ s)
+2034;nach readd compile: R15/0 typ=d15 st=compiled | (Blitz weis [0-9]+ s)
+2035;nach readd compile: R16/0 typ=d16 st=compiled | (Mai)
+2036;nach readd compile: R17/0 typ=d17 st=compiled | (\w+@\w+\.\w+)
+2037;nach readd compile: R19/0 typ=d19 st=compiled | (Hafen [A-Z][a-z]+)
+2038;nach readd compile: R20/0 typ=d20 st=compiled | Insel ([A-Z][a-zö]+)
+2039;ok rule 18 d18dup
+2040;!! rule ohne type: ORA-20000: Oracle Text-Fehler: ORA-01008: Nicht allen Variablen ist ein Wert zugeordnet  DRG-13727: Fehlendes Tag: type 
+2041;!! rule xml kaputt: ORA-20000: Oracle Text-Fehler: DRG-13700: Syntaxfehler im Extraktionsregeldeskriptor 
+2042;ok rule ohne gruppe
+2043;!! rule id 0: ORA-20000: Oracle Text-Fehler: DRG-13701: Ungültige rule_id
+2044;nach fehlerfaellen: R10/0 typ=d10 st=compiled | ([0-9]+\. Mai [0-9]+)
+2045;nach fehlerfaellen: R11/0 typ=d11 st=compiled | ([0-9]{1,2}\. Mai [0-9]{4})
+2046;nach fehlerfaellen: R12/0 typ=d12 st=compiled | ([0-9]+ Mai [0-9]+)
+2047;nach fehlerfaellen: R13/0 typ=d13 st=compiled | ([0-9]{1,2}\.[0-9]{1,2}\.[0-9]{4})
+2048;nach fehlerfaellen: R14/0 typ=d14 st=compiled | (Blitz( (weis|rot))+ [0-9]+ s)
+2049;nach fehlerfaellen: R15/0 typ=d15 st=compiled | (Blitz weis [0-9]+ s)
+2050;nach fehlerfaellen: R16/0 typ=d16 st=compiled | (Mai)
+2051;nach fehlerfaellen: R17/0 typ=d17 st=compiled | (\w+@\w+\.\w+)
+2052;nach fehlerfaellen: R18/0 typ=d18dup st=not compiled | (Kutter)
+2053;nach fehlerfaellen: R19/0 typ=d19 st=compiled | (Hafen [A-Z][a-z]+)
+2054;nach fehlerfaellen: R20/0 typ=d20 st=compiled | Insel ([A-Z][a-zö]+)
+2055;nach fehlerfaellen: R32/0 typ=hallig st=not compiled | Hallig [A-Z][a-z]+
+2056;ok compile3
+2057;"nach fehlerfaellen [0]: <entities><entity id=""0"" offset=""22"" length=""10"" source=""UserRule"" ruleid=""12""><text>4 Mai 2025</text><type>d12</type></entity><entity id=""1"" offset=""39"" length=""10"" source=""UserRule"" ruleid=""13""><text>12.05.2025</text><type>d13</type></entity><entity id=""2"" offset=""24"" length=""3"" source=""UserRule"" ruleid=""16""><text>Mai</text><type>d16</type></entity><entity id=""3"" offset=""6"" length=""3"" source=""UserRule"" ruleid=""16""><text>Mai</text><type>d16</type></entity><entity id=""4"" offset=""72"" length=""14"" source=""UserRule"" ruleid=""17""><text>funk@kueste.de</text><type>d17</type></entity><entity id=""5"" offset=""102"" length=""6"" source=""UserRule"" ruleid=""18""><text>Kutter</text><type>d18dup</type></entity><entity id=""6"" offset=""116"" length=""11"" source=""UserRule"" ruleid=""19""><text>Hafen Husum</text><type>d19</type></entity><entity id=""7"" offset=""135"" length=""5"" source=""UserRule"" ruleid=""20""><text>Föhr</text><type>d20</type></entity></entities>"
+2058;!! remove 30: ORA-20000: Oracle Text-Fehler: DRG-13702: Regel nicht gefunden
+2059;!! remove 31: ORA-20000: Oracle Text-Fehler: DRG-13702: Regel nicht gefunden
+2060;ok remove 32
+2061;!! remove 0: ORA-20000: Oracle Text-Fehler: DRG-13702: Regel nicht gefunden
+2062;ok compile4
+2063;"nach remove [0]: <entities><entity id=""0"" offset=""0"" length=""6"" source=""UserRule"" ruleid=""18""><text>Kutter</text><type>d18dup</type></entity></entities>"
+2064;!! dict multi: ORA-20000: Oracle Text-Fehler: DRG-13710: Syntaxfehler im Dictionary 
+2065;ok compile5
+2066;"dict multi [0]: <entities><entity id=""0"" offset=""22"" length=""10"" source=""UserRule"" ruleid=""12""><text>4 Mai 2025</text><type>d12</type></entity><entity id=""1"" offset=""39"" length=""10"" source=""UserRule"" ruleid=""13""><text>12.05.2025</text><type>d13</type></entity><entity id=""2"" offset=""24"" length=""3"" source=""UserRule"" ruleid=""16""><text>Mai</text><type>d16</type></entity><entity id=""3"" offset=""6"" length=""3"" source=""UserRule"" ruleid=""16""><text>Mai</text><type>d16</type></entity><entity id=""4"" offset=""72"" length=""14"" source=""UserRule"" ruleid=""17""><text>funk@kueste.de</text><type>d17</type></entity><entity id=""5"" offset=""102"" length=""6"" source=""UserRule"" ruleid=""18""><text>Kutter</text><type>d18dup</type></entity><entity id=""6"" offset=""116"" length=""11"" source=""UserRule"" ruleid=""19""><text>Hafen Husum</text><type>d19</type></entity><entity id=""7"" offset=""135"" length=""5"" source=""UserRule"" ruleid=""20""><text>Föhr</text><type>d20</type></entity><entity id=""8"" offset=""122"" length=""5"" source=""UserDictionary""><text>Husum</text><type>hafen</type></entity><entity id=""9"" offset=""122"" length=""5"" source=""UserDictionary""><text>Husum</text><type>stadt</type></entity><entity id=""10"" offset=""135"" length=""5"" source=""UserDictionary""><text>Föhr</text><type>insel</type></entity><entity id=""11"" offset=""141"" length=""12"" source=""UserDictionary""><text>Hallig Hooge</text><type>insel</type></entity><entity id=""12"" offset=""155"" length=""5"" source=""UserDictionary""><text>amrum</text><type>insel</type></entity></entities>"
+2067;ok dict drop
+2068;ok dict leer
+2069;"!! dict drop2: ORA-20000: Oracle Text-Fehler: ORA-20000: Oracle Text-Fehler: DRG-13713: Kein User Dictionary geladen ORA-06512: in ""CTXSYS.DRUE"", Zeile 186 ORA-06512: in ""CTXSYS.DRIENTL"", Zeile 252 ORA-06512: in Zeile 1  "
+2070;"!! dict drop3 ohne dict: ORA-20000: Oracle Text-Fehler: ORA-20000: Oracle Text-Fehler: DRG-13713: Kein User Dictionary geladen ORA-06512: in ""CTXSYS.DRUE"", Zeile 186 ORA-06512: in ""CTXSYS.DRIENTL"", Zeile 252 ORA-06512: in Zeile 1  "
+2071;ok dict dup
+2072;ok compile6
+2073;"dict dup [0]: <entities><entity id=""0"" offset=""0"" length=""4"" source=""UserDictionary""><text>Sylt</text><type>insel</type></entity><entity id=""1"" offset=""0"" length=""4"" source=""UserDictionary""><text>Sylt</text><type>kreis</type></entity></entities>"
+2074;ok drop

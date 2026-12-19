@@ -1,0 +1,6 @@
+=== Pruefung 1: Testdaten und Indizes
+Pruefung 1 fertig: 40 Dokumente, Indizes CTXS_PRUEF_SA_IX (AUTO_LEXER) und CTXS_PRUEF_SA_B_IX (BASIC_LEXER), Indexfehler: 0.
+Jetzt neu verbinden und 02_standard_klassifizierer.sql ausfuehren.
+
+PL/SQL-Prozedur erfolgreich abgeschlossen.
+
