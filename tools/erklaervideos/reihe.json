@@ -12,6 +12,9 @@
   "strg": "steuerung",
   "ce te ix": "ctx",
   "syn": "sün",
-  "score": "skor"
+  "score": "skor",
+  "manual": "manuell",
+  "sync": "sink",
+  "commit": "kommitt"
  }
 }

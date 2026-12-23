@@ -250,7 +250,7 @@ public final class Mitschnitt {
 
     private void module() throws Exception {
         ruhe();
-        for (String id : new String[] {"index", "prefs", "query", "docs", "thes", "classify", "text", "dash", "home"}) {
+        for (String id : new String[] {"index", "prefs", "query", "docs", "thes", "classify", "textanalyse", "dashboard", "home"}) {
             versuch("Modul " + id, () -> {
                 SwingUtilities.invokeAndWait(() -> fenster.show(id));
                 ruhe();

@@ -51,6 +51,7 @@ import com.dan.ctxstudio.app.CtxStudio;
 import com.dan.ctxstudio.app.MainFrame;
 import com.dan.ctxstudio.app.StudioContext;
 import com.dan.ctxstudio.app.StudioModule;
+import com.dan.ctxstudio.ui.FNavItem;
 
 /**
  * Regie der Erklärvideos: startet das Programm, bedient es mit Maus und Tastatur und nimmt nach jedem Schritt ein Bild
@@ -139,12 +140,18 @@ abstract class Regie {
         ruhe(300);
     }
 
+    /** Ob das Profil sein Passwort schon kennt; sonst fragt das Programm beim Verbinden danach. */
+    protected boolean passwortBekannt() {
+        return true;
+    }
+
     /** Das Verbindungsprofil, das im Film oben steht. Ein echtes Passwort braucht es nicht: Es antwortet der Mitschnitt. */
     private void profil() throws IOException {
         File f = new File(heim, ".ctxstudio/profiles.properties");
         f.getParentFile().mkdirs();
         Files.write(f.toPath(), String.join("\n", "count=1", "profile.0.name=CTX_DEMO", "profile.0.host=localhost", "profile.0.port=1521", "profile.0.service=PDBORCL",
-                "profile.0.mode=SERVICE", "profile.0.user=CTX_DEMO", "profile.0.savePassword=true", "profile.0.password=ZmlsbQ==", "profile.0.color=TEAL", "")
+                "profile.0.mode=SERVICE", "profile.0.user=CTX_DEMO", "profile.0.savePassword=" + passwortBekannt(), passwortBekannt() ? "profile.0.password=ZmlsbQ==" : "#",
+                "profile.0.color=TEAL", "")
                 .getBytes(StandardCharsets.UTF_8));
     }
 
@@ -185,6 +192,23 @@ abstract class Regie {
     protected void modul(String id) throws Exception {
         edt(() -> fenster.show(id));
         ruhig();
+    }
+
+    /** Die Fläche dieses Moduls in der Leiste links. */
+    protected Rectangle navi(String id) throws Exception {
+        Component leiste = teil(fenster, "nav");
+        List<FNavItem> eintraege = teil(leiste, "items");
+        return holen(() -> {
+            int y = 14;
+            for (FNavItem e : eintraege) {
+                int h = e.isSection() ? 30 : 40;
+                if (id.equals(e.getId())) {
+                    return flaeche(leiste, new Rectangle(10, y + 3, leiste.getWidth() - 22, h - 6));
+                }
+                y += h;
+            }
+            throw new IllegalArgumentException(id);
+        });
     }
 
     /** Das Modul selbst, für seine Bauteile. */

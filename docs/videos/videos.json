@@ -4,6 +4,85 @@
   "hinweis": "Je Video eine MP4 und eine Textdatei gleichen Namens (UTF-8 ohne BOM, LF).",
   "videos": [
     {
+      "id": "E01",
+      "titel": "Rundgang",
+      "staffel": "1 - Einstieg",
+      "dauer_ms": 72267,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "CTXSYS",
+        "Verbinden",
+        "Profil",
+        "Startseite",
+        "Umgebungscheck",
+        "Index-Manager",
+        "Preferences",
+        "Query-Labor",
+        "Dokumente",
+        "Thesaurus",
+        "Klassifikation",
+        "Textanalyse",
+        "Dashboard",
+        "SQL-Konsole",
+        "Protokoll"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 8437,
+          "titel": "Verbinden"
+        },
+        {
+          "ab_ms": 20723,
+          "titel": "Indizieren"
+        },
+        {
+          "ab_ms": 31866,
+          "titel": "Suchen"
+        },
+        {
+          "ab_ms": 43289,
+          "titel": "Auswerten"
+        },
+        {
+          "ab_ms": 54529,
+          "titel": "Werkzeuge"
+        },
+        {
+          "ab_ms": 63579,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e01_ctx_rundgang.mp4",
+        "mime": "video/mp4",
+        "bytes": 22838380,
+        "sha256": "3f1de32f1e59b5dd7f18a2d051559a7a52247122daf7e7fb58105cc4723f3aef"
+      },
+      "beschreibung": {
+        "datei": "e01_ctx_rundgang.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3436,
+        "sha256": "4c3692ab105392a51be01dc5ddf9eb5c9d2fe00d48c46240425a70554d9be74a"
+      },
+      "ohne_stimme": {
+        "datei": "e01_ctx_rundgang_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 22753228,
+        "sha256": "2fedeae470e54ad566997e4c3b740aa73970177d354625b591838af758871e75"
+      }
+    },
+    {
       "id": "E02",
       "titel": "Suchen im Query-Labor",
       "staffel": "1 - Einstieg",
@@ -72,6 +151,78 @@
         "mime": "video/mp4",
         "bytes": 16647885,
         "sha256": "e8ac8b53b4091712d1d5c4a542741a013219e829a39f0b286caa2bfca70c0c2e"
+      }
+    },
+    {
+      "id": "E03",
+      "titel": "Index anlegen",
+      "staffel": "1 - Einstieg",
+      "dauer_ms": 67500,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "CTXSYS",
+        "Index-Manager",
+        "CREATE INDEX",
+        "CONTEXT",
+        "Assistent",
+        "Preferences",
+        "Lexer",
+        "Wordlist",
+        "Stoplist",
+        "SYNC",
+        "ON COMMIT",
+        "DDL-Vorschau"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 8455,
+          "titel": "Tabelle und Name"
+        },
+        {
+          "ab_ms": 21894,
+          "titel": "Preferences"
+        },
+        {
+          "ab_ms": 38525,
+          "titel": "Sync"
+        },
+        {
+          "ab_ms": 45262,
+          "titel": "Anlegen"
+        },
+        {
+          "ab_ms": 57348,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e03_ctx_index_anlegen.mp4",
+        "mime": "video/mp4",
+        "bytes": 17581697,
+        "sha256": "f831d01f65ddfe9557690a732c67343fb324c87ec7ec42774c84071d866ed377"
+      },
+      "beschreibung": {
+        "datei": "e03_ctx_index_anlegen.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3497,
+        "sha256": "c9fbc43832a9feea953322f20d4faeefecbadde79367ab42501b5595ab1f1e0f"
+      },
+      "ohne_stimme": {
+        "datei": "e03_ctx_index_anlegen_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 17501009,
+        "sha256": "e25c8f6e3c06f67b43094af7d4a53c3663c78ff148f09db130c08c8d1ed34c76"
       }
     }
   ]

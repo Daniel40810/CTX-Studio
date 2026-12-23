@@ -49,6 +49,14 @@ final class Abspieler {
         antworten.put(schluessel(sql, parameter), antwort);
     }
 
+    /** Die aufgezeichnete Antwort, deren Abfrage so beginnt und diese Parameter hat. */
+    Map<String, Object> antwort(String anfang, List<Object> parameter) {
+        String a = anfang.replaceAll("\\s+", " ").trim();
+        String p = " | " + Json.schreib(parameter);
+        return antworten.entrySet().stream().filter(e -> e.getKey().startsWith(a) && e.getKey().endsWith(p)).findFirst()
+                .orElseThrow(() -> new IllegalArgumentException("Nicht aufgezeichnet: " + anfang)).getValue();
+    }
+
     Set<String> fehlt() {
         return fehlt;
     }
@@ -119,7 +127,7 @@ final class Abspieler {
                 return null;
             }
             if (n.startsWith("execute")) {
-                Map<String, Object> r = finde(vorbereitet == null ? (String) a[0] : vorbereitet, Aufnahme.werte(ein));
+                Map<String, Object> r = finde(vorbereitet == null ? (String) a[0] : vorbereitet, Aufnahme.werte(ein), !aus.isEmpty());
                 antwort[0] = r;
                 if (r.get("fehler") instanceof Map<?, ?> f) {
                     throw new SQLException((String) f.get("text"), (String) f.get("status"), Ergebnis.zahl(f.get("nummer")).intValue());
@@ -154,13 +162,35 @@ final class Abspieler {
         return r.get("anzahl") == null ? 0 : Ergebnis.zahl(r.get("anzahl")).intValue();
     }
 
-    private synchronized Map<String, Object> finde(String sql, List<Object> parameter) {
+    /** Dokumentlisten zeichnet der Mitschnitt mit 50 Zeilen auf, das Programm liest 200: Sind es weniger als 50, ist es dieselbe Antwort. */
+    private Map<String, Object> kurzeListe(String s) {
+        String ende = ",0,200]";
+        Map<String, Object> r = s.endsWith(ende) ? antworten.get(s.substring(0, s.length() - ende.length()) + ",0,50]") : null;
+        return r != null && r.get("zeilen") instanceof List<?> z && z.size() < 50 ? r : null;
+    }
+
+    /** Das Modul „Dokumente“ übergibt die Marken als Parameter, das Query-Labor schreibt dieselben in den Aufruf; aufgezeichnet ist der zweite. */
+    private Map<String, Object> markiert(String sql, List<Object> parameter) {
+        if (!sql.contains("starttag => ?, endtag => ?") || parameter.size() != 5) {
+            return null;
+        }
+        String s = sql.replace("starttag => ?, endtag => ?", "starttag => '" + parameter.get(3) + "', endtag => '" + parameter.get(4) + "'");
+        Map<String, Object> r = antworten.get(schluessel(s, parameter.subList(0, 3)));
+        return r != null && r.get("aus") instanceof Map<?, ?> a ? Map.of("aus", Map.of("6", a.get("4"))) : null;
+    }
+
+    private synchronized Map<String, Object> finde(String sql, List<Object> parameter, boolean liefert) {
         String s = frage(sql, parameter);
         Map<String, Object> r = antworten.get(s);
+        r = r != null ? r : kurzeListe(s);
+        r = r != null ? r : markiert(sql, parameter);
         if (r != null) {
             return r;
         }
         if (!sql.stripLeading().regionMatches(true, 0, "SELECT", 0, 6)) {
+            if (liefert) {
+                fehlt.add(s);
+            }
             return new LinkedHashMap<>(Map.of("anzahl", 0));
         }
         fehlt.add(s);

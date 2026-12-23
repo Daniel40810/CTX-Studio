@@ -1,0 +1,14 @@
+[
+ ["s00", "Damit Orrakel Text suchen kann, braucht die Tabelle einen Index. Ein Assistent hilft beim Anlegen.", "Damit Oracle Text suchen kann, braucht die Tabelle einen Index. Ein Assistent hilft beim Anlegen."],
+ ["s10", "Im Index-Manager öffnet der Knopf Neu den Assistenten.", "Im Index-Manager öffnet der Knopf „Neu“ den Assistenten."],
+ ["s11", "Zuerst kommt die Tabelle, hier sind es Einträge aus einem Logbuch. Die Textspalte findet der Assistent selbst.", "Zuerst kommt die Tabelle, hier sind es Einträge aus einem Logbuch. Die Textspalte findet der Assistent selbst."],
+ ["s12", "Dann bekommt der Index einen Namen.", "Dann bekommt der Index einen Namen."],
+ ["s20", "Rechts entsteht dabei der fertige Befehl. Er ändert sich mit jeder Auswahl.", "Rechts entsteht dabei der fertige Befehl. Er ändert sich mit jeder Auswahl."],
+ ["s21", "Der Lexer zerlegt jeden Text in einzelne Wörter. Dieser hier ist für deutsche Texte gemacht.", "Der Lexer zerlegt jeden Text in einzelne Wörter. Dieser hier ist für deutsche Texte gemacht."],
+ ["s22", "Die Wortliste hilft bei Wortformen und Tippfehlern. Die Stoppliste lässt Wörter wie aber und auch weg.", "Die Wortliste hilft bei Wortformen und Tippfehlern. Die Stoppliste lässt Wörter wie „aber“ und „auch“ weg."],
+ ["s30", "Weiter unten steht, wann neue Zeilen in den Index kommen. Bei Kommitt heißt: sofort nach dem Speichern.", "Weiter unten steht, wann neue Zeilen in den Index kommen. „Bei COMMIT“ heißt: sofort nach dem Speichern."],
+ ["s40", "Ein Klick legt den Index an.", "Ein Klick legt den Index an."],
+ ["s41", "Er steht in der Liste, mit allen dreißig Einträgen, und ist bereit zum Suchen.", "Er steht in der Liste, mit allen 30 Einträgen, und ist bereit zum Suchen."],
+ ["s42", "Steht dort manuell, holt der Knopf Sink neue Zeilen nach.", "Steht dort „MANUAL“, holt der Knopf „Sync“ neue Zeilen nach."],
+ ["s90", "Viel Erfolg mit dem ersten eigenen Index! Im nächsten Video geht es um die Dokumente.", "Viel Erfolg mit dem ersten eigenen Index! Im nächsten Video geht es um die Dokumente."]
+]

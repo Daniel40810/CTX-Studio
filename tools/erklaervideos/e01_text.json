@@ -1,0 +1,15 @@
+[
+ ["s00", "CTX Studio ist eine Werkstatt für Orrakel Text. Hier kommt ein Rundgang durch alle Bereiche.", "CTX Studio ist eine Werkstatt für Oracle Text. Hier kommt ein Rundgang durch alle Bereiche."],
+ ["s10", "Oben steht das Profil. Ein Klick auf Verbinden, das Passwort eingeben, und los.", "Oben steht das Profil. Ein Klick auf „Verbinden“, das Passwort eingeben, und los."],
+ ["s11", "Die Startseite zählt Indizes, Dokumente und Fehler. Rechts steht, ob alle Rechte da sind.", "Die Startseite zählt Indizes, Dokumente und Fehler. Rechts steht, ob alle Rechte da sind."],
+ ["s20", "Links wechselst du den Bereich. Der Index-Manager zeigt jeden Index und seinen Zustand.", "Links wechselst du den Bereich. Der Index-Manager zeigt jeden Index und seinen Zustand."],
+ ["s21", "Preferences legen fest, wie Orrakel die Texte liest, zum Beispiel deutsche Wörter.", "Preferences legen fest, wie Oracle die Texte liest, zum Beispiel deutsche Wörter."],
+ ["s30", "Im Quiri-Labor suchst du in deinen Texten.", "Im Query-Labor suchst du in deinen Texten."],
+ ["s31", "Bei den Dokumenten siehst du, was Orrakel in einem Text gefunden hat.", "Bei den Dokumenten siehst du, was Oracle in einem Text gefunden hat."],
+ ["s32", "Der Thesaurus kennt verwandte Wörter, hier als Netz.", "Der Thesaurus kennt verwandte Wörter, hier als Netz."],
+ ["s40", "Die Klassifikation sortiert Texte nach Themen. Die Textanalyse erkennt Namen, Datum und Stimmung.", "Die Klassifikation sortiert Texte nach Themen. Die Textanalyse erkennt Namen, Datum und Stimmung."],
+ ["s41", "Das Dashboard zeigt, welcher Index groß ist und welcher Pflege braucht.", "Das Dashboard zeigt, welcher Index groß ist und welcher Pflege braucht."],
+ ["s50", "In der SQL-Konsole schreibst du eigene Befehle.", "In der SQL-Konsole schreibst du eigene Befehle."],
+ ["s51", "Und das Protokoll unten zeigt jeden Befehl, den das Studio an Orrakel schickt.", "Und das Protokoll unten zeigt jeden Befehl, den das Studio an Oracle schickt."],
+ ["s90", "Viel Freude beim Entdecken! Im nächsten Video geht es ans Suchen.", "Viel Freude beim Entdecken! Im nächsten Video geht es ans Suchen."]
+]

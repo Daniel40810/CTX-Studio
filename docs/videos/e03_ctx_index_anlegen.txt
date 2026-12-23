@@ -1,0 +1,67 @@
+KENNUNG: E03
+TITEL: Index anlegen
+REIHE: CTX Studio - Erklärvideos
+STAFFEL: 1 - Einstieg
+DATEI: e03_ctx_index_anlegen.mp4
+DATEI_OHNE_STIMME: e03_ctx_index_anlegen_ohne_stimme.mp4
+DAUER: 1:08
+DAUER_S: 67.5
+FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
+SPRACHE: de
+STAND: CTX Studio Deluxe 1.0
+ERSTELLT: 2026-12-24
+SCHLAGWORTE: Oracle Text, CTXSYS, Index-Manager, CREATE INDEX, CONTEXT, Assistent, Preferences, Lexer, Wordlist, Stoplist, SYNC, ON COMMIT, DDL-Vorschau
+
+== KURZBESCHREIBUNG ==
+Das Video legt im Index-Manager von CTX Studio mit dem Assistenten einen Index für Oracle Text an:
+Tabelle, Name, deutsche Spracheinstellungen und der Zeitpunkt, zu dem neue Zeilen in den Index kommen.
+
+== KAPITEL ==
+0:00  Vorspann
+0:08  Tabelle und Name
+0:21  Preferences
+0:38  Sync
+0:45  Anlegen
+0:57  Kurz gemerkt
+
+== SCHRITTE ==
+1. Links „Index-Manager“ wählen und oben auf „Neu“ klicken.
+2. Bei „Tabelle / View“ die Tabelle wählen, hier LOGBUCH_EINTRAG. Die Textspalte schlägt der Assistent vor.
+3. Bei „Indexname“ den Namen eintragen, hier LOGBUCH_EINTRAG_IX. Der Vorschlag richtet sich nach der ersten Tabelle der Liste.
+4. Rechts den Befehl mitlesen; „DDL kopieren“ legt ihn in die Zwischenablage.
+5. Bei „Lexer“, „Wordlist“ und „Stoplist“ die Einstellungen für deutsche Texte wählen.
+6. Weiter unten bei „Sync“ einstellen, wann neue Zeilen in den Index kommen: „Bei COMMIT“, zeitgesteuert oder von Hand.
+7. „Index anlegen“ anklicken. Der neue Index steht danach in der Liste.
+8. Bei Indizes mit MANUAL in der Spalte „Sync“ holt der Knopf „Sync“ neue Zeilen nach.
+
+== TASTEN ==
+Enter  im Assistenten: Index anlegen
+Esc    Assistent schließen, ohne etwas anzulegen
+
+== GESPROCHENER TEXT ==
+0:01  Damit Oracle Text suchen kann, braucht die Tabelle einen Index. Ein Assistent hilft beim Anlegen.
+0:08  Im Index-Manager öffnet der Knopf „Neu“ den Assistenten.
+0:12  Zuerst kommt die Tabelle, hier sind es Einträge aus einem Logbuch. Die Textspalte findet der Assistent selbst.
+0:18  Dann bekommt der Index einen Namen.
+0:21  Rechts entsteht dabei der fertige Befehl. Er ändert sich mit jeder Auswahl.
+0:26  Der Lexer zerlegt jeden Text in einzelne Wörter. Dieser hier ist für deutsche Texte gemacht.
+0:31  Die Wortliste hilft bei Wortformen und Tippfehlern. Die Stoppliste lässt Wörter wie „aber“ und „auch“ weg.
+0:38  Weiter unten steht, wann neue Zeilen in den Index kommen. „Bei COMMIT“ heißt: sofort nach dem Speichern.
+0:45  Ein Klick legt den Index an.
+0:47  Er steht in der Liste, mit allen 30 Einträgen, und ist bereit zum Suchen.
+0:52  Steht dort „MANUAL“, holt der Knopf „Sync“ neue Zeilen nach.
+0:58  Viel Erfolg mit dem ersten eigenen Index! Im nächsten Video geht es um die Dokumente.
+
+== SIEHE AUCH ==
+E02 Suchen im Query-Labor
+E05 Preferences
+E07 Index pflegen
+
+== NACHWEISE ==
+Bilder: CTX Studio Deluxe 1.0; die Antworten der Datenbank sind ein Mitschnitt aus dem Schema CTX_DEMO
+(Oracle Database 21c, Oracle Text 21.3).
+Der Index LOGBUCH_EINTRAG_IX wurde für das Video nicht wirklich angelegt; seine Anzeige ist aus
+aufgezeichneten Antworten zusammengesetzt (Zeilenzahl der Tabelle, Einstellungen von MELDUNG_IX).
+Musik: G. Puccini, Turandot, „Nessun dorma“ (1926), gemeinfrei. Noten nach Ricordi 1926, Platte 120205, für diese
+Videos gesetzt, neu besetzt und mit FluidSynth und MuseScore_General eingespielt.
+Stimme: Piper, deutsche Stimme „Thorsten“ (CC0). Computerstimme.
