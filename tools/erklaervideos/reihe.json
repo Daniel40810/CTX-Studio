@@ -1,0 +1,17 @@
+{
+ "app": "CTX Studio",
+ "kopf": "CTX STUDIO",
+ "musik": {
+  "skript": "musik_puccini.py",
+  "noten": "nessun_dorma.noten"
+ },
+ "filmklasse": "com.dan.ctxstudio.film.Film",
+ "ablage": ".ctxstudio",
+ "hoeren": {
+  "oracle": "orrakel",
+  "strg": "steuerung",
+  "ce te ix": "ctx",
+  "syn": "sün",
+  "score": "skor"
+ }
+}

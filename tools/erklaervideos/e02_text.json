@@ -1,0 +1,14 @@
+[
+ ["s00", "Orrakel Text findet Wörter in ganzen Dokumenten. Im Quiri-Labor probierst du aus, wie das geht.", "Oracle Text findet Wörter in ganzen Dokumenten. Im Query-Labor probierst du aus, wie das geht."],
+ ["s10", "Zuerst wählst du den Index. Dieser hier kennt die Texte zu Orten an der Küste.", "Zuerst wählst du den Index. Dieser hier kennt die Texte zu Orten an der Küste."],
+ ["s11", "Darunter steht die Suche: ein Leuchtturm, und dazu eine Insel oder ein Hafen.", "Darunter steht die Suche: ein Leuchtturm, und dazu eine Insel oder ein Hafen."],
+ ["s12", "Steuerung und Eingabe führen sie aus.", "Strg und Eingabe führen sie aus."],
+ ["s20", "Die besten Treffer stehen oben. Die Zahl davor sagt, wie gut ein Text passt.", "Die besten Treffer stehen oben. Die Zahl davor sagt, wie gut ein Text passt."],
+ ["s21", "Ein Klick zeigt rechts den Text. Jede Fundstelle ist farbig markiert.", "Ein Klick zeigt rechts den Text. Jede Fundstelle ist farbig markiert."],
+ ["s30", "Die Knöpfe unter der Suche setzen Operatoren ein. Das Fragezeichen verzeiht Tippfehler.", "Die Knöpfe unter der Suche setzen Operatoren ein. Das Fragezeichen verzeiht Tippfehler."],
+ ["s31", "Der Leuchtturm wird gefunden, obwohl ein Buchstabe fehlt.", "Der Leuchtturm wird gefunden, obwohl ein Buchstabe fehlt."],
+ ["s32", "Andere Knöpfe finden Wörter, die nah beieinander stehen, oder fragen den Thesaurus.", "Andere Knöpfe finden Wörter, die nah beieinander stehen, oder fragen den Thesaurus."],
+ ["s40", "Eksplehn zeigt als Baum, wie Orrakel die Suche versteht.", "Explain zeigt als Baum, wie Oracle die Suche versteht."],
+ ["s41", "Und wer nur die Zahl braucht, lässt die Treffer zählen.", "Und wer nur die Zahl braucht, lässt die Treffer zählen."],
+ ["s90", "Viel Freude beim Suchen! Im nächsten Video entsteht ein eigener Index.", "Viel Freude beim Suchen! Im nächsten Video entsteht ein eigener Index."]
+]

@@ -1,0 +1,134 @@
+# Giacomo Puccini (1858-1924), Turandot, 3. Akt: „Nessun dorma“ – Auszug für kleines Orchester
+# Gelesen aus der Ausgabe für Gesang und Klavier, Ricordi, Mailand 1926, Platte 120205 (IMSLP 13537, gemeinfrei).
+# Satz: ein Takt je [Name Schläge]; je Stimme „Ton.Ton/Dauer“ in Vierteln, r = Pause.
+# gesang klingt eine Oktave tiefer als notiert, so wie ein Tenor singt.
+
+[A1 4]   # Nessun dorma: G-Dur und der fremde Akkord
+gesang: r/3 D4/.75 D4/.25
+figur: r/.5 A3/.5 B3/1 D4/.5 B4/.5 r/1
+harmonie: r/2 B3.D4/1 C4.F#4.Bb4.D5/1
+bass: G1.G2.D3/3 Eb2.Bb2/1
+[A2 4]   # Aufstieg vor dem Thema
+gesang: D4/1 D4/1 r/2
+figur: r/.5 A3/.5 B3/.5 D4/.5 A4/.5 B4/.5 D5/.5 G5/.5
+harmonie: r/1 B3/1 B3.D4/2
+bass: G1.G2.D3/4
+
+[T1 4]   # Ma il mio mistero è chiuso in me
+gesang: r/.5 D4/.5 E4/.5 F#4/.5 E4/.5 D4/.5 E4/.75 C#4/.25
+harmonie: A3.F#4.A4/3 A3.A4/1
+bass: D2.A2/3 F#2.D3/1
+[T2 2]
+gesang: B3/2
+harmonie: B3.D4.B4/2
+bass: G2.D3/1 F#2.D3/1
+[T3 4]   # il nome mio nessun saprà
+gesang: r/.5 E4/.5 F#4/.5 G4/.5 F#4/.5 E4/.5 F#4/.75 D4/.25
+harmonie: B3.B4/3 B3.B4/1
+mitte: D3/1 G3/2 D3/1
+bass: E2/3 G1.G2/1
+[T4 4]   # No, no, sulla tua
+gesang: C#4/1 D4/1 E4/.5 E4/.5 F#4/.5 G4/.5
+harmonie: C#4.C#5/1 A3.D4.A4/1 A3.E4.A4/1 F#4.C#5.F#5/.5 G4.G5/.5
+mitte: E3/3 A3/1
+bass: A2/1 B2/1 C#3/1 A1.A2/.5 G1.G2/.5
+[T5 4]   # bocca lo dirò
+gesang: A4/2 A4/1 A4/.75 F#4/.25
+gegen: r/.5 D5/.5 E5/.5 F#5/.5 E5/.5 D5/.5 E5/.75 C#5/.25
+harmonie: A4.E5.A5/3 A4.A5/.75 F#4.F#5/.25
+mitte: r/.5 F#3.A3/3.5
+bass: F#1.F#2/4
+[T6 4]   # quando la
+gesang: F#4/2.5 F#4/.5 F#4/.75 D4/.25
+gegen: r/.5 B4/.5 C#5/.5 D5/.5 C#5/.5 B4/.5 D5/.75 B4/.25
+harmonie: F#4.C#5.F#5/2 F#4.F#5/1 F#4.F#5/.75 D4.D5/.25
+mitte: r/.5 G3.B3/1.5 G3/2
+bass: E1.E2/4
+[T7 4]   # luce splenderà
+gesang: A3/2 A3/1 E4/.75 C#4/.25
+harmonie: A3.D4.F#4.A4/.5 A3.D4.F#4/.5 D4.F#4.B4.D5/.5 C#4.E4.A4.C#5/.5 B3.D4.G4.B4/.5 A3.C#4.F#4.A4/.5 B3.C#4.E4/.5 r/.5
+mitte: r/.5 F#3/2.5 G3/.5 r/.5
+bass: A1.A2/3.5 r/.5
+[T8 4]
+gesang: D4/1.5 r/2.5
+figur: r/.5 B3/.5 D4/.5 A4/.5 B4/.5 D4/.5 A4/.5 B4/.5
+harmonie: G3.B3.D4/4
+bass: G1.G2.D3/4
+
+[R1 4]   # Chor: das Thema eine Oktave höher
+melodie: r/.5 D5/.5 E5/.5 F#5/.5 E5/.5 D5/.5 E5/.75 C#5/.25
+harmonie: A3.D4.F#4.A4/3 D4.A4/1
+mitte: F#3/3 A3/1
+bass: D2.A2/3 F#2.D3/1
+[R2 2]
+melodie: B4/2
+harmonie: B3.D4/2
+mitte: G3/2
+bass: G2.D3/1 F#2.D3/1
+[R3 4]
+melodie: r/.5 E5/.5 F#5/.5 G5/.5 F#5/.5 E5/.5 F#5/.75 D5/.25
+harmonie: B3.B4/3 B3.D4/1
+mitte: G3/3 B3/1
+bass: E2.B2/3 G2.D3/1
+[R4 4]
+melodie: C#5/1 D5/1 E5/1 F#5/.5 G5/.5
+harmonie: C#4.A4/1 D4.A4/1 E4.A4/1 F#4.A4.C#5/.5 G4.B4.E5/.5
+mitte: E3.A3/3 A3/1
+bass: A2/1 B2/1 C#3/1 A1.A2/.5 G1.G2/.5
+[R5 4]   # Dilegua, o notte! Tramontate,
+gesang: A4/1 A4/1 A4/.5 A4/.5 A4/.75 F#4/.25
+melodie: A5/2 A5/.5 A5/.5 A5/.75 F#5/.25
+gegen: r/.5 D5/.5 E5/.5 F#5/.5 E5/.5 D5/.5 E5/.75 C#5/.25
+harmonie: A4/4
+mitte: D3.A3/4
+bass: F#1.F#2/4
+[R6 4]   # stelle! Tramontate,
+gesang: F#4/1 F#4/1 F#4/.5 F#4/.5 F#4/.75 D4/.25
+melodie: F#5/2 F#5/.5 F#5/.5 F#5/.75 D5/.25
+gegen: r/.5 B4/.5 C#5/.5 D5/.5 C#5/.5 B4/.5 D5/.75 B4/.25
+harmonie: F#4/4
+mitte: B2.G3/4
+bass: E1.E2/4
+[R7 4]   # stelle! All'alba vince-
+gesang: A3/1 A3/.5 A3/.5 A3/.5 A3/.5 E4/.75 C#4/.25
+harmonie: A3.D4.F#4.A4/.5 D4.F#4/.5 D4.F#4.B4.D5/.5 C#4.E4.A4.C#5/.5 B3.D4.G4.B4/.5 A3.C#4.F#4.A4/.5 B3.C#4.E4/.5 r/.5
+mitte: r/.5 F#3/2.5 G3/.5 r/.5
+bass: A1.A2/3.5 r/.5
+[R8 4]   # -rò! Vince-
+gesang: D4/3 B3/.75 D4/.25
+figur: r/.5 D3.G3.B3/.5 G3.B3.D4/.5 B3.D4.G4/.5 D4.G4.B4/.5 G3.B3.D4/.5 B3.D4.G4/.5 D4.G4.B4/.5
+harmonie: D4.G4.B4.D5/4
+bass: G1/4 
+mitte: G2/4
+[R9 4]   # -rò! Vince-
+gesang: G4/3 D4/.75 B4/.25
+figur: G4.B4.D5/.5 G3.B3.D4.G4/.5 B3.D4.G4.B4/.5 D4.G4.B4.D5/.5 G4.B4.D5.G5/.5 D4.G4.B4.D5/.5 G4.B4.D5.G5/.75 B4.D5.G5.B5/.25
+harmonie: D4.G4.B4/2 G4.B4.D5/2
+bass: G1/4
+mitte: G2.D3/4
+[R10 4]  # -rò! Das Thema im vollen Orchester
+gesang: A4/4
+melodie: r/.5 D5.D6/.5 E5.E6/.5 F#5.F#6/.5 E5.E6/.5 D5.D6/.5 E5.E6/.75 C#5.C#6/.25
+harmonie: A3.D4.F#4.A4/3 A3.D4.A4/1
+mitte: F#3.A3/4
+bass: D2.A2/3 F#2.D3/1
+[R11 2]
+melodie: B4.B5/2
+harmonie: D4.G4/2
+mitte: G3.B3/2
+bass: G1.G2.D3/1 F#2.D3/1
+[R12 4]
+melodie: r/.5 E5.E6/.5 F#5.F#6/.5 G5.G6/.5 F#5.F#6/.5 E5.E6/.5 F#5.F#6/.75 D5.D6/.25
+harmonie: B3.E4.G4/3 B3.D4.G4/1
+mitte: G3/3 B3/1
+bass: E1.E2.B2/3 G1.G2.D3/1
+[R13 4]
+melodie: C#5.C#6/1 D5.D6/1 E5.E6/1 F#5.F#6/.5 G5.G6/.5
+harmonie: C#4.E4.A4/1 D4.E4.A4/1 E4.A4/1 F#4.A4.C#5/.5 G4.B4.E5/.5
+mitte: E3.A3/3 A3/1
+bass: A1.A2/1 B1.B2/1 C#2.C#3/1 A1.A2/.5 G1.G2/.5
+[R14 4]
+melodie: D5.F#5.A5.D6/4
+harmonie: D4.F#4.A4/4
+mitte: F#3.A3/4
+bass: D1.D2.A2/4

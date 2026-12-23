@@ -1,0 +1,78 @@
+{
+  "reihe": "CTX Studio - Erklärvideos",
+  "version": 1,
+  "hinweis": "Je Video eine MP4 und eine Textdatei gleichen Namens (UTF-8 ohne BOM, LF).",
+  "videos": [
+    {
+      "id": "E02",
+      "titel": "Suchen im Query-Labor",
+      "staffel": "1 - Einstieg",
+      "dauer_ms": 65433,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "CTXSYS",
+        "Query-Labor",
+        "Suche",
+        "CONTAINS",
+        "Score",
+        "Snippet",
+        "Markup",
+        "Operatoren",
+        "Fuzzy",
+        "Explain",
+        "COUNT_HITS"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 8598,
+          "titel": "Suchen"
+        },
+        {
+          "ab_ms": 20482,
+          "titel": "Treffer"
+        },
+        {
+          "ab_ms": 30370,
+          "titel": "Operatoren"
+        },
+        {
+          "ab_ms": 46880,
+          "titel": "Prüfen"
+        },
+        {
+          "ab_ms": 56280,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e02_ctx_query_labor.mp4",
+        "mime": "video/mp4",
+        "bytes": 16721649,
+        "sha256": "640a2052c2547e7333546ae281cdffcc84521b51847eadc82ee9975583bd9d9f"
+      },
+      "beschreibung": {
+        "datei": "e02_ctx_query_labor.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 2922,
+        "sha256": "9a108c5996c6c1d8dcd90e1106a25f35dfda927b6d3731a58a9fc02c12629840"
+      },
+      "ohne_stimme": {
+        "datei": "e02_ctx_query_labor_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 16647885,
+        "sha256": "e8ac8b53b4091712d1d5c4a542741a013219e829a39f0b286caa2bfca70c0c2e"
+      }
+    }
+  ]
+}

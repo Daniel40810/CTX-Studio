@@ -1,0 +1,63 @@
+KENNUNG: E02
+TITEL: Suchen im Query-Labor
+REIHE: CTX Studio - Erklärvideos
+STAFFEL: 1 - Einstieg
+DATEI: e02_ctx_query_labor.mp4
+DATEI_OHNE_STIMME: e02_ctx_query_labor_ohne_stimme.mp4
+DAUER: 1:05
+DAUER_S: 65.4
+FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
+SPRACHE: de
+STAND: CTX Studio Deluxe 1.0
+ERSTELLT: 2026-12-24
+SCHLAGWORTE: Oracle Text, CTXSYS, Query-Labor, Suche, CONTAINS, Score, Snippet, Markup, Operatoren, Fuzzy, Explain, COUNT_HITS
+
+== KURZBESCHREIBUNG ==
+Das Video sucht im Query-Labor von CTX Studio nach Wörtern, zeigt die Treffer mit ihren Fundstellen,
+verzeiht einen Tippfehler und lässt sich die Suche von Oracle erklären.
+
+== KAPITEL ==
+0:00  Vorspann
+0:08  Suchen
+0:20  Treffer
+0:30  Operatoren
+0:46  Prüfen
+0:56  Kurz gemerkt
+
+== SCHRITTE ==
+1. Links „Query-Labor“ wählen und oben den Index einstellen, hier ORT_DOSSIER_IX.
+2. Die Suche eintippen: leuchtturm AND (insel OR hafen).
+3. Mit Strg+Eingabe ausführen, oder mit „Ausführen“. Die besten Treffer stehen oben.
+4. Einen Treffer anklicken: Rechts steht das Dokument, jede Fundstelle ist markiert.
+5. Einen Knopf unter der Suche anklicken, um einen Operator einzusetzen. „?Fuzzy“ setzt ein Fragezeichen vor das Wort; dann findet Oracle Text auch ähnlich geschriebene Wörter.
+6. „Explain“ zeigt die Suche als Baum, so wie Oracle Text sie ausführt.
+7. „Treffer zählen“ nennt nur die Zahl der Treffer, ohne sie zu laden.
+
+== TASTEN ==
+Strg+Eingabe  Suche ausführen
+
+== GESPROCHENER TEXT ==
+0:01  Oracle Text findet Wörter in ganzen Dokumenten. Im Query-Labor probierst du aus, wie das geht.
+0:08  Zuerst wählst du den Index. Dieser hier kennt die Texte zu Orten an der Küste.
+0:12  Darunter steht die Suche: ein Leuchtturm, und dazu eine Insel oder ein Hafen.
+0:17  Strg und Eingabe führen sie aus.
+0:20  Die besten Treffer stehen oben. Die Zahl davor sagt, wie gut ein Text passt.
+0:25  Ein Klick zeigt rechts den Text. Jede Fundstelle ist farbig markiert.
+0:30  Die Knöpfe unter der Suche setzen Operatoren ein. Das Fragezeichen verzeiht Tippfehler.
+0:37  Der Leuchtturm wird gefunden, obwohl ein Buchstabe fehlt.
+0:41  Andere Knöpfe finden Wörter, die nah beieinander stehen, oder fragen den Thesaurus.
+0:46  Explain zeigt als Baum, wie Oracle die Suche versteht.
+0:51  Und wer nur die Zahl braucht, lässt die Treffer zählen.
+0:57  Viel Freude beim Suchen! Im nächsten Video entsteht ein eigener Index.
+
+== SIEHE AUCH ==
+E03 Index anlegen
+E04 Dokumente
+E06 Thesaurus
+
+== NACHWEISE ==
+Bilder: CTX Studio Deluxe 1.0; die Antworten der Datenbank sind ein Mitschnitt aus dem Schema CTX_DEMO
+(Oracle Database 21c, Oracle Text 21.3).
+Musik: G. Puccini, Turandot, „Nessun dorma“ (1926), gemeinfrei. Noten nach Ricordi 1926, Platte 120205, für diese
+Videos gesetzt, neu besetzt und mit FluidSynth und MuseScore_General eingespielt.
+Stimme: Piper, deutsche Stimme „Thorsten“ (CC0). Computerstimme.
