@@ -24,8 +24,8 @@ final class ClusterTab extends ClassifyTab {
     private final FComboBox<CtxClassifyDao.Source> source = new FComboBox<>();
     private final FRadioButton kmean = new FRadioButton("KMEAN");
     private final FRadioButton textk = new FRadioButton("TEXTK");
-    private final JSpinner clusterNum = new JSpinner(new SpinnerNumberModel(8, 2, 200, 1));
-    private final JSpinner depth = new JSpinner(new SpinnerNumberModel(1, 1, 5, 1));
+    private final FSpinner clusterNum = new FSpinner(8, 2, 200, 1);
+    private final FSpinner depth = new FSpinner(1, 1, 5, 1);
     private final FTextField similarity = new FTextField("0.2", 4);
     private final JLabel numLabel = FLabel.dim("Cluster");
     private final JLabel depthLabel = FLabel.dim("Tiefe");

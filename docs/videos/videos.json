@@ -572,8 +572,8 @@
       "video": {
         "datei": "e08_ctx_klassifikation.mp4",
         "mime": "video/mp4",
-        "bytes": 15283439,
-        "sha256": "34c11f0631e5fbb699aa37c62c2947c255f1877d448293c2563ecef7695cd510"
+        "bytes": 15333238,
+        "sha256": "ff2afebe66a24935c4ff0cb44568ef5277045c6bda5376aa5e16c3c7e27d6029"
       },
       "beschreibung": {
         "datei": "e08_ctx_klassifikation.txt",
@@ -585,8 +585,8 @@
       "ohne_stimme": {
         "datei": "e08_ctx_klassifikation_ohne_stimme.mp4",
         "mime": "video/mp4",
-        "bytes": 15206539,
-        "sha256": "0da3e485082408c55f8671b367b1a0705dcbea3596f14c8b300ee4ed9f15358c"
+        "bytes": 15256338,
+        "sha256": "9203f74de7882d8ed656963656e1567008f03ce6b9e20cf51bf10dc5ddad5d99"
       }
     },
     {

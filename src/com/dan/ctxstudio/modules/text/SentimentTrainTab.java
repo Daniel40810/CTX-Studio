@@ -46,7 +46,7 @@ final class SentimentTrainTab extends SentimentTab {
     private final FTextField name = new FTextField("", 20);
     private final JLabel replaceName = FLabel.dim(" ");
     private final FCheckBox holdout = new FCheckBox("Holdout");
-    private final JSpinner holdoutPct = new JSpinner(new SpinnerNumberModel(20, 5, 50, 5));
+    private final FSpinner holdoutPct = new FSpinner(20, 5, 50, 5);
     private final FCheckBox neutral = new FCheckBox("Neutrale Dokumente (0) mittrainieren");
     private final FComboBox<String> pref = new FComboBox<>();
     private final JPanel checks = new JPanel();

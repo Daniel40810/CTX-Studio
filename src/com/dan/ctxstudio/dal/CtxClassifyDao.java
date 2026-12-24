@@ -255,9 +255,9 @@ public class CtxClassifyDao {
 
     /**
      * Vorschlag für eine Namenstabelle der Kategorien: Tabelle mit Zahlenspalte (ID oder *_ID) und Textspalte
-     * (NAME, BEZEICHNUNG, LABEL, TITEL), deren IDs die meisten Kategorien abdecken. {Tabelle, ID-Spalte, Namensspalte} oder null.
+     * (NAME, BEZEICHNUNG, LABEL, TITEL), die nach {@link #categoryRank} am besten passt. {Tabelle, ID-Spalte, Namensspalte} oder null.
      */
-    public String[] suggestCategoryTable(Collection<Long> ids) throws SQLException {
+    public String[] suggestCategoryTable(RuleIndex ri, Collection<Long> ids) throws SQLException {
         if (ids.isEmpty()) return null;
         List<String[]> cand = Jdbc.query(c, "SELECT a.table_name, a.column_name, b.column_name FROM user_tab_columns a "
                 + "JOIN user_tab_columns b ON b.table_name = a.table_name "
@@ -266,20 +266,43 @@ public class CtxClassifyDao {
                 + "AND a.table_name NOT LIKE 'DR$%' ORDER BY a.table_name",
                 rs -> new String[]{rs.getString(1), rs.getString(2), rs.getString(3)});
         String[] best = null;
-        long bestHits = 0;
+        int bestRank = 0;
+        long bestHits = 0, bestRows = 0;
         StringBuilder in = new StringBuilder();
         for (Long id : ids) { if (in.length() > 0) in.append(','); in.append(id); }
         for (String[] k : cand) {
             if (!validName(k[0]) || !validName(k[1])) continue;
-            long hits;
+            long[] n;
             try {
-                hits = Jdbc.count(c, "SELECT COUNT(DISTINCT " + k[1] + ") FROM " + k[0] + " WHERE " + k[1] + " IN (" + in + ")");
+                n = Jdbc.single(c, "SELECT COUNT(DISTINCT CASE WHEN " + k[1] + " IN (" + in + ") THEN " + k[1] + " END), COUNT(*) FROM " + k[0],
+                        rs -> new long[]{rs.getLong(1), rs.getLong(2)});
             } catch (SQLException e) {
                 continue;
             }
-            if (hits > bestHits) { bestHits = hits; best = k; }
+            int rank = categoryRank(ri, k[0], k[1], ids.size(), n[0], n[1]);
+            if (rank == 0 || rank < bestRank) continue;
+            if (rank > bestRank || n[0] > bestHits || (n[0] == bestHits && n[1] < bestRows)) {
+                best = k;
+                bestRank = rank;
+                bestHits = n[0];
+                bestRows = n[1];
+            }
         }
         return best;
+    }
+
+    /**
+     * Wie gut eine Tabelle als Namensliste passt (0 = gar nicht). Dass die Nummern vorkommen, reicht nicht: IDs ab 1 hat fast jede Tabelle.
+     * 4 = die Regeltabelle selbst, 3 = die Kategoriespalte heißt nach der Tabelle (KATEGORIE_ID → KATEGORIE),
+     * 2 = der Name klingt nach Kategorien, 1 = genau so viele Zeilen wie Kategorien.
+     */
+    static int categoryRank(RuleIndex ri, String table, String idColumn, int wanted, long hits, long rows) {
+        if (hits == 0) return 0;
+        if (table.equals(ri.table)) return idColumn.equals(ri.catColumn) ? 4 : 0;
+        if (ri.catColumn != null && ri.catColumn.equals(table + "_ID") && hits * 2 >= wanted) return 3;
+        if (hits < wanted) return 0;
+        for (String s : new String[]{"KATEG", "CATEG", "KLASS", "CLASS", "LABEL"}) if (table.contains(s)) return 2;
+        return rows == wanted ? 1 : 0;
     }
 
     /** Kategorien, die in einer Regeltabelle vorkommen (negative IDs wie die SVM-Modellzeile -1 ausgenommen). */

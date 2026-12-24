@@ -264,6 +264,8 @@ final class EntityTestTab extends EntityTab {
         // Text mit Hervorhebungen
         javax.swing.text.StyledDocument doc = colored.getStyledDocument();
         colored.setText(t.length() > 200_000 ? t.substring(0, 200_000) : t);
+        // setText übernimmt die Hervorhebung vom Anfang des vorigen Textes – erst alles zurücksetzen, dann färben
+        doc.setCharacterAttributes(0, doc.getLength(), javax.swing.text.SimpleAttributeSet.EMPTY, true);
         for (EntityHit h : l) {
             int a = Math.min(h.offset, doc.getLength()), b = Math.min(h.end(), doc.getLength());
             if (b <= a) continue;

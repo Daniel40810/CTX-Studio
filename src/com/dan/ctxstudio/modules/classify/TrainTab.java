@@ -42,7 +42,7 @@ final class TrainTab extends ClassifyTab {
     private final FTextField indexName = new FTextField("", 18);
     private final FComboBox<RuleIndex> replace = new FComboBox<>();
     private final FCheckBox holdout = new FCheckBox("Holdout");
-    private final JSpinner holdoutPct = new JSpinner(new SpinnerNumberModel(20, 5, 50, 5));
+    private final FSpinner holdoutPct = new FSpinner(20, 5, 50, 5);
     private final FButton runBtn = new FButton("Trainieren", FGlyph.PLAY, FButtonVariant.PRIMARY);
     private final JLabel progress = FLabel.dim(" ");
     private final JLabel catInfo = FLabel.dim(" ");

@@ -30,7 +30,8 @@ public class SqlConsoleModule implements StudioModule {
                     + "  ctx_ddl.set_attribute('MY_WORDLIST', 'FUZZY_MATCH', 'GERMAN');\n  ctx_ddl.set_attribute('MY_WORDLIST', 'PREFIX_INDEX', 'TRUE');\n  ctx_ddl.set_attribute('MY_WORDLIST', 'SUBSTRING_INDEX', 'TRUE');\nEND;"},
             {"Stoplist", "BEGIN\n  ctx_ddl.create_stoplist('MY_STOPLIST', 'BASIC_STOPLIST');\n  ctx_ddl.add_stopword('MY_STOPLIST', 'und');\n  ctx_ddl.add_stopword('MY_STOPLIST', 'oder');\nEND;"},
             {"Top-Tokens", "SELECT token_text, SUM(token_count) AS docs\n  FROM \"DR$MY_INDEX$I\"\n GROUP BY token_text\n ORDER BY docs DESC\n FETCH FIRST 50 ROWS ONLY"},
-            {"DBMS_OUTPUT", "BEGIN\n  dbms_output.put_line('Oracle Text: ' || ctx_ddl.get_version);\nEND;"},
+            {"DBMS_OUTPUT", "BEGIN\n  FOR i IN (SELECT idx_name, idx_docid_count FROM ctx_user_indexes ORDER BY idx_name) LOOP\n"
+                    + "    dbms_output.put_line(i.idx_name || ': ' || i.idx_docid_count || ' Dokumente');\n  END LOOP;\nEND;"},
     };
 
     private final JPanel view = new JPanel(new BorderLayout());

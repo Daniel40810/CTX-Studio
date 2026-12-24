@@ -289,7 +289,7 @@ public class ClassifyModule implements StudioModule, ClassifyTab.Host {
             String[] m = known;
             boolean suggested = false;
             if (m == null) {
-                m = d.suggestCategoryTable(d.categoryIds(ri));
+                m = d.suggestCategoryTable(ri, d.categoryIds(ri));
                 suggested = true;
             }
             Map<Long, String> n = m == null || m.length < 3 ? new HashMap<>() : d.categoryNames(m[0], m[1], m[2]);

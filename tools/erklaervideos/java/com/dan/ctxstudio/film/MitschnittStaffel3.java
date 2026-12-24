@@ -127,7 +127,7 @@ final class MitschnittStaffel3 {
             m.versuch(r.index + " Regeln", () -> m.db(() -> klassen.rules(r)));
             m.versuch(r.index + " Fehler", () -> m.db(() -> klassen.ruleErrors(r.index)));
             m.versuch(r.index + " Kategorien", () -> {
-                String[] t = m.db(() -> klassen.suggestCategoryTable(klassen.categoryIds(r)));
+                String[] t = m.db(() -> klassen.suggestCategoryTable(r, klassen.categoryIds(r)));
                 if (t != null) {
                     m.db(() -> klassen.categoryNames(t[0], t[1], t[2]));
                 }
