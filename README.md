@@ -82,7 +82,11 @@ Empfohlene Rechte für den DB-Benutzer: Rolle `CTXAPP`, für Wartungsjobs zusät
 
 ### Exe (Abbild mit eigener Java-Laufzeit)
 
-`tools\abbild.cmd [<Version>]` – Doppelklick genügt (Version dann 1.0.0). Ablauf wie im Steuerhaus: `ant clean jar`,
+**In NetBeans:** im Fenster *Files* Rechtsklick auf `build.xml` → *Run Target* → *Other Targets* → **`exe`**. Es entsteht der
+Ordner `exe\CTX_Studio` mit `CTX_Studio.exe`, Programmsymbol, Oracle-Treiber aus `lib` und eigener Java-Laufzeit (rund 94 MB).
+Der Zielrechner braucht kein Java; der Ordner gehört als Ganzes zusammen. `ant clean` lässt ihn stehen.
+
+**Ohne NetBeans:** `tools\abbild.cmd [<Version>]` – Doppelklick genügt (Version dann 1.0.0). Ablauf wie im Steuerhaus: `ant clean jar`,
 Programmsymbol aus dem Code (`dev.IconExport` malt `icons.AppIcon` nach `build\symbol\CTX_Studio.ico`, 16 bis 256 Pixel),
 dann jpackage. Ergebnis: `dist\abbild\CTX Studio Deluxe\CTX Studio Deluxe.exe` (Ordner mit `app\` und `runtime\`,
 rund 94 MB, läuft ohne installiertes Java). Der Treiber `lib\ojdbc11.jar` (oder `ojdbc8.jar`) kommt mit und steht im

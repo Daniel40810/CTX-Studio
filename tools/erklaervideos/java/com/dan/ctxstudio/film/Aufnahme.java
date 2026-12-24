@@ -100,7 +100,11 @@ final class Aufnahme {
         }
     }
 
-    /** Gleiche Frage mit gleicher Antwort steht nur einmal in der Datei. */
+    synchronized void vergessen() {
+        zuletzt.clear();
+    }
+
+    /** Gleiche Frage mit gleicher Antwort steht nur einmal in der Datei; nur bei den Zeilen von DBMS_OUTPUT zählt jede. */
     private synchronized void merke(String art, String sql, List<Object> parameter, Map<String, Object> antwort, long ms) {
         Map<String, Object> frage = new LinkedHashMap<>();
         frage.put("art", art);
@@ -112,7 +116,7 @@ final class Aufnahme {
         if (antwort.containsKey("fehler")) {
             fehler++;
         }
-        if (a.equals(zuletzt.put(f, a))) {
+        if (a.equals(zuletzt.put(f, a)) && !Abspieler.ZEILE.equals(sql)) {
             return;
         }
         frage.putAll(antwort);

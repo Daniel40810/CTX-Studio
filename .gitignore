@@ -1,6 +1,7 @@
 # Build- und Ausgabeordner (Ant/NetBeans)
 build/
 dist/
+exe/
 *.class
 
 # Lokale NetBeans-Einstellungen

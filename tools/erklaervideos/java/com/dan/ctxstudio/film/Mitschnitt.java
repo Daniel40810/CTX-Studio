@@ -61,7 +61,7 @@ import com.dan.ctxstudio.model.RuleIndex;
  * Startet CTX Studio unverändert und zeichnet auf, was die Datenbank antwortet; daraus entstehen die Erklärvideos.
  * Nach dem Verbinden mit CTX_DEMO stellt der Mitschnitt von selbst alle Fragen, die in den Folgen vorkommen, und
  * nimmt dazu die Beispieltabellen mit. Er liest nur; geschrieben wird allein CTXS_EXPLAIN, wie bei jedem „Explain“.
- * Aufruf: tools\erklaervideos\mitschnitt.cmd
+ * Aufruf: tools\erklaervideos\mitschnitt.cmd, für die Folgen E08 bis E10 danach mitschnitt_staffel3.cmd ({@link MitschnittStaffel3}).
  */
 public final class Mitschnitt {
 
@@ -79,13 +79,15 @@ public final class Mitschnitt {
     private final MainFrame fenster;
     private final JLabel zeile = new JLabel("Bitte im Studio mit " + BENUTZER + " verbinden.");
     private final JLabel zaehler = new JLabel(" ");
-    private final JProgressBar balken = new JProgressBar(0, 9);
+    private final JProgressBar balken = new JProgressBar();
     private final JFrame anzeige = new JFrame("Mitschnitt für die Erklärvideos");
+    private final boolean staffel3;
     private boolean gelaufen;
     private CtxSession sitzung;
     private Connection c;
 
-    private Mitschnitt(Aufnahme aufnahme, MainFrame fenster) {
+    private Mitschnitt(Aufnahme aufnahme, MainFrame fenster, boolean staffel3) {
+        this.staffel3 = staffel3;
         this.aufnahme = aufnahme;
         this.fenster = fenster;
         zeile.setFont(zeile.getFont().deriveFont(Font.BOLD, 15f));
@@ -118,6 +120,7 @@ public final class Mitschnitt {
 
     public static void main(String[] args) throws Exception {
         File ziel = new File(args.length > 0 ? args[0] : "tools/erklaervideos/daten/mitschnitt.jsonl");
+        boolean staffel3 = args.length > 1 && "staffel3".equals(args[1]);
         Aufnahme a = new Aufnahme(ziel);
         treiberEinhaengen(a);
         SwingUtilities.invokeLater(() -> {
@@ -127,7 +130,7 @@ public final class Mitschnitt {
             f.show("home");
             f.setExtendedState(f.getExtendedState() | Frame.MAXIMIZED_BOTH);
             f.setVisible(true);
-            new Mitschnitt(a, f);
+            new Mitschnitt(a, f, staffel3);
         });
     }
 
@@ -185,16 +188,11 @@ public final class Mitschnitt {
     private void aufnehmen() {
         long t0 = System.currentTimeMillis();
         aufnahme.notiz("benutzer", sitzung.getUser() + " · " + sitzung.getDbVersion() + " · Oracle Text " + sitzung.getCtxVersion());
-        abschnitt(1, "Alle Module öffnen", this::module);
-        List<CtxIndexInfo> indizes = new ArrayList<>();
-        abschnitt(2, "Indizes", () -> indizes(indizes));
-        abschnitt(3, "Abfragen im Query-Labor", () -> abfragen(indizes));
-        abschnitt(4, "Dokumente", () -> dokumente(indizes));
-        abschnitt(5, "Preferences", this::preferences);
-        abschnitt(6, "Thesaurus", this::thesaurus);
-        abschnitt(7, "Klassifikation und Textanalyse", this::analyse);
-        abschnitt(8, "Dashboard", () -> dashboard(indizes));
-        abschnitt(9, "Beispieltabellen", this::tabellen);
+        List<Abschnitt> abschnitte = staffel3 ? new MitschnittStaffel3(this, sitzung).abschnitte() : abschnitte();
+        SwingUtilities.invokeLater(() -> balken.setMaximum(abschnitte.size()));
+        for (int i = 0; i < abschnitte.size(); i++) {
+            abschnitt(i, abschnitte.get(i));
+        }
         long sekunden = (System.currentTimeMillis() - t0) / 1000;
         aufnahme.notiz("ende", aufnahme.anzahl() + " Antworten in " + sekunden + " s");
         System.out.println("Fertig: " + aufnahme.anzahl() + " Antworten, " + aufnahme.fehler() + " davon Fehlermeldungen, " + sekunden + " s");
@@ -205,21 +203,47 @@ public final class Mitschnitt {
         });
     }
 
-    private interface Teil {
+    private List<Abschnitt> abschnitte() {
+        List<CtxIndexInfo> indizes = new ArrayList<>();
+        return List.of(
+                new Abschnitt("Alle Module öffnen", () -> module("index", "prefs", "query", "docs", "thes", "classify", "textanalyse", "dashboard", "home")),
+                new Abschnitt("Indizes", () -> indizes(indizes)),
+                new Abschnitt("Abfragen im Query-Labor", () -> abfragen(indizes)),
+                new Abschnitt("Dokumente", () -> dokumente(indizes)),
+                new Abschnitt("Preferences", this::preferences),
+                new Abschnitt("Thesaurus", this::thesaurus),
+                new Abschnitt("Klassifikation und Textanalyse", this::analyse),
+                new Abschnitt("Dashboard", () -> dashboard(indizes)),
+                new Abschnitt("Beispieltabellen", this::tabellen));
+    }
+
+    interface Teil {
         void los() throws Exception;
     }
 
-    private void abschnitt(int nr, String name, Teil teil) {
-        aufnahme.notiz("abschnitt", name);
+    record Abschnitt(String name, Teil teil) {
+    }
+
+    private void abschnitt(int fertig, Abschnitt a) {
+        aufnahme.notiz("abschnitt", a.name());
         SwingUtilities.invokeLater(() -> {
-            zeile.setText("Mitschnitt läuft: " + name);
-            balken.setValue(nr - 1);
+            zeile.setText("Mitschnitt läuft: " + a.name());
+            balken.setValue(fertig);
         });
-        versuch(name, teil);
+        versuch(a.name(), a.teil());
+    }
+
+    void notiz(String art, String text) {
+        aufnahme.notiz(art, text);
+    }
+
+    /** Ab hier steht auch in der Datei, was schon einmal gleich gefragt und beantwortet wurde. */
+    void vergessen() {
+        aufnahme.vergessen();
     }
 
     /** Ein Fehler in einem Teil hält die übrigen nicht auf; er steht ohnehin im Mitschnitt. */
-    private void versuch(String was, Teil teil) {
+    void versuch(String was, Teil teil) {
         try {
             teil.los();
         } catch (Throwable t) {
@@ -230,7 +254,7 @@ public final class Mitschnitt {
     }
 
     /** Alle Aufrufe laufen auf dem Datenbank-Thread des Programms, wie sonst auch. */
-    private <T> T db(Callable<T> c) throws Exception {
+    <T> T db(Callable<T> c) throws Exception {
         return sitzung.submit(c).get();
     }
 
@@ -248,9 +272,9 @@ public final class Mitschnitt {
 
     // ------------------------------------------------------------------ Teile
 
-    private void module() throws Exception {
+    void module(String... kennungen) throws Exception {
         ruhe();
-        for (String id : new String[] {"index", "prefs", "query", "docs", "thes", "classify", "textanalyse", "dashboard", "home"}) {
+        for (String id : kennungen) {
             versuch("Modul " + id, () -> {
                 SwingUtilities.invokeAndWait(() -> fenster.show(id));
                 ruhe();

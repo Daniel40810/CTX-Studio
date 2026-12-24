@@ -4,6 +4,8 @@ rem Aufruf: tools\erklaervideos\mitschnitt.cmd      (Doppelklick genuegt)
 rem Ablauf: 1 Programm und Mitschnitt nach build\erklaervideos\klassen uebersetzen (src bleibt, wie es ist)
 rem         2 CTX Studio startet. Wie gewohnt mit CTX_DEMO verbinden; danach laeuft alles von selbst.
 rem         3 Ergebnis: tools\erklaervideos\daten\mitschnitt.jsonl (Fragen an die Datenbank und ihre Antworten, kein Passwort)
+rem         Mit dem Wort staffel3 dahinter (so ruft es mitschnitt_staffel3.cmd auf) die Fragen fuer E08 bis E10,
+rem         Ergebnis dann tools\erklaervideos\daten\mitschnitt_staffel3.jsonl; der erste Mitschnitt bleibt, wie er ist.
 rem Gelesen wird nur; allein CTXS_EXPLAIN wird beschrieben, wie bei jedem Explain im Query-Labor.
 rem Gesucht wird das JDK wie in tools\abbild.cmd: %JDK%, %JAVA_HOME%, NetBeans-Plattform JDK_21, Suchpfad, %ProgramFiles%.
 setlocal EnableExtensions
@@ -11,6 +13,11 @@ for %%i in ("%~dp0..\..") do set "PROJ=%%~fi"
 set "KL=%PROJ%\build\erklaervideos\klassen"
 set "VORLAGEN=com\dan\ctxstudio\templates\builtin"
 set "ZIEL=%PROJ%\tools\erklaervideos\daten\mitschnitt.jsonl"
+set "TEIL="
+if /i "%~1"=="staffel3" (
+  set "TEIL=staffel3"
+  set "ZIEL=%PROJ%\tools\erklaervideos\daten\mitschnitt_staffel3.jsonl"
+)
 cd /d "%PROJ%"
 
 call :jdk
@@ -36,7 +43,7 @@ echo CTX Studio startet. Bitte mit CTX_DEMO verbinden, der Rest laeuft von selbs
 echo Dieses Fenster offen lassen, bis im Studio "Fertig" steht und das Studio geschlossen ist.
 rem Eigener Arbeitsordner, damit das Protokoll dieses Laufs nicht im Ordner logs des Projekts landet
 pushd "%PROJ%\build\erklaervideos"
-"%JDKDIR%\bin\java.exe" -cp "%KL%;%PROJ%\lib\*" com.dan.ctxstudio.film.Mitschnitt "%ZIEL%"
+"%JDKDIR%\bin\java.exe" -cp "%KL%;%PROJ%\lib\*" com.dan.ctxstudio.film.Mitschnitt "%ZIEL%" %TEIL%
 popd
 
 echo.

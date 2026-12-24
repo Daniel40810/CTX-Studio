@@ -5,6 +5,7 @@ Baut die Videos in `docs/videos/`. Nichts davon gehört zum Programm; `build.xml
 | Schritt | Datei | Ergebnis |
 |---|---|---|
 | 0 Mitschneiden | `mitschnitt.cmd` (Windows, Doppelklick, mit CTX_DEMO verbinden) | `daten/mitschnitt.jsonl` |
+| | für E08 bis E10 danach `mitschnitt_staffel3.cmd`, ebenso | `daten/mitschnitt_staffel3.jsonl` |
 | 1 Sprechen | `stimme.py e02` liest `e02_text.json` | `e02/ton/*.wav` (liegen bei) |
 | 2 Filmen | `drehen.sh E02` startet `java/com/dan/ctxstudio/film/FilmE02.java` | `e02/platten/*.jpg`, `e02/aufnahme.json` |
 | 3 Drehbuch | `e02.py` | wann welches Bild, Zeiger, Zoom, Untertitel; dazu der Text der Beschreibung |
@@ -28,6 +29,9 @@ Programm und JDBC-Treiber (`Aufnahme.java`): Jede Frage und jede Antwort steht d
 Nach dem Verbinden stellt er von selbst die Fragen aller Folgen und liest die Beispieltabellen, höchstens 500 Zeilen je Tabelle.
 Aufgezeichnet wird nur bei CTX_DEMO und nie das Passwort. Er liest; geschrieben wird allein `CTXS_EXPLAIN`, wie bei jedem Explain.
 Beim Filmen antwortet `Abspieler.java` aus dieser Datei. Fehlt dort eine Antwort, meldet der Dreh „NICHT IM MITSCHNITT“.
+Der zweite Mitschnitt (`MitschnittStaffel3.java`) stellt nur die Fragen für Klassifikation, Textanalyse und SQL-Konsole und lässt den ersten
+unberührt, damit sich E01 bis E07 unverändert neu drehen lassen. Welche Dateien eine Folge braucht, sagt ihre Methode `mitschnitte()`.
+Er notiert auch, mit welchem Anteil die Stimmungs-Klassifizierer trainiert wurden; das steht nur in `~/.ctxstudio/sentiment.properties`.
 Der Mitschnitt liest nur. Was im Film angelegt, gespeichert, optimiert oder geplant wird, geschieht in der Datenbank nicht: Die
 Antworten danach setzen `Nachgestellt.java` und die Folge selbst aus aufgezeichneten zusammen, und jede Beschreibung sagt das unter
 „Nachweise“ (E03, E05, E06, E07).

@@ -215,6 +215,7 @@ public class IndexManagerModule implements StudioModule {
         jobTable.getColumnModel().getColumn(3).setCellRenderer(new FStatusBadgeRenderer());
         jobTable.getColumnModel().getColumn(4).setCellRenderer(new FStatusBadgeRenderer());
         FToolbar jt = new FToolbar();
+        jt.setLayout(new FWrapLayout(FlowLayout.LEFT, 6, 4)); // in der schmalen Detailspalte passen die vier Knöpfe nicht in eine Zeile
         jt.add(button("Neuer Job", FGlyph.PLUS, FButtonVariant.GHOST, true, this::schedule));
         FButton run = new FButton("Jetzt ausführen", FGlyph.PLAY, FButtonVariant.GHOST);
         run.addActionListener(e -> jobAction("run"));

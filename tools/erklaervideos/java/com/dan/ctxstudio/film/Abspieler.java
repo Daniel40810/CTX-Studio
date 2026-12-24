@@ -14,7 +14,9 @@ import java.sql.SQLException;
 import java.sql.Statement;
 import java.sql.Types;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashMap;
+import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -27,21 +29,44 @@ import com.dan.ctxstudio.dal.DriverLoader;
 /** Antwortet dem Programm aus dem Mitschnitt statt aus der Datenbank. Was dort fehlt, steht am Ende in {@link #fehlt()}. */
 final class Abspieler {
 
+    /** So holt die SQL-Konsole nach jeder Anweisung ab, was DBMS_OUTPUT geschrieben hat, Zeile für Zeile. */
+    static final String ZEILE = "BEGIN dbms_output.get_line(?, ?); END;";
+    private static final String AUSGABE_AN = "BEGIN dbms_output.enable(";
+
     private final Map<String, Map<String, Object>> antworten = new HashMap<>();
+    /** Die Zeilen von DBMS_OUTPUT je Anweisung. */
+    private final Map<String, List<Map<String, Object>>> ausgaben = new HashMap<>();
+    private Iterator<Map<String, Object>> ausgabe = Collections.emptyIterator();
     private final Set<String> fehlt = new TreeSet<>();
     /** Das Ergebnis eines Explain liest das Programm mit einer eigenen Abfrage; welches gemeint ist, sagt der Aufruf davor. */
     private String explain = "";
     /** Antwortet, wenn der Mitschnitt nichts hat: eine Folge darf hier aus aufgezeichneten Antworten etwas zusammensetzen. */
     private java.util.function.BiFunction<String, List<Object>, Map<String, Object>> ergaenzung = (sql, parameter) -> null;
 
+    /** Steht dieselbe Frage in mehreren Dateien, gilt die Antwort aus der ersten. */
+    Abspieler(File... dateien) throws Exception {
+        for (File d : dateien) {
+            lies(d);
+        }
+    }
+
     @SuppressWarnings("unchecked")
-    Abspieler(File datei) throws Exception {
+    private void lies(File datei) throws Exception {
+        String davor = "";
         try (BufferedReader r = Files.newBufferedReader(datei.toPath(), StandardCharsets.UTF_8)) {
             for (String z = r.readLine(); z != null; z = r.readLine()) {
                 Map<String, Object> m = (Map<String, Object>) Json.lies(z);
-                if (m.containsKey("sql")) {
-                    antworten.putIfAbsent(frage((String) m.get("sql"), (List<Object>) m.get("p")), m);
+                String sql = (String) m.get("sql");
+                if (sql == null || sql.startsWith(AUSGABE_AN)) {
+                    continue;
                 }
+                if (sql.equals(ZEILE)) {
+                    ausgaben.computeIfAbsent(davor, x -> new ArrayList<>()).add(m);
+                    continue;
+                }
+                davor = frage(sql, (List<Object>) m.get("p"));
+                ausgaben.remove(davor);
+                antworten.putIfAbsent(davor, m);
             }
         }
     }
@@ -194,7 +219,13 @@ final class Abspieler {
     }
 
     private synchronized Map<String, Object> finde(String sql, List<Object> parameter, boolean liefert) {
+        if (sql.equals(ZEILE)) {
+            return ausgabe.hasNext() ? ausgabe.next() : Map.of("aus", Map.of("2", 1)); // 1 heißt: keine weitere Zeile
+        }
         String s = frage(sql, parameter);
+        if (!sql.startsWith(AUSGABE_AN)) {
+            ausgabe = ausgaben.getOrDefault(s, List.of()).iterator();
+        }
         Map<String, Object> r = antworten.get(s);
         r = r != null ? r : kurzeListe(s);
         r = r != null ? r : markiert(sql, parameter);

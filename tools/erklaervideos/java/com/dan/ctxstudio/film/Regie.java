@@ -123,7 +123,8 @@ abstract class Regie {
         robot = new Robot();
         robot.setAutoDelay(4);
         robot.mouseMove(BREITE / 2, HOEHE - 2);
-        datenbank = new Abspieler(new File(System.getProperty("film.werkzeug", "tools/erklaervideos"), "daten/mitschnitt.jsonl"));
+        File daten = new File(System.getProperty("film.werkzeug", "tools/erklaervideos"), "daten");
+        datenbank = new Abspieler(mitschnitte().stream().map(n -> new File(daten, n)).toArray(File[]::new));
         datenbank.einhaengen();
         profil();
         edt(() -> {
@@ -139,6 +140,11 @@ abstract class Regie {
         edt(() -> alle((Container) fenster.getRootPane(), AbstractButton.class).stream()
                 .filter(b -> "Protokoll".equals(b.getText())).findFirst().orElseThrow().doClick());
         ruhe(300);
+    }
+
+    /** Die Dateien, aus denen die Datenbank dieser Folge antwortet. */
+    protected List<String> mitschnitte() {
+        return List.of("mitschnitt.jsonl");
     }
 
     /** Ob das Profil sein Passwort schon kennt; sonst fragt das Programm beim Verbinden danach. */

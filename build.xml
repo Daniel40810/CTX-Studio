@@ -7,7 +7,7 @@
 <!-- the Compile on Save feature is turned off for the project. -->
 <!-- You can turn off the Compile on Save (or Deploy on Save) setting -->
 <!-- in the project's Project Properties dialog box.-->
-<project name="CTX_Studio" default="default" basedir=".">
+<project name="CTX_Studio" default="default" basedir="." xmlns:if="ant:if">
     <description>Builds, tests, and runs the project CTX_Studio.</description>
     <import file="nbproject/build-impl.xml"/>
     <!--
@@ -70,4 +70,90 @@
     nbproject/build-impl.xml file. 
 
     -->
+    <!--
+    Paketierung: baut exe/CTX_Studio mit CTX_Studio.exe, Programmsymbol und eigener Java-Laufzeit.
+    Aufruf in NetBeans: im Fenster "Files" Rechtsklick auf build.xml, Run Target, Other Targets, exe.
+    Der Zielrechner braucht danach kein installiertes Java. Es entsteht ein Programmordner, kein
+    Installationsprogramm; der ganze Ordner exe/CTX_Studio gehoert zusammen. Module und Sprachdaten
+    wie in tools/abbild.cmd: java.se fuer ojdbc, jdk.localedata fuer deutsche Zahlen (2.695 statt 2,695).
+    Eine andere Version: Aufruf mit -Dexe.version=1.1.0.
+    -->
+    <target name="exe" depends="jar" description="Baut exe/CTX_Studio mit CTX_Studio.exe, Symbol und eigener Java-Laufzeit">
+        <property name="exe.name" value="CTX_Studio"/>
+        <property name="exe.version" value="1.0.0"/>
+        <property name="exe.dir" location="exe"/>
+        <property name="exe.input" location="${build.dir}/exe-input"/>
+        <property name="exe.symbol" location="${build.dir}/symbol"/>
+        <condition property="exe.jdk" value="${platform.home}" else="${java.home}">
+            <isset property="platform.home"/>
+        </condition>
+        <condition property="exe.endung" value=".exe" else="">
+            <os family="windows"/>
+        </condition>
+        <!-- .ico kennt jpackage nur unter Windows; IconExport schreibt beides -->
+        <condition property="exe.icon" value="${exe.symbol}/${exe.name}.ico" else="${exe.symbol}/${exe.name}.png">
+            <os family="windows"/>
+        </condition>
+        <property name="exe.jpackage" value="${exe.jdk}/bin/jpackage${exe.endung}"/>
+        <fail message="jpackage fehlt: ${exe.jpackage}. Das Projekt braucht als Java-Plattform ein vollstaendiges JDK ab Version 21.">
+            <condition>
+                <not>
+                    <available file="${exe.jpackage}"/>
+                </not>
+            </condition>
+        </fail>
+        <basename property="exe.jar" file="${dist.jar}"/>
+        <!-- Das Programmsymbol malt das Programm selbst (icons.AppIcon) -->
+        <java classname="com.dan.ctxstudio.dev.IconExport" classpath="${dist.jar}" jvm="${exe.jdk}/bin/java${exe.endung}" fork="true" failonerror="true">
+            <jvmarg value="-Djava.awt.headless=true"/>
+            <arg file="${exe.symbol}"/>
+            <arg value="${exe.name}"/>
+        </java>
+        <!-- Nur Programm und Oracle-Treiber ins Paket: In dist liegt auch das Abbild von tools/abbild.cmd, in lib auch FStyle und Steuerhaus -->
+        <condition property="exe.treiber" value="ojdbc11.jar" else="ojdbc8.jar">
+            <available file="lib/ojdbc11.jar"/>
+        </condition>
+        <delete dir="${exe.input}"/>
+        <copy todir="${exe.input}">
+            <fileset file="${dist.jar}"/>
+            <fileset dir="lib" includes="${exe.treiber}"/>
+        </copy>
+        <condition property="exe.ohne.treiber">
+            <not>
+                <available file="${exe.input}/${exe.treiber}"/>
+            </not>
+        </condition>
+        <!-- jpackage schreibt nicht in einen vorhandenen Ordner; laeuft das Programm noch, scheitert das Loeschen hier mit klarer Meldung -->
+        <delete dir="${exe.dir}/${exe.name}"/>
+        <mkdir dir="${exe.dir}"/>
+        <exec executable="${exe.jpackage}" failonerror="true">
+            <arg value="--type"/>
+            <arg value="app-image"/>
+            <arg value="--name"/>
+            <arg value="${exe.name}"/>
+            <arg value="--app-version"/>
+            <arg value="${exe.version}"/>
+            <arg value="--vendor"/>
+            <arg value="Dan"/>
+            <arg value="--description"/>
+            <arg value="CTX Studio Deluxe - Oracle Text Laboratory"/>
+            <arg value="--input"/>
+            <arg file="${exe.input}"/>
+            <arg value="--main-jar"/>
+            <arg value="${exe.jar}"/>
+            <arg value="--main-class"/>
+            <arg value="${main.class}"/>
+            <arg value="--icon"/>
+            <arg file="${exe.icon}"/>
+            <arg value="--add-modules"/>
+            <arg value="java.se,jdk.localedata,jdk.charsets,jdk.unsupported,jdk.zipfs,jdk.accessibility,jdk.crypto.cryptoki,jdk.net"/>
+            <arg value="--jlink-options"/>
+            <arg value="--strip-debug --no-header-files --no-man-pages --strip-native-commands --include-locales=de,en"/>
+            <arg value="--dest"/>
+            <arg file="${exe.dir}"/>
+        </exec>
+        <delete dir="${exe.input}"/>
+        <echo if:set="exe.ohne.treiber" message="Kein ojdbc11.jar oder ojdbc8.jar in lib: Den Treiber dann im Verbindungsprofil angeben."/>
+        <echo message="Fertig: ${exe.dir}${file.separator}${exe.name} (unter Windows darin ${exe.name}.exe)"/>
+    </target>
 </project>

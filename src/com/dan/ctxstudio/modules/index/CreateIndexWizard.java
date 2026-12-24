@@ -219,6 +219,7 @@ public class CreateIndexWizard extends FDialog {
         }
         if (multi && col(languageColumn) == null && ctx) sb.append("\n-- Achtung: MULTI_LEXER ohne Sprachspalte – Oracle verweigert das Anlegen.");
         preview.setText(sb.toString());
+        preview.setCaretPosition(0); // sonst rollt die Vorschau an das Ende der letzten Zeile
     }
 
     private IndexSpec buildSpec() {
