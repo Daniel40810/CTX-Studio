@@ -1,0 +1,68 @@
+KENNUNG: E09
+TITEL: Textanalyse
+REIHE: CTX Studio - Erklärvideos
+STAFFEL: 3 - Vertiefen
+DATEI: e09_ctx_textanalyse.mp4
+DATEI_OHNE_STIMME: e09_ctx_textanalyse_ohne_stimme.mp4
+DAUER: 1:13
+DAUER_S: 72.8
+FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
+SPRACHE: de
+STAND: CTX Studio Deluxe 1.0
+ERSTELLT: 2026-12-24
+SCHLAGWORTE: Oracle Text, CTX_ENTITY, EXTRACT, Entitäten, Policy, AUTO_LEXER, Sentiment, SENTIMENT_AGGREGATE, Stimmung, Thema, Auswertung, SA_TRAIN_MODEL
+
+== KURZBESCHREIBUNG ==
+Das Video zeigt im Modul „Textanalyse“ von CTX Studio, wie Oracle Text Namen, Orte und Zahlen aus Sätzen holt,
+mit eigenen und mitgelieferten Regeln, und wie es die Stimmung von 40 Bewertungen misst.
+
+== KAPITEL ==
+0:00  Vorspann
+0:07  Entitäten
+0:24  Eigene Regeln
+0:39  Stimmung
+0:53  Auswertung
+1:02  Kurz gemerkt
+
+== SCHRITTE ==
+1. Links „Textanalyse“ wählen. Oben stehen die Extraktions-Policies, darunter die Klassifizierer für die Stimmung.
+2. CD_ENTITAETEN_EN anklicken: Diese Policy nutzt die Regeln und das Wörterbuch von Oracle, beides gibt es nur für Englisch.
+3. Im Reiter „Test“ einen Satz eingeben und „Extrahieren“ anklicken. Die Treffer stehen farbig im Text und darunter als Tabelle mit Herkunft.
+4. CD_ENTITAETEN_DE anklicken: Der Reiter „Regeln“ zeigt eigene Muster. „Muster“ fügt fertige Beispiele ein, „Speichern“ prüft und übersetzt die Regeln.
+5. Eigene Regeln schreibt man ohne Umlaute, in Umschrift: „weis“ statt „weiß“, „Fahre“ statt „Fähre“.
+6. Unter „Sentiment“ den Standard-Klassifizierer wählen, im Reiter „Test“ die Quelle CTXS_PRUEF_SA_IX, und „Bewerten“ anklicken. Er braucht einen Index mit AUTO_LEXER.
+7. Die Werte reichen von -100 bis +100. „neutral“ legt fest, wie weit um 0 herum ein Text als neutral gilt.
+8. Ein Stichwort bei „Thema“, hier staff für das Personal, bewertet nur, was der Text darüber sagt.
+9. Im Reiter „Auswertung“ vergleicht „Auswerten“ die Werte mit den eigenen Noten aus der Label-Tabelle. Einen eigenen Klassifizierer trainiert der Reiter „Training“.
+
+== TASTEN ==
+Enter        in Fenstern: bestätigen
+Doppelklick  auf eine Bewertung: im Modul Dokumente öffnen
+
+== GESPROCHENER TEXT ==
+0:01  Wer, wann, wo und in welcher Stimmung? Das liest die Textanalyse aus deinen Texten.
+0:07  Links stehen die Regelwerke. Für Englisch bringt Oracle eigene Regeln und Wörterlisten mit.
+0:13  Schreib einen Satz und klicke auf „Extrahieren“.
+0:17  Firma, Stadt, Monat und Prozentwert stehen farbig im Text und darunter als Liste.
+0:24  Alles andere beschreibst du selbst. Diese sechs Regeln finden Schiffe, Tage und Leuchtfeuer.
+0:33  Derselbe Weg, und der Satz verrät drei Schiffe, ein Datum und ein Leuchtfeuer.
+0:39  Der zweite Teil misst die Stimmung, hier in 40 Bewertungen von Gästen.
+0:43  20 Gäste waren zufrieden, 15 verärgert.
+0:47  Mit einem Thema fragst du genauer: Was sagen sie über das Personal?
+0:53  Stimmt das auch? Die Auswertung vergleicht die Werte mit deinen eigenen Noten.
+0:57  32 von 34 sind richtig.
+1:03  Viel Freude beim Lesen zwischen den Zeilen! Im letzten Video geht es um die SQL-Konsole.
+
+== SIEHE AUCH ==
+E05 Preferences
+E08 Klassifikation
+E10 SQL-Konsole
+
+== NACHWEISE ==
+Bilder: CTX Studio Deluxe 1.0; die Antworten der Datenbank sind ein Mitschnitt aus dem Schema CTX_DEMO
+(Oracle Database 21c, Oracle Text 21.3).
+Die 40 Bewertungen sind erfundene Testtexte aus der Tabelle CTXS_PRUEF_SA. Ausgewertet sind die 34, die als positiv
+oder negativ benotet sind: 32 richtig, die beiden anderen hält der Standard-Klassifizierer für neutral.
+Musik: G. Puccini, Turandot, „Nessun dorma“ (1926), gemeinfrei. Noten nach Ricordi 1926, Platte 120205, für diese
+Videos gesetzt, neu besetzt und mit FluidSynth und MuseScore_General eingespielt.
+Stimme: Piper, deutsche Stimme „Thorsten“ (CC0). Computerstimme.

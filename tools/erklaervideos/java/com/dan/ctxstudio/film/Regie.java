@@ -30,6 +30,7 @@ import java.util.concurrent.Callable;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
+import java.util.function.Predicate;
 
 import javax.imageio.IIOImage;
 import javax.imageio.ImageIO;
@@ -42,11 +43,13 @@ import javax.swing.JList;
 import javax.swing.JRootPane;
 import javax.swing.JTabbedPane;
 import javax.swing.JTable;
+import javax.swing.JTree;
 import javax.swing.RootPaneContainer;
 import javax.swing.SwingUtilities;
 import javax.swing.ToolTipManager;
 import javax.swing.plaf.basic.ComboPopup;
 import javax.swing.text.JTextComponent;
+import javax.swing.tree.DefaultMutableTreeNode;
 
 import com.dan.ctxstudio.app.CtxStudio;
 import com.dan.ctxstudio.app.MainFrame;
@@ -447,6 +450,23 @@ abstract class Regie {
         System.out.println("Getippt " + name + ": " + text);
     }
 
+    /** Wie {@link #tippe}, für lange Texte: mehrere Zeichen je Bild. */
+    protected void schreibe(String name, JTextComponent feld, String text, int zeichen) throws Exception {
+        reihen.put(name, 0);
+        edt(() -> {
+            feld.setText("");
+            feld.requestFocusInWindow();
+        });
+        ruhe(150);
+        for (int i = 0; i < text.length(); i += zeichen) {
+            String stueck = text.substring(i, Math.min(text.length(), i + zeichen));
+            edt(() -> feld.replaceSelection(stueck));
+            ruhe(60);
+            aufnehmen(name);
+        }
+        System.out.println("Geschrieben " + name + ": " + reihen.get(name) + " Bilder");
+    }
+
     /** Drückt Strg und diese Taste in diesem Feld. */
     protected void strg(Component feld, int taste) throws Exception {
         edt(feld::requestFocusInWindow);
@@ -484,6 +504,21 @@ abstract class Regie {
     /** Die Fläche eines Reiters. */
     protected static Rectangle reiter(JTabbedPane reiter, String titel) throws Exception {
         return holen(() -> flaeche(reiter, reiter.getBoundsAt(reiter.indexOfTab(titel))));
+    }
+
+    /** Die Zeile eines Baums, deren Eintrag das erfüllt, in Sicht gerollt. */
+    protected static Rectangle zweig(JTree baum, Predicate<Object> eintrag) throws Exception {
+        int nr = holen(() -> {
+            for (int i = 0; i < baum.getRowCount(); i++) {
+                if (eintrag.test(((DefaultMutableTreeNode) baum.getPathForRow(i).getLastPathComponent()).getUserObject())) {
+                    return i;
+                }
+            }
+            throw new IllegalArgumentException("Steht nicht im Baum");
+        });
+        edt(() -> baum.scrollRowToVisible(nr));
+        ruhe(100);
+        return holen(() -> flaeche(baum, baum.getRowBounds(nr).intersection(baum.getVisibleRect())));
     }
 
     /** Der Schalter mit dieser Aufschrift. */

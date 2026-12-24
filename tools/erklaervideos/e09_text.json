@@ -1,0 +1,14 @@
+[
+ ["s00", "Wer, wann, wo und in welcher Stimmung? Das liest die Textanalyse aus deinen Texten.", "Wer, wann, wo und in welcher Stimmung? Das liest die Textanalyse aus deinen Texten."],
+ ["s10", "Links stehen die Regelwerke. Für Englisch bringt Orrakel eigene Regeln und Wörterlisten mit.", "Links stehen die Regelwerke. Für Englisch bringt Oracle eigene Regeln und Wörterlisten mit."],
+ ["s11", "Schreib einen Satz und klicke auf Extrahieren.", "Schreib einen Satz und klicke auf „Extrahieren“."],
+ ["s12", "Firma, Stadt, Monat und Prozentwert stehen farbig im Text und darunter als Liste.", "Firma, Stadt, Monat und Prozentwert stehen farbig im Text und darunter als Liste."],
+ ["s20", "Alles andere beschreibst du selbst. Diese sechs Regeln finden Schiffe, Tage und Leuchtfeuer.", "Alles andere beschreibst du selbst. Diese sechs Regeln finden Schiffe, Tage und Leuchtfeuer."],
+ ["s21", "Derselbe Weg, und der Satz verrät drei Schiffe, ein Datum und ein Leuchtfeuer.", "Derselbe Weg, und der Satz verrät drei Schiffe, ein Datum und ein Leuchtfeuer."],
+ ["s30", "Der zweite Teil misst die Stimmung, hier in vierzig Bewertungen von Gästen.", "Der zweite Teil misst die Stimmung, hier in 40 Bewertungen von Gästen."],
+ ["s31", "Zwanzig Gäste waren zufrieden, fünfzehn verärgert.", "20 Gäste waren zufrieden, 15 verärgert."],
+ ["s32", "Mit einem Thema fragst du genauer: Was sagen sie über das Personal?", "Mit einem Thema fragst du genauer: Was sagen sie über das Personal?"],
+ ["s40", "Stimmt das auch? Die Auswertung vergleicht die Werte mit deinen eigenen Noten.", "Stimmt das auch? Die Auswertung vergleicht die Werte mit deinen eigenen Noten."],
+ ["s41", "Zweiunddreißig von vierunddreißig sind richtig.", "32 von 34 sind richtig."],
+ ["s90", "Viel Freude beim Lesen zwischen den Zeilen! Im letzten Video geht es um die SQL-Konsole.", "Viel Freude beim Lesen zwischen den Zeilen! Im letzten Video geht es um die SQL-Konsole."]
+]

@@ -1,0 +1,11 @@
+[
+ ["s00", "Manchmal willst du direkt fragen. Dafür hat das Studio eine eigene SQL-Konsole.", "Manchmal willst du direkt fragen. Dafür hat das Studio eine eigene SQL-Konsole."],
+ ["s10", "Steuerung und Eingabe führen die Anweisung aus, in der dein Cursor steht. Hier listet sie alle Indizes.", "Strg und Eingabe führen die Anweisung aus, in der dein Cursor steht. Hier listet sie alle Indizes."],
+ ["s20", "Darunter liegen Vorlagen. Ein Klick auf Fehler hängt die passende Abfrage an.", "Darunter liegen Vorlagen. Ein Klick auf „Fehler“ hängt die passende Abfrage an."],
+ ["s21", "Steuerung und Eingabe starten nur diese, denn jetzt steht der Cursor hier unten.", "Strg und Eingabe starten nur diese, denn jetzt steht der Cursor hier unten."],
+ ["s30", "Volltext und gewöhnliches SQL gehen zusammen: Welche Kategorien sprechen vom Hafen?", "Volltext und gewöhnliches SQL gehen zusammen: Welche Kategorien sprechen vom Hafen?"],
+ ["s31", "Der Hafenbetrieb liegt vorn. Mit einem Klick speicherst du das Ergebnis als Tabelle.", "Der Hafenbetrieb liegt vorn. Mit einem Klick speicherst du das Ergebnis als Tabelle."],
+ ["s40", "Auch PL/SQL läuft hier. Was es ausgibt, steht im Reiter Ausgabe.", "Auch PL/SQL läuft hier. Was es ausgibt, steht im Reiter „Ausgabe“."],
+ ["s50", "Und wenn etwas nicht stimmt, sagt Orrakel, wo es klemmt: Hier fehlt am Ende ein Wort.", "Und wenn etwas nicht stimmt, sagt Oracle, wo es klemmt: Hier fehlt am Ende ein Wort."],
+ ["s90", "Damit ist die Reihe komplett. Viel Freude mit CTX Studio!", "Damit ist die Reihe komplett. Viel Freude mit CTX Studio!"]
+]

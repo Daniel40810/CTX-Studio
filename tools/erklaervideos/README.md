@@ -21,6 +21,9 @@ Baut die Videos in `docs/videos/`. Nichts davon gehört zum Programm; `build.xml
 | E05 Preferences | `e05_ctx_preferences` | 1:09 |
 | E06 Thesaurus | `e06_ctx_thesaurus` | 1:00 |
 | E07 Index pflegen | `e07_ctx_index_pflegen` | 0:59 |
+| E08 Klassifikation | `e08_ctx_klassifikation` | 1:11 |
+| E09 Textanalyse | `e09_ctx_textanalyse` | 1:13 |
+| E10 SQL-Konsole | `e10_ctx_sql_konsole` | 1:00 |
 
 `stand.py e02 12.5` malt ein einzelnes Bild. Einen Abschnitt neu: `bauen.py e02 NAME 4`. Was die Drehbücher teilen, steht in `helfer.py`.
 

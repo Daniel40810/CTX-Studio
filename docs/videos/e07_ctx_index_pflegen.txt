@@ -5,7 +5,7 @@ STAFFEL: 2 - Arbeiten
 DATEI: e07_ctx_index_pflegen.mp4
 DATEI_OHNE_STIMME: e07_ctx_index_pflegen_ohne_stimme.mp4
 DAUER: 0:59
-DAUER_S: 58.9
+DAUER_S: 59.4
 FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
 SPRACHE: de
 STAND: CTX Studio Deluxe 1.0
@@ -22,7 +22,7 @@ optimiert einen zerstückelten Index und plant das für jeden Sonntag.
 0:19  Fehler
 0:25  Optimieren
 0:37  Planen
-0:48  Kurz gemerkt
+0:49  Kurz gemerkt
 
 == SCHRITTE ==
 1. Links „Dashboard“ wählen: oben die Kennzahlen, darunter Größe, Pflegezustand und Fehler je Tag.
@@ -45,7 +45,7 @@ Doppelklick  in der Tabelle: Index im Detail öffnen
 0:25  Ein Doppelklick öffnet den Index. Hier steht, wie zerstückelt er ist: 19 Prozent.
 0:31  „Optimieren“ fügt die Stücke wieder zusammen und entfernt gelöschte Dokumente.
 0:37  Damit das von selbst geschieht, planst du einen Job, zum Beispiel jeden Sonntag um 3 Uhr.
-0:43  Er steht danach unter „Jobs“. Dort kannst du ihn auch sofort starten oder abschalten.
+0:43  Er steht danach unter „Jobs“. Dort kannst du ihn auch sofort starten, abschalten oder löschen.
 0:50  Viel Freude mit gepflegten Indizes! Im nächsten Video geht es um die Klassifikation.
 
 == SIEHE AUCH ==

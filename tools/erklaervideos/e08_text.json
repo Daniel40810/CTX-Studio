@@ -1,0 +1,14 @@
+[
+ ["s00", "Jede Meldung soll in die richtige Schublade. Das übernimmt im Studio die Klassifikation.", "Jede Meldung soll in die richtige Schublade. Das übernimmt im Studio die Klassifikation."],
+ ["s10", "Links stehen die Klassifikatoren. Dieser hat sechsundfünfzig Regeln für sechs Kategorien, gelernt aus Beispielen.", "Links stehen die Klassifikatoren. Dieser hat 56 Regeln für sechs Kategorien, gelernt aus Beispielen."],
+ ["s20", "Gib einen Text ein und klicke auf Prüfen. Diese Meldung gehört zur Fischerei.", "Gib einen Text ein und klicke auf „Prüfen“. Diese Meldung gehört zur Fischerei."],
+ ["s21", "Unten siehst du, warum: Das Wort Fischauktion hat eine Regel ausgelöst.", "Unten siehst du, warum: Das Wort „Fischauktion“ hat eine Regel ausgelöst."],
+ ["s30", "Wie gut ist er wirklich? Die Auswertung prüft vierundzwanzig Meldungen, die er nicht kennt.", "Wie gut ist er wirklich? Die Auswertung prüft 24 Meldungen, die er nicht kennt."],
+ ["s31", "Nur neun sind richtig. Für alle anderen fand er keine passende Regel.", "Nur 9 sind richtig. Für alle anderen fand er keine passende Regel."],
+ ["s40", "Der zweite Klassifikator wiegt viele Merkmale ab, statt feste Regeln zu lesen.", "Der zweite Klassifikator wiegt viele Merkmale ab, statt feste Regeln zu lesen."],
+ ["s41", "Dieselben Meldungen, und alle vierundzwanzig landen in der richtigen Kategorie.", "Dieselben Meldungen, und alle 24 landen in der richtigen Kategorie."],
+ ["s50", "Es geht auch ohne Vorgaben: Hier hat Orrakel ähnliche Meldungen selbst zu Gruppen gefunden.", "Es geht auch ohne Vorgaben: Hier hat Oracle ähnliche Meldungen selbst zu Gruppen gefunden."],
+ ["s51", "Ein Klick auf einen Kreis zeigt seine Meldungen. In diesem geht es fast nur um Fähren.", "Ein Klick auf einen Kreis zeigt seine Meldungen. In diesem geht es fast nur um Fähren."],
+ ["s60", "Eigene Klassifikatoren lernen im Reiter Training aus deinen Beispielen.", "Eigene Klassifikatoren lernen im Reiter „Training“ aus deinen Beispielen."],
+ ["s90", "Viel Freude beim Sortieren! Im nächsten Video geht es um die Textanalyse.", "Viel Freude beim Sortieren! Im nächsten Video geht es um die Textanalyse."]
+]

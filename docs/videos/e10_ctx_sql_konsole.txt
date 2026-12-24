@@ -1,0 +1,62 @@
+KENNUNG: E10
+TITEL: SQL-Konsole
+REIHE: CTX Studio - Erklärvideos
+STAFFEL: 3 - Vertiefen
+DATEI: e10_ctx_sql_konsole.mp4
+DATEI_OHNE_STIMME: e10_ctx_sql_konsole_ohne_stimme.mp4
+DAUER: 1:00
+DAUER_S: 60.3
+FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
+SPRACHE: de
+STAND: CTX Studio Deluxe 1.0
+ERSTELLT: 2026-12-24
+SCHLAGWORTE: Oracle Text, SQL, PL/SQL, CONTAINS, CTX_QUERY, COUNT_HITS, CTX_USER_INDEXES, CTX_USER_INDEX_ERRORS, DBMS_OUTPUT, Vorlagen, CSV, DRG-50901
+
+== KURZBESCHREIBUNG ==
+Das Video zeigt die SQL-Konsole von CTX Studio: Anweisungen ausführen, Vorlagen nutzen, die Volltextsuche mit
+gewöhnlichem SQL verbinden, PL/SQL mit Ausgabe laufen lassen und eine Fehlermeldung lesen.
+
+== KAPITEL ==
+0:00  Vorspann
+0:07  Ausführen
+0:14  Vorlagen
+0:23  Volltext und SQL
+0:36  PL/SQL
+0:43  Fehlermeldung
+0:51  Kurz gemerkt
+
+== SCHRITTE ==
+1. Links „SQL-Konsole“ wählen und den Cursor in eine Anweisung setzen.
+2. Strg+Eingabe führt genau diese Anweisung aus; ist Text markiert, nur die Auswahl. Leerzeilen trennen die Anweisungen.
+3. Ein Klick auf eine Vorlage hängt sie unten an und setzt den Cursor hinein. „Lexer DE“, „Wordlist“ und „Stoplist“ legen etwas an, wenn sie ausgeführt werden.
+4. CONTAINS lässt sich mit JOIN, GROUP BY und allem anderen verbinden. Mit SCORE(1) kommen die Punkte dazu.
+5. „CSV“ speichert das Ergebnis als Datei, die Excel öffnet.
+6. PL/SQL läuft genauso. Was DBMS_OUTPUT schreibt, steht im Reiter „Ausgabe“, solange das Häkchen „DBMS_OUTPUT“ gesetzt ist.
+7. Bei einem Fehler zeigt „Ausgabe“ die Meldung von Oracle. DRG-50901 nennt die Spalte im Suchausdruck, an der er nicht weiterging.
+8. „Max. Zeilen“ begrenzt, wie viele Zeilen gelesen werden; „Abbrechen“ stoppt eine lange Abfrage.
+
+== TASTEN ==
+Strg+Eingabe  Anweisung unter dem Cursor oder Auswahl ausführen
+
+== GESPROCHENER TEXT ==
+0:01  Manchmal willst du direkt fragen. Dafür hat das Studio eine eigene SQL-Konsole.
+0:07  Strg und Eingabe führen die Anweisung aus, in der dein Cursor steht. Hier listet sie alle Indizes.
+0:14  Darunter liegen Vorlagen. Ein Klick auf „Fehler“ hängt die passende Abfrage an.
+0:18  Strg und Eingabe starten nur diese, denn jetzt steht der Cursor hier unten.
+0:23  Volltext und gewöhnliches SQL gehen zusammen: Welche Kategorien sprechen vom Hafen?
+0:30  Der Hafenbetrieb liegt vorn. Mit einem Klick speicherst du das Ergebnis als Tabelle.
+0:36  Auch PL/SQL läuft hier. Was es ausgibt, steht im Reiter „Ausgabe“.
+0:43  Und wenn etwas nicht stimmt, sagt Oracle, wo es klemmt: Hier fehlt am Ende ein Wort.
+0:52  Damit ist die Reihe komplett. Viel Freude mit CTX Studio!
+
+== SIEHE AUCH ==
+E02 Suchen im Query-Labor
+E07 Index pflegen
+E08 Klassifikation
+
+== NACHWEISE ==
+Bilder: CTX Studio Deluxe 1.0; die Antworten der Datenbank sind ein Mitschnitt aus dem Schema CTX_DEMO
+(Oracle Database 21c, Oracle Text 21.3).
+Musik: G. Puccini, Turandot, „Nessun dorma“ (1926), gemeinfrei. Noten nach Ricordi 1926, Platte 120205, für diese
+Videos gesetzt, neu besetzt und mit FluidSynth und MuseScore_General eingespielt.
+Stimme: Piper, deutsche Stimme „Thorsten“ (CC0). Computerstimme.

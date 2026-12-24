@@ -1,0 +1,69 @@
+KENNUNG: E08
+TITEL: Klassifikation
+REIHE: CTX Studio - Erklärvideos
+STAFFEL: 3 - Vertiefen
+DATEI: e08_ctx_klassifikation.mp4
+DATEI_OHNE_STIMME: e08_ctx_klassifikation_ohne_stimme.mp4
+DAUER: 1:11
+DAUER_S: 71.2
+FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
+SPRACHE: de
+STAND: CTX Studio Deluxe 1.0
+ERSTELLT: 2026-12-24
+SCHLAGWORTE: Oracle Text, CTXRULE, MATCHES, MATCH_SCORE, CTX_CLS, RULE_CLASSIFIER, SVM_CLASSIFIER, Clustering, KMEAN, Verwechslungsmatrix, Training, Holdout
+
+== KURZBESCHREIBUNG ==
+Das Video zeigt im Modul „Klassifikation“ von CTX Studio, wie Texte ihre Kategorie finden: mit Regeln und
+mit einem SVM-Klassifikator, gemessen an 24 Meldungen, die beide nicht kennen, und als Gruppen ohne Vorgabe.
+
+== KAPITEL ==
+0:00  Vorspann
+0:07  Regeln
+0:14  Zuordnen
+0:25  Auswerten
+0:35  Zwei im Vergleich
+0:45  Gruppen
+0:56  Training
+1:01  Kurz gemerkt
+
+== SCHRITTE ==
+1. Links „Klassifikation“ wählen und einen Klassifikator anklicken. Der Reiter „Regeln“ zeigt seine Regeln; „Namen“ legt fest, aus welcher Tabelle die Kategorien ihre Namen bekommen.
+2. Im Reiter „MATCHES“ als Quelle MELDUNG_IX wählen, einen Text eingeben und „Prüfen“ anklicken.
+3. Oben steht die beste Kategorie, darunter jede Regel, die greift, und ganz unten das Wort, das sie ausgelöst hat.
+4. Im Reiter „Auswertung“ Quelle und Soll-Spalte wählen, dazu einen Filter wie d.TEIL = 'TEST', und „Auswerten“ anklicken. So zählen nur Meldungen, die nicht zum Training gehörten.
+5. Die Verwechslungsmatrix zeigt je Zeile, wo die Meldungen einer Kategorie gelandet sind; „keine“ heißt: keine Regel griff.
+6. Dasselbe mit dem SVM-Klassifikator wiederholen und vergleichen.
+7. Links unter „Cluster-Ergebnisse“ ein gespeichertes Ergebnis öffnen und einen Kreis anklicken: Rechts stehen seine Begriffe und Meldungen.
+8. Im Reiter „Training“ entsteht aus Meldungen mit bekannter Kategorie ein eigener Klassifikator; „Holdout“ hält einen Teil für die Auswertung zurück.
+
+== TASTEN ==
+Enter        im Feld Filter: auswerten
+Doppelklick  auf eine Meldung: im Modul Dokumente öffnen
+
+== GESPROCHENER TEXT ==
+0:01  Jede Meldung soll in die richtige Schublade. Das übernimmt im Studio die Klassifikation.
+0:07  Links stehen die Klassifikatoren. Dieser hat 56 Regeln für sechs Kategorien, gelernt aus Beispielen.
+0:14  Gib einen Text ein und klicke auf „Prüfen“. Diese Meldung gehört zur Fischerei.
+0:20  Unten siehst du, warum: Das Wort „Fischauktion“ hat eine Regel ausgelöst.
+0:25  Wie gut ist er wirklich? Die Auswertung prüft 24 Meldungen, die er nicht kennt.
+0:30  Nur 9 sind richtig. Für alle anderen fand er keine passende Regel.
+0:35  Der zweite Klassifikator wiegt viele Merkmale ab, statt feste Regeln zu lesen.
+0:40  Dieselben Meldungen, und alle 24 landen in der richtigen Kategorie.
+0:45  Es geht auch ohne Vorgaben: Hier hat Oracle ähnliche Meldungen selbst zu Gruppen gefunden.
+0:50  Ein Klick auf einen Kreis zeigt seine Meldungen. In diesem geht es fast nur um Fähren.
+0:56  Eigene Klassifikatoren lernen im Reiter „Training“ aus deinen Beispielen.
+1:03  Viel Freude beim Sortieren! Im nächsten Video geht es um die Textanalyse.
+
+== SIEHE AUCH ==
+E02 Suchen im Query-Labor
+E07 Index pflegen
+E09 Textanalyse
+
+== NACHWEISE ==
+Bilder: CTX Studio Deluxe 1.0; die Antworten der Datenbank sind ein Mitschnitt aus dem Schema CTX_DEMO
+(Oracle Database 21c, Oracle Text 21.3).
+Die Beispiele zum Trainieren stehen in MELDUNG_KATEGORIE (144 Meldungen, TEIL = 'TRAIN'), gemessen wird an den
+24 übrigen (TEIL = 'TEST'): Regeln 9 von 24, SVM 24 von 24. Trainiert und geclustert wird im Video nicht.
+Musik: G. Puccini, Turandot, „Nessun dorma“ (1926), gemeinfrei. Noten nach Ricordi 1926, Platte 120205, für diese
+Videos gesetzt, neu besetzt und mit FluidSynth und MuseScore_General eingespielt.
+Stimme: Piper, deutsche Stimme „Thorsten“ (CC0). Computerstimme.

@@ -15,7 +15,7 @@ t=e+1.5; F.kapitel(t,'Optimieren'); B.klicke(t-.5,'zu',.7); F.kamera(t-.4,1.0,*O
 t=e+.9; F.platte(t-.3,'index_unten',fade=.45); F.kamera(t-.3,1.0,700,560,1.25); e=F.sprich(t,'s31',oben=True); B.klicke(t+1.2,'optimieren',.8,.35); F.kamera(t+1.6,1.0,*FENSTER); B.klicke(t+3.7,'ausfuehren',.8); weg(t+4.2,1000,700); F.kamera(t+4.0,1.0,*GANZ)
 # ---- 4 Planen
 t=max(e,t+4.6)+.8; F.kapitel(t,'Planen'); e=F.sprich(t,'s40'); B.klicke(t+.7,'planen',.7); F.kamera(t+1.0,1.0,*FENSTER); B.waehle('aktion',t+1.9,t+2.4,t+2.9,.2); B.waehle('zeitplan',t+3.5,t+4.1,t+4.6,.2); B.klicke(max(e,t+5.1)+.6,'anlegen',.7,.35); g=max(e,t+5.1)+1.1; weg(g,1250,560)
-t=g+.1; F.kamera(t-.2,1.0,*RECHTS); e=F.sprich(t,'s41',x=370); F.heb(t+.5,t+1.7,'job',4,.45); F.heb(t+2.0,e+.6,[980,756,406,32],4,.45)
+t=g+.1; F.kamera(t-.2,1.0,*RECHTS); e=F.sprich(t,'s41',x=370); F.heb(t+.5,t+1.7,'job',4,.45); F.heb(t+2.0,e+.6,[980,720,408,68],4,.45)
 p1=e+1.4; F.kamera(p1-.6,.8,*GANZ)
 ABSPANN=B.ende(p1,[(('Ampel',),'Rot: Fehler, Gelb: Pflege'),(('Optimieren',),'macht den Index wieder kompakt'),(('Planen',),'erledigt es von selbst')],'E08  ·  Klassifikation')
 BESCHREIBUNG=dict(titel='Index pflegen',staffel='2 - Arbeiten',stand='CTX Studio Deluxe 1.0',erstellt='2026-12-24',

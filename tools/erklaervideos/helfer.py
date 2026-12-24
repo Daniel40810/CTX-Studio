@@ -37,9 +37,9 @@ class Buch:
         F=self.F; e=F.sprich(1.5,'s00'); te=e+luft; b=1.15; vor=vorspann(nr,titel,zeile)
         F.szene(0,te,vor); F.szene(te,te+b,blende(lambda s,a:vor(s,a,a,9),lambda s,a:s.ansicht(a),b)); F.kam=[(0,GANZ)]; F.zeigersicht=[(te,999)]
         return te+b
-    def ende(self,p1,tasten,weiter,ab=1.1):
+    def ende(self,p1,tasten,weiter,ab=1.1,kopf='NÄCHSTES VIDEO'):
         """Abspann ab p1."""
-        F=self.F; aus=abspann(tasten,weiter); e=F.sprich(p1+ab+.3,'s90'); schluss=e+3.9
+        F=self.F; aus=abspann(tasten,weiter,kopf); e=F.sprich(p1+ab+.3,'s90'); schluss=e+3.9
         F.szene(p1,p1+ab,blende(lambda s,a:s.ansicht(a),lambda s,a:aus(s,a-p1-ab*.55,a,99),ab)); F.szene(p1+ab,schluss,lambda s,t,a,d:aus(s,a-p1-ab*.55,a,schluss-p1-ab*.55))
         F.fertig(math.ceil(schluss*FPS)/FPS); return p1
     def zeig(self,p1): F=self.F; print('Dauer %.2f'%F.dauer,[(round(a,1),n) for a,n in F.kap],'Abspann %.1f'%p1)

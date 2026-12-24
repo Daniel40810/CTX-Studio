@@ -208,8 +208,8 @@
       "video": {
         "datei": "e03_ctx_index_anlegen.mp4",
         "mime": "video/mp4",
-        "bytes": 17704285,
-        "sha256": "76005ea4de267fc87cb1b866205a63f1fbcaae984ccd3fab36b8eef231eefad0"
+        "bytes": 17737767,
+        "sha256": "5e9f7fc4c9c64d549f5284dae7a92db632bd07a8db5382eeb656ea5095ce08e8"
       },
       "beschreibung": {
         "datei": "e03_ctx_index_anlegen.txt",
@@ -221,8 +221,8 @@
       "ohne_stimme": {
         "datei": "e03_ctx_index_anlegen_ohne_stimme.mp4",
         "mime": "video/mp4",
-        "bytes": 17621122,
-        "sha256": "e8eae9064e5b1df1e0370f1c6aae6ef4ab44ebf3b8a29d1b777d1e0aca7c9532"
+        "bytes": 17659535,
+        "sha256": "f21c324dffac863aace3c701992f727ceb150554976b75f3461e15d385ddb966"
       }
     },
     {
@@ -443,7 +443,7 @@
       "id": "E07",
       "titel": "Index pflegen",
       "staffel": "2 - Arbeiten",
-      "dauer_ms": 58900,
+      "dauer_ms": 59367,
       "breite": 1920,
       "hoehe": 1080,
       "bildrate": 30,
@@ -486,28 +486,253 @@
           "titel": "Planen"
         },
         {
-          "ab_ms": 48845,
+          "ab_ms": 49295,
           "titel": "Kurz gemerkt"
         }
       ],
       "video": {
         "datei": "e07_ctx_index_pflegen.mp4",
         "mime": "video/mp4",
-        "bytes": 17996500,
-        "sha256": "53386ee6cae906be58c6435d7c5d3d34a423d50ee7064c2cac715354f58555c2"
+        "bytes": 18101035,
+        "sha256": "754de0903876732fe0a05b26a4f05498fe3dc598ad0ca3fcbee5ee5d97755f0a"
       },
       "beschreibung": {
         "datei": "e07_ctx_index_pflegen.txt",
         "mime": "text/plain",
         "zeichensatz": "UTF-8",
-        "bytes": 3326,
-        "sha256": "dab5491d8be64c2ae84e505ea64d17ed3b43c4ec3374ff8c52d1624e8ad8b6f7"
+        "bytes": 3336,
+        "sha256": "aeaec64350bfc8ca5118ff2e46cf5b201c7209e2de2268ffab558b7ad7af2dd9"
       },
       "ohne_stimme": {
         "datei": "e07_ctx_index_pflegen_ohne_stimme.mp4",
         "mime": "video/mp4",
-        "bytes": 17918610,
-        "sha256": "0ed93fea8daad96a8b8bfea8ad915bf8111cf35b118704594d267c3154013f9c"
+        "bytes": 18029904,
+        "sha256": "cf3867c7cbc77b8eb07efb661fbf650e06c1f448c2705f2919c4558ae065a851"
+      }
+    },
+    {
+      "id": "E08",
+      "titel": "Klassifikation",
+      "staffel": "3 - Vertiefen",
+      "dauer_ms": 71233,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "CTXRULE",
+        "MATCHES",
+        "MATCH_SCORE",
+        "CTX_CLS",
+        "RULE_CLASSIFIER",
+        "SVM_CLASSIFIER",
+        "Clustering",
+        "KMEAN",
+        "Verwechslungsmatrix",
+        "Training",
+        "Holdout"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 7451,
+          "titel": "Regeln"
+        },
+        {
+          "ab_ms": 14342,
+          "titel": "Zuordnen"
+        },
+        {
+          "ab_ms": 25466,
+          "titel": "Auswerten"
+        },
+        {
+          "ab_ms": 35569,
+          "titel": "Zwei im Vergleich"
+        },
+        {
+          "ab_ms": 45516,
+          "titel": "Gruppen"
+        },
+        {
+          "ab_ms": 56579,
+          "titel": "Training"
+        },
+        {
+          "ab_ms": 61733,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e08_ctx_klassifikation.mp4",
+        "mime": "video/mp4",
+        "bytes": 15283439,
+        "sha256": "34c11f0631e5fbb699aa37c62c2947c255f1877d448293c2563ecef7695cd510"
+      },
+      "beschreibung": {
+        "datei": "e08_ctx_klassifikation.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3925,
+        "sha256": "8018bafa9975db122c7d83cc3cf0bc8507878364b8eeb793608fb71e8c4712ff"
+      },
+      "ohne_stimme": {
+        "datei": "e08_ctx_klassifikation_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 15206539,
+        "sha256": "0da3e485082408c55f8671b367b1a0705dcbea3596f14c8b300ee4ed9f15358c"
+      }
+    },
+    {
+      "id": "E09",
+      "titel": "Textanalyse",
+      "staffel": "3 - Vertiefen",
+      "dauer_ms": 72767,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "CTX_ENTITY",
+        "EXTRACT",
+        "Entitäten",
+        "Policy",
+        "AUTO_LEXER",
+        "Sentiment",
+        "SENTIMENT_AGGREGATE",
+        "Stimmung",
+        "Thema",
+        "Auswertung",
+        "SA_TRAIN_MODEL"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 7576,
+          "titel": "Entitäten"
+        },
+        {
+          "ab_ms": 24169,
+          "titel": "Eigene Regeln"
+        },
+        {
+          "ab_ms": 39229,
+          "titel": "Stimmung"
+        },
+        {
+          "ab_ms": 53229,
+          "titel": "Auswertung"
+        },
+        {
+          "ab_ms": 62479,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e09_ctx_textanalyse.mp4",
+        "mime": "video/mp4",
+        "bytes": 17775555,
+        "sha256": "9e57bd7832ced9832fb186eb251bc026c82312cdda240cbf71fb6c704b31e773"
+      },
+      "beschreibung": {
+        "datei": "e09_ctx_textanalyse.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3889,
+        "sha256": "a1adc97efc689791bcaa228f4e917d5d23d676aa60f443d5fd6d6bc298dc8779"
+      },
+      "ohne_stimme": {
+        "datei": "e09_ctx_textanalyse_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 17701624,
+        "sha256": "a24fae0119eadc0e4ea5c6ff867882da46442912b509d731c8803e0462ef342b"
+      }
+    },
+    {
+      "id": "E10",
+      "titel": "SQL-Konsole",
+      "staffel": "3 - Vertiefen",
+      "dauer_ms": 60267,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "SQL",
+        "PL/SQL",
+        "CONTAINS",
+        "CTX_QUERY",
+        "COUNT_HITS",
+        "CTX_USER_INDEXES",
+        "CTX_USER_INDEX_ERRORS",
+        "DBMS_OUTPUT",
+        "Vorlagen",
+        "CSV",
+        "DRG-50901"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 7559,
+          "titel": "Ausführen"
+        },
+        {
+          "ab_ms": 14449,
+          "titel": "Vorlagen"
+        },
+        {
+          "ab_ms": 23978,
+          "titel": "Volltext und SQL"
+        },
+        {
+          "ab_ms": 36041,
+          "titel": "PL/SQL"
+        },
+        {
+          "ab_ms": 43341,
+          "titel": "Fehlermeldung"
+        },
+        {
+          "ab_ms": 51290,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e10_ctx_sql_konsole.mp4",
+        "mime": "video/mp4",
+        "bytes": 10494521,
+        "sha256": "7b9e4ec14aa0d482c030d51f06decdb125d8ebcae446a103335bccddca209634"
+      },
+      "beschreibung": {
+        "datei": "e10_ctx_sql_konsole.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3169,
+        "sha256": "29ec7b3c24df6b8c2e71e646db54fd32de67509f5de2d1f1acf1d80534eee893"
+      },
+      "ohne_stimme": {
+        "datei": "e10_ctx_sql_konsole_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 10431873,
+        "sha256": "e8ec919a95c1fd427f6ad53bed7825c76de0361c88a6eeffa07919457b4089e2"
       }
     }
   ]
