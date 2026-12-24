@@ -53,7 +53,7 @@ public class ScheduleDialog extends FDialog {
         jobName.getDocument().addDocumentListener(dl);
         preview.setEditable(false);
         JScrollPane sp = preview.wrap();
-        sp.setPreferredSize(new Dimension(540, 150));
+        sp.setPreferredSize(new Dimension(540, 166));
         getBody().add(new Forms()
                 .add("Aktion", action)
                 .add("Zeitplan", preset)

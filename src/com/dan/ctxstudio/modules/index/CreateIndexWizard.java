@@ -102,8 +102,7 @@ public class CreateIndexWizard extends FDialog {
         JPanel form = f.panel();
         FScrollPane formScroll = new FScrollPane(form);
         formScroll.setHorizontalScrollBarPolicy(ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
-        formScroll.setBorder(null);
-        formScroll.getViewport().setBackground(FTheme.BG);
+        formScroll.setBare(true);
         formScroll.setPreferredSize(new Dimension(470, 600));
         form.setBorder(BorderFactory.createEmptyBorder(0, 0, 0, 12));
 

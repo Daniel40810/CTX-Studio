@@ -60,9 +60,8 @@ public class ProfileDialog extends FDialog {
 
         FButton browse = new FButton("…");
         browse.addActionListener(e -> {
-            JFileChooser fc = new JFileChooser();
-            fc.setFileFilter(new javax.swing.filechooser.FileNameExtensionFilter("JDBC-Treiber (*.jar)", "jar"));
-            if (fc.showOpenDialog(this) == JFileChooser.APPROVE_OPTION) driverJar.setText(fc.getSelectedFile().getAbsolutePath());
+            java.io.File f = FileChoice.open(this, "treiber", "JDBC-Treiber wählen", FileChoice.JAR);
+            if (f != null) driverJar.setText(f.getAbsolutePath());
         });
         JPanel jarRow = new JPanel(new BorderLayout(6, 0));
         jarRow.setOpaque(false);

@@ -1,5 +1,6 @@
 package com.dan.ctxstudio.modules.console;
 
+import com.dan.ctxstudio.app.FileChoice;
 import com.dan.ctxstudio.app.StudioContext;
 import com.dan.ctxstudio.app.StudioModule;
 import com.dan.ctxstudio.dal.CtxSession;
@@ -154,10 +155,9 @@ public class SqlConsoleModule implements StudioModule {
 
     private void exportCsv() {
         if (resultModel.getRowCount() == 0) return;
-        JFileChooser fc = new JFileChooser();
-        fc.setSelectedFile(new File("ergebnis.csv"));
-        if (fc.showSaveDialog(view) != JFileChooser.APPROVE_OPTION) return;
-        try (Writer w = new OutputStreamWriter(new FileOutputStream(fc.getSelectedFile()), StandardCharsets.UTF_8)) {
+        File f = FileChoice.save(view, "ergebnis", "Ergebnis als CSV speichern", "ergebnis.csv", FileChoice.CSV);
+        if (f == null) return;
+        try (Writer w = new OutputStreamWriter(new FileOutputStream(f), StandardCharsets.UTF_8)) {
             w.write('\uFEFF');
             String[] cols = new String[resultModel.getColumnCount()];
             for (int i = 0; i < cols.length; i++) cols[i] = csv(resultModel.getColumnName(i));

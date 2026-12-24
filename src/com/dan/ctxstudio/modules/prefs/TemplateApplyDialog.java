@@ -58,7 +58,7 @@ class TemplateApplyDialog extends FDialog {
                 .full(FLabel.dim("<html>Ersetzt " + TemplateEntry.PREFIX + " in allen Namen – auch in Verweisen auf Sub-Lexer derselben Vorlage.</html>"))
                 .panel(), BorderLayout.NORTH);
         FScrollPane ts = table.wrap();
-        ts.setPreferredSize(new Dimension(660, 170));
+        ts.setPreferredSize(new Dimension(660, 186));
         left.add(ts, BorderLayout.CENTER);
         JPanel south = new JPanel(new BorderLayout(0, 4));
         south.setOpaque(false);

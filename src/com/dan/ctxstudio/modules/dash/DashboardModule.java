@@ -637,7 +637,7 @@ public class DashboardModule implements StudioModule {
             FScrollPane sp = t.wrap();
             sp.setPreferredSize(new Dimension(820, 260));
             FScrollPane dp = new FScrollPane(detail);
-            dp.setPreferredSize(new Dimension(820, 70));
+            dp.setPreferredSize(new Dimension(820, 86));
             JPanel center = new JPanel(new BorderLayout(0, 8));
             center.setOpaque(false);
             center.add(sp, BorderLayout.CENTER);

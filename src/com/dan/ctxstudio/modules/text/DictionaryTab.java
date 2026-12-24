@@ -1,5 +1,6 @@
 package com.dan.ctxstudio.modules.text;
 
+import com.dan.ctxstudio.app.FileChoice;
 import com.dan.ctxstudio.app.Forms;
 import com.dan.ctxstudio.app.StudioContext;
 import com.dan.ctxstudio.dal.CtxEntityDao;
@@ -193,10 +194,8 @@ final class DictionaryTab extends EntityTab {
     }
 
     private void openFile() {
-        JFileChooser fc = new JFileChooser();
-        fc.setDialogTitle("Wörterbuch einlesen");
-        if (fc.showOpenDialog(this) != JFileChooser.APPROVE_OPTION) return;
-        File f = fc.getSelectedFile();
+        File f = FileChoice.open(this, "woerterbuch", "Wörterbuch einlesen", FileChoice.XML);
+        if (f == null) return;
         try {
             byte[] b = Files.readAllBytes(f.toPath());
             List<String> warn = new ArrayList<>();
@@ -213,13 +212,12 @@ final class DictionaryTab extends EntityTab {
     }
 
     private void saveFile() {
-        JFileChooser fc = new JFileChooser();
-        fc.setDialogTitle("Wörterbuch speichern");
-        fc.setSelectedFile(new File(host.current().name.toLowerCase(Locale.ROOT) + "_woerterbuch.xml"));
-        if (fc.showSaveDialog(this) != JFileChooser.APPROVE_OPTION) return;
+        File f = FileChoice.save(this, "woerterbuch", "Wörterbuch speichern", host.current().name.toLowerCase(Locale.ROOT)
+                + "_woerterbuch.xml", FileChoice.XML);
+        if (f == null) return;
         try {
-            Files.write(fc.getSelectedFile().toPath(), dict().toXml().getBytes(StandardCharsets.UTF_8));
-            progress.setText("Gespeichert: " + fc.getSelectedFile().getName());
+            Files.write(f.toPath(), dict().toXml().getBytes(StandardCharsets.UTF_8));
+            progress.setText("Gespeichert: " + f.getName());
         } catch (IOException ex) {
             FDialogs.error(this, "Wörterbuch speichern", ex);
         }

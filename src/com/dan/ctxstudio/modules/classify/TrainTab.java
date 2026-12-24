@@ -122,7 +122,7 @@ final class TrainTab extends ClassifyTab {
         pn.add(prefName, BorderLayout.CENTER);
         prefPanel.add(pn, BorderLayout.NORTH);
         FScrollPane sp = attrTable.wrap();
-        sp.setPreferredSize(new Dimension(400, 150));
+        sp.setPreferredSize(new Dimension(400, 166));
         prefPanel.add(sp, BorderLayout.CENTER);
         prefPanel.add(FLabel.dim("Nur ausgefüllte Werte werden gesetzt."), BorderLayout.SOUTH);
         f.row("", prefPanel);
@@ -137,9 +137,7 @@ final class TrainTab extends ClassifyTab {
         wrap.setOpaque(false);
         wrap.add(body, BorderLayout.NORTH);
         FScrollPane scroll = new FScrollPane(wrap);
-        scroll.setBorder(BorderFactory.createEmptyBorder());
-        scroll.getViewport().setOpaque(false);
-        scroll.setOpaque(false);
+        scroll.setBare(true);
         add(scroll, BorderLayout.CENTER);
         methodChanged();
         targetChanged();

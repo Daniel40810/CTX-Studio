@@ -147,7 +147,7 @@ final class AnalysisTab extends DocTab {
         input.setText("Der Leuchtturm Westerhever steht auf einer Warft in der Salzwiese von Eiderstedt. "
                 + "Am 12.05.2025 meldete die MS Seefalke bei Windstärke 9 schweren Seegang vor Husum.");
         JScrollPane isp = new FScrollPane(input);
-        isp.setPreferredSize(new Dimension(300, 74));
+        isp.setPreferredSize(new Dimension(300, 90));
         inputWrap.setOpaque(false);
         inputWrap.add(FLabel.caption("Eigener Text"), BorderLayout.NORTH);
         inputWrap.add(isp, BorderLayout.CENTER);

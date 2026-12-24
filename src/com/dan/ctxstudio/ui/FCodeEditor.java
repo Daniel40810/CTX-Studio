@@ -118,6 +118,20 @@ public class FCodeEditor extends JTextPane {
         return p == null || getUI().getPreferredSize(this).width <= p.getSize().width;
     }
 
+    /**
+     * Wer waagerecht scrollt, bekommt die volle Breite seiner längsten Zeile. JEditorPane nähme in einem sehr schmalen
+     * Bereich (schmaler als das längste Wort) nur die Mindestbreite und bräche die Zeilen trotz Rollbalken um.
+     */
+    @Override
+    public Dimension getPreferredSize() {
+        if (!(getParent() instanceof JViewport) || getScrollableTracksViewportWidth()) return super.getPreferredSize();
+        Insets i = getInsets();
+        int width = getUI().getPreferredSize(this).width;
+        View root = getUI().getRootView(this);
+        root.setSize(width - i.left - i.right, Short.MAX_VALUE); // die Höhe gilt für Zeilen ohne Umbruch
+        return new Dimension(width, (int) Math.ceil(root.getPreferredSpan(View.Y_AXIS)) + i.top + i.bottom);
+    }
+
     public FScrollPane wrap() {
         FScrollPane sp = new FScrollPane(this);
         sp.setRowHeaderView(new LineGutter(this));

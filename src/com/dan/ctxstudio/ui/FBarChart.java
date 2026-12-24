@@ -316,9 +316,7 @@ public class FBarChart extends JComponent implements Scrollable {
     /** Senkrecht scrollender, randloser Rahmen für das Chart. */
     public FScrollPane scroller() {
         FScrollPane s = new FScrollPane(this);
-        s.setBorder(BorderFactory.createEmptyBorder());
-        s.setOpaque(false);
-        s.getViewport().setOpaque(false);
+        s.setBare(true);
         s.setHorizontalScrollBarPolicy(ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
         return s;
     }

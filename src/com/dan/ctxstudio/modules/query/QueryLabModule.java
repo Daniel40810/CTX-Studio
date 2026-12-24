@@ -93,8 +93,8 @@ public class QueryLabModule implements StudioModule {
 
         query.setText("oracle AND text");
         JScrollPane qsp = query.wrap();
-        qsp.setPreferredSize(new Dimension(400, 90));
-        qsp.setMinimumSize(new Dimension(200, 44));
+        qsp.setPreferredSize(new Dimension(400, 106));
+        qsp.setMinimumSize(new Dimension(200, 60));
         query.getInputMap().put(KeyStroke.getKeyStroke(KeyEvent.VK_ENTER, InputEvent.CTRL_DOWN_MASK), "run");
         query.getActionMap().put("run", new AbstractAction() {
             @Override public void actionPerformed(ActionEvent e) { execute(); }

@@ -78,11 +78,12 @@ public class MainFrame extends FStudioFrame {
 
         JPanel body = new JPanel(new BorderLayout());
         body.setBackground(FTheme.BG);
-        JScrollPane navScroll = new JScrollPane(nav, JScrollPane.VERTICAL_SCROLLBAR_AS_NEEDED, JScrollPane.HORIZONTAL_SCROLLBAR_NEVER);
-        navScroll.setBorder(null);
-        navScroll.getVerticalScrollBar().setUI(new FScrollBarUI());
+        FScrollPane navScroll = new FScrollPane(nav);
+        navScroll.setBare(true);
+        navScroll.setHorizontalScrollBarPolicy(ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
         navScroll.getVerticalScrollBar().setPreferredSize(new Dimension(8, 0));
-        navScroll.getViewport().setBackground(new Color(0x0C1016));
+        navScroll.setOpaque(true);
+        navScroll.setBackground(new Color(0x0C1016));
         body.add(navScroll, BorderLayout.WEST);
         body.add(split, BorderLayout.CENTER);
         body.add(statusBar(), BorderLayout.SOUTH);
@@ -163,12 +164,11 @@ public class MainFrame extends FStudioFrame {
     }
 
     private void exportScript() {
-        JFileChooser fc = new JFileChooser();
-        fc.setSelectedFile(new File("ctx_studio_session.sql"));
-        if (fc.showSaveDialog(this) != JFileChooser.APPROVE_OPTION) return;
-        try (Writer w = new OutputStreamWriter(new FileOutputStream(fc.getSelectedFile()), StandardCharsets.UTF_8)) {
+        File f = FileChoice.save(this, "skript", "Session-Script speichern", "ctx_studio_session.sql", FileChoice.SQL);
+        if (f == null) return;
+        try (Writer w = new OutputStreamWriter(new FileOutputStream(f), StandardCharsets.UTF_8)) {
             w.write(SqlLog.script());
-            SqlLog.ok("Session-Script gespeichert: " + fc.getSelectedFile());
+            SqlLog.ok("Session-Script gespeichert: " + f);
         } catch (IOException ex) {
             FDialogs.error(this, "Script speichern", ex);
         }

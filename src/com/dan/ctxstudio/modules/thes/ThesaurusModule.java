@@ -1,5 +1,6 @@
 package com.dan.ctxstudio.modules.thes;
 
+import com.dan.ctxstudio.app.FileChoice;
 import com.dan.ctxstudio.app.Forms;
 import com.dan.ctxstudio.app.StudioContext;
 import com.dan.ctxstudio.app.StudioModule;
@@ -770,18 +771,13 @@ public class ThesaurusModule implements StudioModule {
 
     // ================================================================== Austausch (E2)
 
-    private File lastDir;
-
     private void exportThesaurus() {
         if (draft == null || draft.isDirty()) return;
         final String n = draft.original().name;
-        JFileChooser fc = new JFileChooser(lastDir);
-        fc.setDialogTitle("Thesaurus " + n + " exportieren");
-        fc.setSelectedFile(new File(lastDir, n.toLowerCase(Locale.ROOT) + ".txt"));
-        if (fc.showSaveDialog(view) != JFileChooser.APPROVE_OPTION) return;
-        final File f = fc.getSelectedFile();
-        lastDir = f.getParentFile();
-        if (f.exists() && !FDialogs.confirm(view, "Export", "Die Datei " + f.getName() + " gibt es schon. Überschreiben?", "Überschreiben", true)) return;
+        // ob eine vorhandene Datei überschrieben werden darf, fragt schon der Dialog
+        final File f = FileChoice.save(view, "thesaurus", "Thesaurus " + n + " exportieren", n.toLowerCase(Locale.ROOT) + ".txt",
+                FileChoice.THESAURUS);
+        if (f == null) return;
         ctx().run("Thesaurus " + n + " exportieren", () -> {
             String text = dao().export(n);
             if (text == null) text = "";
@@ -806,11 +802,8 @@ public class ThesaurusModule implements StudioModule {
 
     private void importThesaurus() {
         if (!ctx().isConnected() || !confirmDiscard()) return;
-        JFileChooser fc = new JFileChooser(lastDir);
-        fc.setDialogTitle("Thesaurus importieren (ctxload-Format)");
-        if (fc.showOpenDialog(view) != JFileChooser.APPROVE_OPTION) return;
-        File f = fc.getSelectedFile();
-        lastDir = f.getParentFile();
+        File f = FileChoice.open(view, "thesaurus", "Thesaurus importieren (ctxload-Format)", FileChoice.THESAURUS);
+        if (f == null) return;
         String[] text;
         try {
             text = decode(Files.readAllBytes(f.toPath()));
