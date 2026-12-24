@@ -31,6 +31,8 @@ final class Abspieler {
     private final Set<String> fehlt = new TreeSet<>();
     /** Das Ergebnis eines Explain liest das Programm mit einer eigenen Abfrage; welches gemeint ist, sagt der Aufruf davor. */
     private String explain = "";
+    /** Antwortet, wenn der Mitschnitt nichts hat: eine Folge darf hier aus aufgezeichneten Antworten etwas zusammensetzen. */
+    private java.util.function.BiFunction<String, List<Object>, Map<String, Object>> ergaenzung = (sql, parameter) -> null;
 
     @SuppressWarnings("unchecked")
     Abspieler(File datei) throws Exception {
@@ -47,6 +49,10 @@ final class Abspieler {
     /** Eine Antwort ergänzen oder ersetzen. */
     void setze(String sql, List<Object> parameter, Map<String, Object> antwort) {
         antworten.put(schluessel(sql, parameter), antwort);
+    }
+
+    void ergaenze(java.util.function.BiFunction<String, List<Object>, Map<String, Object>> f) {
+        ergaenzung = f;
     }
 
     /** Die aufgezeichnete Antwort, deren Abfrage so beginnt und diese Parameter hat. */
@@ -179,11 +185,21 @@ final class Abspieler {
         return r != null && r.get("aus") instanceof Map<?, ?> a ? Map.of("aus", Map.of("6", a.get("4"))) : null;
     }
 
+    /** Der Thesaurus unterscheidet Groß und Klein nicht, und die Sprache zählt nur bei Übersetzungen: aufgezeichnet ist SCHIFF ohne Sprache. */
+    private Map<String, Object> expansion(String sql, List<Object> parameter) {
+        if (!sql.contains("ctx_thes.exp_tab") || parameter.size() != 4 || sql.contains("ctx_thes.tr")) {
+            return null;
+        }
+        return antworten.get(schluessel(sql, java.util.Arrays.asList(String.valueOf(parameter.get(0)).toUpperCase(java.util.Locale.ROOT), parameter.get(1), parameter.get(2), null)));
+    }
+
     private synchronized Map<String, Object> finde(String sql, List<Object> parameter, boolean liefert) {
         String s = frage(sql, parameter);
         Map<String, Object> r = antworten.get(s);
         r = r != null ? r : kurzeListe(s);
         r = r != null ? r : markiert(sql, parameter);
+        r = r != null ? r : expansion(sql, parameter);
+        r = r != null ? r : ergaenzung.apply(sql, parameter);
         if (r != null) {
             return r;
         }

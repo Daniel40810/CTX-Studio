@@ -1,0 +1,11 @@
+[
+ ["s00", "Ein Thesaurus kennt verwandte Wörter. Damit findet die Suche mehr, als du eintippst.", "Ein Thesaurus kennt verwandte Wörter. Damit findet die Suche mehr, als du eintippst."],
+ ["s10", "Links stehen die Begriffe. Unter Schiff gehören Fähre, Frachter, Kutter und Segelschiff.", "Links stehen die Begriffe. Unter „Schiff“ gehören Fähre, Frachter, Kutter und Segelschiff."],
+ ["s11", "Als Netz sieht man alle Beziehungen auf einmal. Gelbe Linien verbinden gleichbedeutende Wörter.", "Als Netz sieht man alle Beziehungen auf einmal. Gelbe Linien verbinden gleichbedeutende Wörter."],
+ ["s20", "Expansion zeigt, welche Wörter Orrakel für dich einsetzt: hier alle Unterbegriffe über zwei Ebenen.", "„Expansion“ zeigt, welche Wörter Oracle für dich einsetzt: hier alle Unterbegriffe über zwei Ebenen."],
+ ["s21", "Treffer zählen vergleicht: Schiff allein findet sieben Meldungen, mit den Unterbegriffen sind es achtundvierzig.", "„Treffer zählen“ vergleicht: „Schiff“ allein findet 7 Meldungen, mit den Unterbegriffen sind es 48."],
+ ["s22", "Ein Klick übergibt die Suche ans Quiri-Labor. Jetzt ist auch der Frachter markiert.", "Ein Klick übergibt die Suche ans Query-Labor. Jetzt ist auch der Frachter markiert."],
+ ["s30", "Neue Wörter ergänzt du mit dem Knopf Beziehung. Auch eine Barkasse ist ein Schiff.", "Neue Wörter ergänzt du mit dem Knopf „Beziehung“. Auch eine Barkasse ist ein Schiff."],
+ ["s31", "Rechts entsteht der Befehl dazu. Erst Speichern führt ihn aus.", "Rechts entsteht der Befehl dazu. Erst „Speichern“ führt ihn aus."],
+ ["s90", "Viel Freude mit deinem Thesaurus! Im nächsten Video geht es um die Pflege der Indizes.", "Viel Freude mit deinem Thesaurus! Im nächsten Video geht es um die Pflege der Indizes."]
+]

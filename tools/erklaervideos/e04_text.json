@@ -1,0 +1,14 @@
+[
+ ["s00", "Orrakel Text liest auch Word und PDF. Dieses Video zeigt, was davon im Index ankommt.", "Oracle Text liest auch Word und PDF. Dieses Video zeigt, was davon im Index ankommt."],
+ ["s10", "Unter Dokumente wählst du zuerst den Index. Darunter stehen seine Dateien.", "Unter Dokumente wählst du zuerst den Index. Darunter stehen seine Dateien."],
+ ["s11", "Klicke auf die Datei aus Word: Rechts steht ihr Text, so wie Orrakel ihn liest.", "Klicke auf die Datei aus Word: Rechts steht ihr Text, so wie Oracle ihn liest."],
+ ["s12", "Mit HTML bleiben auch Überschrift und Absätze erhalten.", "Mit HTML bleiben auch Überschrift und Absätze erhalten."],
+ ["s20", "Tokens zeigt die Wörter im Index. Aus Hafenordnung werden zusätzlich Hafen und Ordnung.", "„Tokens“ zeigt die Wörter im Index. Aus „Hafenordnung“ werden zusätzlich „Hafen“ und „Ordnung“."],
+ ["s30", "Auch die PDF-Datei ist lesbar.", "Auch die PDF-Datei ist lesbar."],
+ ["s31", "Ein Suchwort filtert die Liste. Leuchtturm kommt in zwei Dateien vor.", "Ein Suchwort filtert die Liste. „Leuchtturm“ kommt in zwei Dateien vor."],
+ ["s32", "Markup zeigt jede Fundstelle. Die Pfeile führen von einer zur anderen.", "„Markup“ zeigt jede Fundstelle. Die Pfeile führen von einer zur anderen."],
+ ["s33", "Snippet schneidet kurze Stücke rund um die Treffer heraus, gut für eine Trefferliste.", "„Snippet“ schneidet kurze Stücke rund um die Treffer heraus, gut für eine Trefferliste."],
+ ["s40", "Rechts steht der Steckbrief des Index, und darunter der fertige Befehl zum Kopieren.", "Rechts steht der Steckbrief des Index, und darunter der fertige Befehl zum Kopieren."],
+ ["s41", "Nur Probleme zeigt Dateien, die fehlen oder Fehler haben. Hier ist alles in Ordnung.", "„Nur Probleme“ zeigt Dateien, die fehlen oder Fehler haben. Hier ist alles in Ordnung."],
+ ["s90", "Viel Freude mit deinen Dokumenten! Im nächsten Video geht es um die Preferences.", "Viel Freude mit deinen Dokumenten! Im nächsten Video geht es um die Preferences."]
+]

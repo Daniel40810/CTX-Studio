@@ -20,6 +20,10 @@ public class CreateIndexWizard extends FDialog {
 
     private static final String DEFAULT = "(Standard)";
     private static final String NONE = "(keine)";
+    /** Hinweise brechen in dieser Breite um – einzeilig machten sie das Formular breiter als seinen Bereich. */
+    private static final String WRAP = "<html><div style='width:320px'>";
+    /** Längster üblicher Name; längere kürzt das Feld, statt das Formular zu verbreitern. */
+    private static final String WIDEST = "CTXSYS.JSONREST_GERMAN_DIN_LEXER";
 
     private final FTextField name = new FTextField("", 24);
     private final FComboBox<CtxIndexType> type = new FComboBox<>(CtxIndexType.values());
@@ -43,6 +47,8 @@ public class CreateIndexWizard extends FDialog {
     private final FCodeEditor preview = new FCodeEditor();
     private final Map<String, String> columnTypes = new HashMap<>();
     private String ddl;
+    /** Zuletzt vorgeschlagener Indexname; solange er unverändert im Feld steht, folgt er der Tabelle. */
+    private String suggested = "";
 
     public CreateIndexWizard(Window owner, List<String> tables, Map<String, List<String>> prefsByClass) {
         super(owner, "Neuer Oracle-Text-Index");
@@ -54,6 +60,7 @@ public class CreateIndexWizard extends FDialog {
         String[][] classes = {{"DATASTORE", "Datastore"}, {"FILTER", "Filter"}, {"LEXER", "Lexer"}, {"WORDLIST", "Wordlist"},
                 {"STOPLIST", "Stoplist"}, {"SECTION_GROUP", "Section Group"}, {"STORAGE", "Storage"}};
 
+        for (FComboBox<String> cb : Arrays.asList(table, column, languageColumn, formatColumn, charsetColumn)) cb.setPrototypeDisplayValue(WIDEST);
         name.setPlaceholder("z. B. DOCS_TXT_IDX");
         memory.setPlaceholder("z. B. 100M");
         parallel.setPlaceholder("Grad, z. B. 4");
@@ -70,6 +77,7 @@ public class CreateIndexWizard extends FDialog {
                 .caption("2 · Preferences");
         for (String[] c : classes) {
             FComboBox<String> cb = new FComboBox<>();
+            cb.setPrototypeDisplayValue(WIDEST);
             cb.addItem(DEFAULT);
             List<String> items = prefsByClass.get(c[0]);
             if (items != null) for (String s : items) cb.addItem(s);
@@ -93,6 +101,7 @@ public class CreateIndexWizard extends FDialog {
 
         JPanel form = f.panel();
         FScrollPane formScroll = new FScrollPane(form);
+        formScroll.setHorizontalScrollBarPolicy(ScrollPaneConstants.HORIZONTAL_SCROLLBAR_NEVER);
         formScroll.setBorder(null);
         formScroll.getViewport().setBackground(FTheme.BG);
         formScroll.setPreferredSize(new Dimension(470, 600));
@@ -165,15 +174,23 @@ public class CreateIndexWizard extends FDialog {
             }
             if (best == null) for (String[] c : cols) if (c[1].contains("CHAR")) { best = c[0]; break; }
             if (best != null) column.setSelectedItem(best);
-            if (name.getText().trim().isEmpty()) name.setText(t.length() > 22 ? t.substring(0, 22) + "_IDX" : t + "_TXT_IDX");
+            suggestName(t);
             suggestLanguageColumn();
             refresh();
         });
     }
 
+    /** Schlägt einen Namen zur Tabelle vor; ein selbst eingetragener bleibt stehen. */
+    private void suggestName(String t) {
+        String now = name.getText().trim();
+        if (!now.isEmpty() && !now.equals(suggested)) return;
+        suggested = t.length() > 22 ? t.substring(0, 22) + "_IDX" : t + "_TXT_IDX";
+        name.setText(suggested);
+    }
+
     private void refresh() {
         CtxIndexType t = (CtxIndexType) type.getSelectedItem();
-        typeInfo.setText("<html>" + (t == null ? "" : t.description) + "</html>");
+        typeInfo.setText(WRAP + (t == null ? "" : t.description) + "</div></html>");
         boolean ctx = t == CtxIndexType.CONTEXT;
         prefs.get("FILTER").setEnabled(ctx);
         prefs.get("SECTION_GROUP").setEnabled(t != CtxIndexType.CTXCAT);
@@ -190,8 +207,8 @@ public class CreateIndexWizard extends FDialog {
             columnInfo.setText("MULTI_LEXER gewählt – bitte eine Sprachspalte angeben.");
         } else {
             columnInfo.setForeground(FTheme.TEXT_MUTED);
-            columnInfo.setText(multi ? "Die Sprachspalte wählt je Dokument den Sub-Lexer; leer oder unbekannt = DEFAULT."
-                    : "<html>Optional: Sprache für MULTI_LEXER/AUTO_LEXER, Format TEXT/BINARY/IGNORE, Zeichensatz je Dokument.</html>");
+            columnInfo.setText(WRAP + (multi ? "Die Sprachspalte wählt je Dokument den Sub-Lexer; leer oder unbekannt = DEFAULT."
+                    : "Optional: Sprache für MULTI_LEXER/AUTO_LEXER, Format TEXT/BINARY/IGNORE, Zeichensatz je Dokument.") + "</div></html>");
         }
         String col = (String) column.getSelectedItem();
         String ct = col == null ? null : columnTypes.get(col);

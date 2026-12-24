@@ -15,7 +15,11 @@ Baut die Videos in `docs/videos/`. Nichts davon gehört zum Programm; `build.xml
 |---|---|---|
 | E01 Rundgang | `e01_ctx_rundgang` | 1:12 |
 | E02 Suchen im Query-Labor | `e02_ctx_query_labor` | 1:05 |
-| E03 Index anlegen | `e03_ctx_index_anlegen` | 1:08 |
+| E03 Index anlegen | `e03_ctx_index_anlegen` | 1:07 |
+| E04 Dokumente | `e04_ctx_dokumente` | 1:06 |
+| E05 Preferences | `e05_ctx_preferences` | 1:09 |
+| E06 Thesaurus | `e06_ctx_thesaurus` | 1:00 |
+| E07 Index pflegen | `e07_ctx_index_pflegen` | 0:59 |
 
 `stand.py e02 12.5` malt ein einzelnes Bild. Einen Abschnitt neu: `bauen.py e02 NAME 4`. Was die Drehbücher teilen, steht in `helfer.py`.
 
@@ -24,8 +28,9 @@ Programm und JDBC-Treiber (`Aufnahme.java`): Jede Frage und jede Antwort steht d
 Nach dem Verbinden stellt er von selbst die Fragen aller Folgen und liest die Beispieltabellen, höchstens 500 Zeilen je Tabelle.
 Aufgezeichnet wird nur bei CTX_DEMO und nie das Passwort. Er liest; geschrieben wird allein `CTXS_EXPLAIN`, wie bei jedem Explain.
 Beim Filmen antwortet `Abspieler.java` aus dieser Datei. Fehlt dort eine Antwort, meldet der Dreh „NICHT IM MITSCHNITT“.
-Ein Index entsteht beim Mitschnitt nicht: `FilmE03.java` setzt die Antworten zum neuen Index aus aufgezeichneten zusammen, und die
-Beschreibung von E03 sagt das unter „Nachweise“.
+Der Mitschnitt liest nur. Was im Film angelegt, gespeichert, optimiert oder geplant wird, geschieht in der Datenbank nicht: Die
+Antworten danach setzen `Nachgestellt.java` und die Folge selbst aus aufgezeichneten zusammen, und jede Beschreibung sagt das unter
+„Nachweise“ (E03, E05, E06, E07).
 
 **Die Regie** (`Regie.java`) startet das Programm mit leeren Einstellungen und bedient es mit Maus und Tastatur. Ein Dreh dauert
 rund eine halbe Minute.

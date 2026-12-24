@@ -1,0 +1,66 @@
+KENNUNG: E05
+TITEL: Preferences
+REIHE: CTX Studio - Erklärvideos
+STAFFEL: 2 - Arbeiten
+DATEI: e05_ctx_preferences.mp4
+DATEI_OHNE_STIMME: e05_ctx_preferences_ohne_stimme.mp4
+DAUER: 1:09
+DAUER_S: 69.0
+FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
+SPRACHE: de
+STAND: CTX Studio Deluxe 1.0
+ERSTELLT: 2026-12-24
+SCHLAGWORTE: Oracle Text, CTX_DDL, Preferences, Lexer, BASIC_LEXER, COMPOSITE, MIXED_CASE, Wordlist, Stoplist, Test-Werkbank, POLICY_TOKENS, Vorlage, Live-DDL
+
+== KURZBESCHREIBUNG ==
+Das Video zeigt im Modul „Preferences“ von CTX Studio die Bausteine, mit denen Oracle Text Texte liest:
+einen deutschen Lexer ansehen, testen, kopieren und ändern und alles zusammen aus einer Vorlage anlegen.
+
+== KAPITEL ==
+0:00  Vorspann
+0:07  Katalog
+0:18  Testen
+0:31  Kopieren und ändern
+0:46  Vorlage
+0:59  Kurz gemerkt
+
+== SCHRITTE ==
+1. Links „Preferences“ wählen. Der Katalog ordnet die Bausteine nach Aufgabe; die Vorgaben von CTXSYS sind schreibgeschützt.
+2. Einen Baustein anklicken, hier CD_LEXER_DE. „nur gesetzte“ blendet alles aus, was auf Standard steht.
+3. Im Reiter „Test-Werkbank“ Lexer und Stoppliste wählen, einen Satz eintippen und „Zerlegen“ anklicken. Rechts stehen die Wörter, die im Index landen.
+4. Zurück im „Editor“ auf „Kopieren“ klicken und einen Namen eingeben.
+5. Ein Attribut ändern, hier MIXED_CASE auf TRUE: Groß- und Kleinschreibung zählt dann. Rechts steht der passende Befehl.
+6. „Speichern“ legt die Kopie an. Vorhandene Indizes übernehmen Änderungen erst nach einem Rebuild oder wenn sie neu angelegt werden.
+7. Schneller: im Katalog unter „Vorlagen“ eine Vorlage wählen, „Anwenden“ anklicken und ein Präfix für die Namen eingeben.
+8. „Anlegen“ legt alle Bausteine an und öffnet auf Wunsch den Assistenten für einen neuen Index; Lexer, Wortliste und Stoppliste sind dort schon gewählt.
+
+== TASTEN ==
+Enter  in Fenstern: bestätigen
+Esc    Fenster schließen, ohne etwas anzulegen
+
+== GESPROCHENER TEXT ==
+0:01  Preferences sind Bausteine: Sie legen fest, wie Oracle Text deine Texte liest.
+0:07  Links stehen deine eigenen Bausteine und die Vorgaben von Oracle, nach Aufgabe sortiert.
+0:12  Ein Klick öffnet den deutschen Lexer. Mit „nur gesetzte“ siehst du, was für ihn eingestellt ist.
+0:18  Die Test-Werkbank zeigt, was der Lexer aus einem Satz macht.
+0:25  Aus „Krabbenkutter“ werden zusätzlich „Krabbe“ und „Kutter“. Die Suche findet also alle drei.
+0:31  Zum Ändern legst du am besten eine Kopie an.
+0:35  Hier soll künftig die Großschreibung zählen. Rechts ändert sich der Befehl sofort mit.
+0:40  „Speichern“ legt die Kopie an. Vorhandene Indizes ändern sich erst, wenn sie neu aufgebaut werden.
+0:46  Schneller geht es mit einer Vorlage. Sie legt alle Bausteine für deutsche Texte auf einmal an.
+0:53  Danach öffnet sich der Assistent für den Index, und die Bausteine sind schon ausgewählt.
+1:00  Viel Freude mit deinen Bausteinen! Im nächsten Video geht es um den Thesaurus.
+
+== SIEHE AUCH ==
+E03 Index anlegen
+E04 Dokumente
+E07 Index pflegen
+
+== NACHWEISE ==
+Bilder: CTX Studio Deluxe 1.0; die Antworten der Datenbank sind ein Mitschnitt aus dem Schema CTX_DEMO
+(Oracle Database 21c, Oracle Text 21.3).
+Die Wörter in der Test-Werkbank sind die aufgezeichneten Tokens derselben Meldung aus MELDUNG_IX (gleicher
+Lexer, gleiche Stoppliste). Die Kopie und die Bausteine mit HAFEN_ wurden für das Video nicht wirklich angelegt.
+Musik: G. Puccini, Turandot, „Nessun dorma“ (1926), gemeinfrei. Noten nach Ricordi 1926, Platte 120205, für diese
+Videos gesetzt, neu besetzt und mit FluidSynth und MuseScore_General eingespielt.
+Stimme: Piper, deutsche Stimme „Thorsten“ (CC0). Computerstimme.

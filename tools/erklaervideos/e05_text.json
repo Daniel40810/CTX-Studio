@@ -1,0 +1,13 @@
+[
+ ["s00", "Preferences sind Bausteine: Sie legen fest, wie Orrakel Text deine Texte liest.", "Preferences sind Bausteine: Sie legen fest, wie Oracle Text deine Texte liest."],
+ ["s10", "Links stehen deine eigenen Bausteine und die Vorgaben von Orrakel, nach Aufgabe sortiert.", "Links stehen deine eigenen Bausteine und die Vorgaben von Oracle, nach Aufgabe sortiert."],
+ ["s11", "Ein Klick öffnet den deutschen Lexer. Mit Nur gesetzte siehst du, was für ihn eingestellt ist.", "Ein Klick öffnet den deutschen Lexer. Mit „nur gesetzte“ siehst du, was für ihn eingestellt ist."],
+ ["s20", "Die Test-Werkbank zeigt, was der Lexer aus einem Satz macht.", "Die Test-Werkbank zeigt, was der Lexer aus einem Satz macht."],
+ ["s21", "Aus Krabbenkutter werden zusätzlich Krabbe und Kutter. Die Suche findet also alle drei.", "Aus „Krabbenkutter“ werden zusätzlich „Krabbe“ und „Kutter“. Die Suche findet also alle drei."],
+ ["s30", "Zum Ändern legst du am besten eine Kopie an.", "Zum Ändern legst du am besten eine Kopie an."],
+ ["s31", "Hier soll künftig die Großschreibung zählen. Rechts ändert sich der Befehl sofort mit.", "Hier soll künftig die Großschreibung zählen. Rechts ändert sich der Befehl sofort mit."],
+ ["s32", "Speichern legt die Kopie an. Vorhandene Indizes ändern sich erst, wenn sie neu aufgebaut werden.", "„Speichern“ legt die Kopie an. Vorhandene Indizes ändern sich erst, wenn sie neu aufgebaut werden."],
+ ["s40", "Schneller geht es mit einer Vorlage. Sie legt alle Bausteine für deutsche Texte auf einmal an.", "Schneller geht es mit einer Vorlage. Sie legt alle Bausteine für deutsche Texte auf einmal an."],
+ ["s41", "Danach öffnet sich der Assistent für den Index, und die Bausteine sind schon ausgewählt.", "Danach öffnet sich der Assistent für den Index, und die Bausteine sind schon ausgewählt."],
+ ["s90", "Viel Freude mit deinen Bausteinen! Im nächsten Video geht es um den Thesaurus.", "Viel Freude mit deinen Bausteinen! Im nächsten Video geht es um den Thesaurus."]
+]

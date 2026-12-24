@@ -157,7 +157,7 @@
       "id": "E03",
       "titel": "Index anlegen",
       "staffel": "1 - Einstieg",
-      "dauer_ms": 67500,
+      "dauer_ms": 66967,
       "breite": 1920,
       "hoehe": 1080,
       "bildrate": 30,
@@ -189,40 +189,325 @@
           "titel": "Tabelle und Name"
         },
         {
-          "ab_ms": 21894,
+          "ab_ms": 21345,
           "titel": "Preferences"
         },
         {
-          "ab_ms": 38525,
+          "ab_ms": 37976,
           "titel": "Sync"
         },
         {
-          "ab_ms": 45262,
+          "ab_ms": 44713,
           "titel": "Anlegen"
         },
         {
-          "ab_ms": 57348,
+          "ab_ms": 56799,
           "titel": "Kurz gemerkt"
         }
       ],
       "video": {
         "datei": "e03_ctx_index_anlegen.mp4",
         "mime": "video/mp4",
-        "bytes": 17581697,
-        "sha256": "f831d01f65ddfe9557690a732c67343fb324c87ec7ec42774c84071d866ed377"
+        "bytes": 17704285,
+        "sha256": "76005ea4de267fc87cb1b866205a63f1fbcaae984ccd3fab36b8eef231eefad0"
       },
       "beschreibung": {
         "datei": "e03_ctx_index_anlegen.txt",
         "mime": "text/plain",
         "zeichensatz": "UTF-8",
-        "bytes": 3497,
-        "sha256": "c9fbc43832a9feea953322f20d4faeefecbadde79367ab42501b5595ab1f1e0f"
+        "bytes": 3525,
+        "sha256": "e5122d38932dbd52aa523581540c7b3f2c0b1ca5e1ace21c5e81793c689a9165"
       },
       "ohne_stimme": {
         "datei": "e03_ctx_index_anlegen_ohne_stimme.mp4",
         "mime": "video/mp4",
-        "bytes": 17501009,
-        "sha256": "e25c8f6e3c06f67b43094af7d4a53c3663c78ff148f09db130c08c8d1ed34c76"
+        "bytes": 17621122,
+        "sha256": "e8eae9064e5b1df1e0370f1c6aae6ef4ab44ebf3b8a29d1b777d1e0aca7c9532"
+      }
+    },
+    {
+      "id": "E04",
+      "titel": "Dokumente",
+      "staffel": "2 - Arbeiten",
+      "dauer_ms": 66000,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "CTX_DOC",
+        "Dokumente",
+        "Word",
+        "PDF",
+        "AUTO_FILTER",
+        "FILTER",
+        "TOKENS",
+        "MARKUP",
+        "HIGHLIGHT",
+        "SNIPPET",
+        "Komposita",
+        "Status",
+        "Live-SQL"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 8615,
+          "titel": "Dokument öffnen"
+        },
+        {
+          "ab_ms": 22035,
+          "titel": "Wörter im Index"
+        },
+        {
+          "ab_ms": 28654,
+          "titel": "Fundstellen"
+        },
+        {
+          "ab_ms": 45767,
+          "titel": "Prüfen"
+        },
+        {
+          "ab_ms": 56764,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e04_ctx_dokumente.mp4",
+        "mime": "video/mp4",
+        "bytes": 14468251,
+        "sha256": "a14ae221eac84e489de2f350aae58601de15a9389a51a639e7c2413af13e5f9e"
+      },
+      "beschreibung": {
+        "datei": "e04_ctx_dokumente.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3275,
+        "sha256": "3623bd477d61532704b1a761f0aea959d8fb6cdfc96aaae18e1007599626dd39"
+      },
+      "ohne_stimme": {
+        "datei": "e04_ctx_dokumente_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 14392059,
+        "sha256": "a4fbf8a51f58b22b40bb1177db2b19c57371b2155de7be27e856804a8fb5e786"
+      }
+    },
+    {
+      "id": "E05",
+      "titel": "Preferences",
+      "staffel": "2 - Arbeiten",
+      "dauer_ms": 69033,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "CTX_DDL",
+        "Preferences",
+        "Lexer",
+        "BASIC_LEXER",
+        "COMPOSITE",
+        "MIXED_CASE",
+        "Wordlist",
+        "Stoplist",
+        "Test-Werkbank",
+        "POLICY_TOKENS",
+        "Vorlage",
+        "Live-DDL"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 7769,
+          "titel": "Katalog"
+        },
+        {
+          "ab_ms": 18394,
+          "titel": "Testen"
+        },
+        {
+          "ab_ms": 31924,
+          "titel": "Kopieren und ändern"
+        },
+        {
+          "ab_ms": 46669,
+          "titel": "Vorlage"
+        },
+        {
+          "ab_ms": 59514,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e05_ctx_preferences.mp4",
+        "mime": "video/mp4",
+        "bytes": 16633268,
+        "sha256": "73e903fdfebe539bfbe8497b198e864a6ae45c989e30a01f65fe1a3d1621829f"
+      },
+      "beschreibung": {
+        "datei": "e05_ctx_preferences.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3741,
+        "sha256": "2380d79236fd70ab55147c8fb0752edb7ede111b53c046b9f151727945255155"
+      },
+      "ohne_stimme": {
+        "datei": "e05_ctx_preferences_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 16557430,
+        "sha256": "848e3dd9bc3f5ae70f336c1ffbd7c191726a57c8078a824f794af8bf27c20e6c"
+      }
+    },
+    {
+      "id": "E06",
+      "titel": "Thesaurus",
+      "staffel": "2 - Arbeiten",
+      "dauer_ms": 60133,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "CTX_THES",
+        "Thesaurus",
+        "Oberbegriff",
+        "Unterbegriff",
+        "Synonym",
+        "BT",
+        "NT",
+        "RT",
+        "SYN",
+        "Expansion",
+        "COUNT_HITS",
+        "Netz",
+        "CREATE_RELATION"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 7439,
+          "titel": "Begriffe"
+        },
+        {
+          "ab_ms": 19161,
+          "titel": "Mehr finden"
+        },
+        {
+          "ab_ms": 38690,
+          "titel": "Ergänzen"
+        },
+        {
+          "ab_ms": 50179,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e06_ctx_thesaurus.mp4",
+        "mime": "video/mp4",
+        "bytes": 12634197,
+        "sha256": "797bcd105006c15e4a5b51022ec385c7569a40941971df37a8e38b6e4447b648"
+      },
+      "beschreibung": {
+        "datei": "e06_ctx_thesaurus.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3254,
+        "sha256": "1d4836e3bb13f445096fc525e7761cd7c17308d393ed985e6918218f82e7b8ed"
+      },
+      "ohne_stimme": {
+        "datei": "e06_ctx_thesaurus_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 12566964,
+        "sha256": "aff69bee21e077ebd3a58fe3d1f4d454e6538350296aa30c3c6cab2a15dc891c"
+      }
+    },
+    {
+      "id": "E07",
+      "titel": "Index pflegen",
+      "staffel": "2 - Arbeiten",
+      "dauer_ms": 58900,
+      "breite": 1920,
+      "hoehe": 1080,
+      "bildrate": 30,
+      "sprache": "de",
+      "stand": "CTX Studio Deluxe 1.0",
+      "erstellt": "2026-12-24",
+      "schlagworte": [
+        "Oracle Text",
+        "Dashboard",
+        "Index-Manager",
+        "Pflege",
+        "Fragmentierung",
+        "Garbage",
+        "INDEX_STATS",
+        "CTX_USER_INDEX_ERRORS",
+        "OPTIMIZE_INDEX",
+        "FULL",
+        "DBMS_SCHEDULER",
+        "Wartungsjob"
+      ],
+      "kapitel": [
+        {
+          "ab_ms": 0,
+          "titel": "Vorspann"
+        },
+        {
+          "ab_ms": 8045,
+          "titel": "Überblick"
+        },
+        {
+          "ab_ms": 19299,
+          "titel": "Fehler"
+        },
+        {
+          "ab_ms": 25681,
+          "titel": "Optimieren"
+        },
+        {
+          "ab_ms": 37122,
+          "titel": "Planen"
+        },
+        {
+          "ab_ms": 48845,
+          "titel": "Kurz gemerkt"
+        }
+      ],
+      "video": {
+        "datei": "e07_ctx_index_pflegen.mp4",
+        "mime": "video/mp4",
+        "bytes": 17996500,
+        "sha256": "53386ee6cae906be58c6435d7c5d3d34a423d50ee7064c2cac715354f58555c2"
+      },
+      "beschreibung": {
+        "datei": "e07_ctx_index_pflegen.txt",
+        "mime": "text/plain",
+        "zeichensatz": "UTF-8",
+        "bytes": 3326,
+        "sha256": "dab5491d8be64c2ae84e505ea64d17ed3b43c4ec3374ff8c52d1624e8ad8b6f7"
+      },
+      "ohne_stimme": {
+        "datei": "e07_ctx_index_pflegen_ohne_stimme.mp4",
+        "mime": "video/mp4",
+        "bytes": 17918610,
+        "sha256": "0ed93fea8daad96a8b8bfea8ad915bf8111cf35b118704594d267c3154013f9c"
       }
     }
   ]

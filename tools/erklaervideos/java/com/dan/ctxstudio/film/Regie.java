@@ -40,6 +40,7 @@ import javax.swing.AbstractButton;
 import javax.swing.JComboBox;
 import javax.swing.JList;
 import javax.swing.JRootPane;
+import javax.swing.JTabbedPane;
 import javax.swing.JTable;
 import javax.swing.RootPaneContainer;
 import javax.swing.SwingUtilities;
@@ -450,6 +451,38 @@ abstract class Regie {
         robot.keyRelease(KeyEvent.VK_CONTROL);
         ruhe(150);
         ruhig();
+    }
+
+    /** Drückt die Eingabetaste in diesem Feld. */
+    protected void robotEnter(Component feld) throws Exception {
+        edt(feld::requestFocusInWindow);
+        ruhe(150);
+        robot.keyPress(KeyEvent.VK_ENTER);
+        robot.keyRelease(KeyEvent.VK_ENTER);
+        ruhe(150);
+        ruhig();
+    }
+
+    /** Der Eintrag einer Auswahlliste, dessen Text so beginnt. */
+    protected static Object eintrag(JComboBox<?> box, String anfang) throws Exception {
+        return holen(() -> {
+            for (int i = 0; i < box.getItemCount(); i++) {
+                if (String.valueOf(box.getItemAt(i)).startsWith(anfang)) {
+                    return box.getItemAt(i);
+                }
+            }
+            throw new IllegalArgumentException(anfang + " steht nicht zur Wahl");
+        });
+    }
+
+    /** Die Fläche eines Reiters. */
+    protected static Rectangle reiter(JTabbedPane reiter, String titel) throws Exception {
+        return holen(() -> flaeche(reiter, reiter.getBoundsAt(reiter.indexOfTab(titel))));
+    }
+
+    /** Der Schalter mit dieser Aufschrift. */
+    protected static <T extends AbstractButton> T schalter(Container in, String text, Class<T> art) throws Exception {
+        return holen(() -> alle(in, art).stream().filter(b -> text.equals(b.getText())).findFirst().orElseThrow());
     }
 
     /** Die Fläche einer Zeile einer Tabelle, über alle Spalten. */

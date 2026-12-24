@@ -1,0 +1,11 @@
+[
+ ["s00", "Ein Index altert mit jeder Änderung. Hier siehst du, wann er Pflege braucht und wie sie geht.", "Ein Index altert mit jeder Änderung. Hier siehst du, wann er Pflege braucht und wie sie geht."],
+ ["s10", "Das Dashboard zeigt alle Indizes auf einen Blick: Größe, Pflegezustand und Fehler.", "Das Dashboard zeigt alle Indizes auf einen Blick: Größe, Pflegezustand und Fehler."],
+ ["s11", "In der Tabelle hilft eine Ampel. Rot steht für Fehler, Gelb für fällige Pflege.", "In der Tabelle hilft eine Ampel. Rot steht für Fehler, Gelb für fällige Pflege."],
+ ["s20", "Ein Klick auf die Säule zeigt die Fehler dieses Tages: Drei Suchregeln waren falsch geschrieben.", "Ein Klick auf die Säule zeigt die Fehler dieses Tages: Drei Suchregeln waren falsch geschrieben."],
+ ["s30", "Ein Doppelklick öffnet den Index. Hier steht, wie zerstückelt er ist: neunzehn Prozent.", "Ein Doppelklick öffnet den Index. Hier steht, wie zerstückelt er ist: 19 Prozent."],
+ ["s31", "Optimieren fügt die Stücke wieder zusammen und entfernt gelöschte Dokumente.", "„Optimieren“ fügt die Stücke wieder zusammen und entfernt gelöschte Dokumente."],
+ ["s40", "Damit das von selbst geschieht, planst du einen Job, zum Beispiel jeden Sonntag um drei Uhr.", "Damit das von selbst geschieht, planst du einen Job, zum Beispiel jeden Sonntag um 3 Uhr."],
+ ["s41", "Er steht danach unter Jobs. Dort kannst du ihn auch sofort starten oder abschalten.", "Er steht danach unter „Jobs“. Dort kannst du ihn auch sofort starten oder abschalten."],
+ ["s90", "Viel Freude mit gepflegten Indizes! Im nächsten Video geht es um die Klassifikation.", "Viel Freude mit gepflegten Indizes! Im nächsten Video geht es um die Klassifikation."]
+]

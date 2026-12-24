@@ -16,5 +16,5 @@ if __name__=='__main__':
     subprocess.run([sys.executable,os.path.join(HIER,REIHE['musik']['skript']),os.path.join(HIER,REIHE['musik']['noten']),F.ord+'/musik.wav',str(F.dauer)],check=True)
     for st,n in((True,name),(False,name+'_ohne_stimme')):
         F.ton(F.ord+'/musik.wav',F.ord+'/ton.wav',st)
-        subprocess.run(['ffmpeg','-v','error','-y','-i',F.ord+'/bild.mp4','-i',F.ord+'/ton.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','160k','-t',str(F.dauer),'-movflags','+faststart','-metadata','title='+REIHE['app']+' '+ep.upper(),'-metadata','language=ger',F.ord+f'/{n}.mp4'],check=True)
+        subprocess.run(['ffmpeg','-v','error','-y','-i',F.ord+'/bild.mp4','-i',F.ord+'/ton.wav','-map','0:v','-map','1:a','-c:v','copy','-af','alimiter=limit=0.84:attack=2:release=60:level=0','-c:a','aac','-b:a','160k','-t',str(F.dauer),'-movflags','+faststart','-metadata','title='+REIHE['app']+' '+ep.upper(),'-metadata','language=ger',F.ord+f'/{n}.mp4'],check=True)
     print('fertig')

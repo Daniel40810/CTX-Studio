@@ -1,0 +1,62 @@
+KENNUNG: E07
+TITEL: Index pflegen
+REIHE: CTX Studio - Erklärvideos
+STAFFEL: 2 - Arbeiten
+DATEI: e07_ctx_index_pflegen.mp4
+DATEI_OHNE_STIMME: e07_ctx_index_pflegen_ohne_stimme.mp4
+DAUER: 0:59
+DAUER_S: 58.9
+FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
+SPRACHE: de
+STAND: CTX Studio Deluxe 1.0
+ERSTELLT: 2026-12-24
+SCHLAGWORTE: Oracle Text, Dashboard, Index-Manager, Pflege, Fragmentierung, Garbage, INDEX_STATS, CTX_USER_INDEX_ERRORS, OPTIMIZE_INDEX, FULL, DBMS_SCHEDULER, Wartungsjob
+
+== KURZBESCHREIBUNG ==
+Das Video zeigt im Dashboard von CTX Studio, welcher Index Pflege braucht, liest die Fehler eines Tages,
+optimiert einen zerstückelten Index und plant das für jeden Sonntag.
+
+== KAPITEL ==
+0:00  Vorspann
+0:08  Überblick
+0:19  Fehler
+0:25  Optimieren
+0:37  Planen
+0:48  Kurz gemerkt
+
+== SCHRITTE ==
+1. Links „Dashboard“ wählen: oben die Kennzahlen, darunter Größe, Pflegezustand und Fehler je Tag.
+2. In der Tabelle auf die Ampel achten: Rot steht für Fehler der letzten 7 Tage, Gelb für ausstehende Änderungen, Garbage ab 10 % oder Fragmentierung ab 20 %.
+3. Bei „Fehler je Tag“ eine Säule anklicken: Die Liste zeigt Index, Textkey und Meldung.
+4. Einen Index in der Tabelle doppelt anklicken: Der Reiter „Index“ zeigt Fragmentierung, Garbage und die häufigsten Wörter.
+5. Unten bei „Fragmentierung“ auf „Optimieren …“ klicken, die Stufe FULL lassen und mit „Optimieren“ starten.
+6. Im „Index-Manager“ auf „Planen“ klicken, die Aktion OPTIMIZE_FULL und den Zeitplan „Sonntags 03:00“ wählen und „Job anlegen“ anklicken. Dafür braucht der Benutzer das Recht CREATE JOB.
+7. Der Job steht danach im Reiter „Jobs“; dort lässt er sich sofort ausführen, abschalten und löschen.
+
+== TASTEN ==
+Enter        in Fenstern: bestätigen
+Doppelklick  in der Tabelle: Index im Detail öffnen
+
+== GESPROCHENER TEXT ==
+0:01  Ein Index altert mit jeder Änderung. Hier siehst du, wann er Pflege braucht und wie sie geht.
+0:07  Das Dashboard zeigt alle Indizes auf einen Blick: Größe, Pflegezustand und Fehler.
+0:13  In der Tabelle hilft eine Ampel. Rot steht für Fehler, Gelb für fällige Pflege.
+0:19  Ein Klick auf die Säule zeigt die Fehler dieses Tages: Drei Suchregeln waren falsch geschrieben.
+0:25  Ein Doppelklick öffnet den Index. Hier steht, wie zerstückelt er ist: 19 Prozent.
+0:31  „Optimieren“ fügt die Stücke wieder zusammen und entfernt gelöschte Dokumente.
+0:37  Damit das von selbst geschieht, planst du einen Job, zum Beispiel jeden Sonntag um 3 Uhr.
+0:43  Er steht danach unter „Jobs“. Dort kannst du ihn auch sofort starten oder abschalten.
+0:50  Viel Freude mit gepflegten Indizes! Im nächsten Video geht es um die Klassifikation.
+
+== SIEHE AUCH ==
+E03 Index anlegen
+E04 Dokumente
+E10 SQL-Konsole
+
+== NACHWEISE ==
+Bilder: CTX Studio Deluxe 1.0; die Antworten der Datenbank sind ein Mitschnitt aus dem Schema CTX_DEMO
+(Oracle Database 21c, Oracle Text 21.3).
+Optimiert und geplant wurde für das Video nicht wirklich; der Job in der Liste ist nachgestellt.
+Musik: G. Puccini, Turandot, „Nessun dorma“ (1926), gemeinfrei. Noten nach Ricordi 1926, Platte 120205, für diese
+Videos gesetzt, neu besetzt und mit FluidSynth und MuseScore_General eingespielt.
+Stimme: Piper, deutsche Stimme „Thorsten“ (CC0). Computerstimme.

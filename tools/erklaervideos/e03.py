@@ -7,10 +7,10 @@ OBEN=(600,330,1.55); MITTE=(700,520,1.35); BEFEHL=(985,330,1.6); DIALOG=(768,432
 def weg(t,x=1010,y=640,d=.5): F.mz.append((t,t+d,(x,y)))
 # ---- 1 Tabelle und Name
 t=t0-.1; F.kapitel(t0,'Tabelle und Name'); e=F.sprich(t,'s10'); F.kamera(t+.2,1.0,860,320,1.35); B.klicke(t+2.0,'neu',.8,.3); F.kamera(t+2.3,1.0,*DIALOG)
-t=max(e,t+3.3)+.5; e=F.sprich(t,'s11',x=1060); F.kamera(t-.1,1.0,*OBEN); B.waehle('tabelle_wahl',t+.9,t+1.8,t+2.6); weg(t+3.0,960,430); F.heb(t+3.9,e+.3,[361,300,362,40],3,.4)
-t=e+.5; e=F.sprich(t,'s12'); F.klick(t+.3,'name',.6,.3); F.platte(t+.4,'name_markiert'); z=F.reihe(t+.9,'name_tippen',13); weg(z+.1,960,430)
+t=max(e,t+3.3)+.5; e=F.sprich(t,'s11',x=1060); F.kamera(t-.1,1.0,*OBEN); B.waehle('tabelle_wahl',t+.9,t+1.8,t+2.6); weg(t+3.0,960,430); F.heb(t+3.9,e+.3,'spalte',3,.4)
+t=e+.5; e=F.sprich(t,'s12'); F.heb(t+.1,e+.5,'name',3,.4)
 # ---- 2 Preferences
-t=max(e,z)+.8; F.kapitel(t,'Preferences'); e=F.sprich(t,'s20'); F.kamera(t-.2,1.1,*BEFEHL); F.heb(t+.7,e+.2,[764,168,492,160],4,.4)
+t=e+.9; F.kapitel(t,'Preferences'); e=F.sprich(t,'s20'); F.kamera(t-.2,1.1,*BEFEHL); F.heb(t+.7,e+.2,[764,168,492,160],4,.4)
 t=e+.6; F.kamera(t-.3,1.1,*MITTE); e=F.sprich(t,'s21'); B.waehle('lexer',t+.9,t+1.7,t+2.5); weg(t+2.9); F.heb(t+3.3,e+.4,[764,168,492,160],4,.35)
 t=e+.6; e=F.sprich(t,'s22'); B.waehle('wortliste',t+.4,t+1.1,t+1.7,.25); B.waehle('stoppwoerter',t+3.0,t+3.7,t+4.3,.25); weg(t+4.7); F.kamera(t+5.1,1.0,*BEFEHL)
 # ---- 3 Sync
@@ -24,8 +24,8 @@ ABSPANN=B.ende(p1,[(('Neu',),'öffnet den Assistenten'),(('Bei COMMIT',),'neue Z
 BESCHREIBUNG=dict(titel='Index anlegen',staffel='1 - Einstieg',stand='CTX Studio Deluxe 1.0',erstellt='2026-12-24',
  schlagworte=['Oracle Text','CTXSYS','Index-Manager','CREATE INDEX','CONTEXT','Assistent','Preferences','Lexer','Wordlist','Stoplist','SYNC','ON COMMIT','DDL-Vorschau'],
  kurz=['Das Video legt im Index-Manager von CTX Studio mit dem Assistenten einen Index für Oracle Text an:','Tabelle, Name, deutsche Spracheinstellungen und der Zeitpunkt, zu dem neue Zeilen in den Index kommen.'],
- schritte=['Links „Index-Manager“ wählen und oben auf „Neu“ klicken.','Bei „Tabelle / View“ die Tabelle wählen, hier LOGBUCH_EINTRAG. Die Textspalte schlägt der Assistent vor.','Bei „Indexname“ den Namen eintragen, hier LOGBUCH_EINTRAG_IX. Der Vorschlag richtet sich nach der ersten Tabelle der Liste.','Rechts den Befehl mitlesen; „DDL kopieren“ legt ihn in die Zwischenablage.','Bei „Lexer“, „Wordlist“ und „Stoplist“ die Einstellungen für deutsche Texte wählen.','Weiter unten bei „Sync“ einstellen, wann neue Zeilen in den Index kommen: „Bei COMMIT“, zeitgesteuert oder von Hand.','„Index anlegen“ anklicken. Der neue Index steht danach in der Liste.','Bei Indizes mit MANUAL in der Spalte „Sync“ holt der Knopf „Sync“ neue Zeilen nach.'],
+ schritte=['Links „Index-Manager“ wählen und oben auf „Neu“ klicken.','Bei „Tabelle / View“ die Tabelle wählen, hier LOGBUCH_EINTRAG. Die Textspalte schlägt der Assistent vor.','Den Namen unter „Indexname“ schlägt er ebenfalls vor, hier LOGBUCH_EINTRAG_TXT_IDX. Ein eigener Name bleibt stehen, auch wenn die Tabelle wechselt.','Rechts den Befehl mitlesen; „DDL kopieren“ legt ihn in die Zwischenablage.','Bei „Lexer“, „Wordlist“ und „Stoplist“ die Einstellungen für deutsche Texte wählen.','Weiter unten bei „Sync“ einstellen, wann neue Zeilen in den Index kommen: „Bei COMMIT“, zeitgesteuert oder von Hand.','„Index anlegen“ anklicken. Der neue Index steht danach in der Liste.','Bei Indizes mit MANUAL in der Spalte „Sync“ holt der Knopf „Sync“ neue Zeilen nach.'],
  tasten=[('Enter','im Assistenten: Index anlegen'),('Esc','Assistent schließen, ohne etwas anzulegen')],
  siehe=['E02 Suchen im Query-Labor','E05 Preferences','E07 Index pflegen'],
- nachweise=SCHLUSS[:2]+['Der Index LOGBUCH_EINTRAG_IX wurde für das Video nicht wirklich angelegt; seine Anzeige ist aus','aufgezeichneten Antworten zusammengesetzt (Zeilenzahl der Tabelle, Einstellungen von MELDUNG_IX).']+SCHLUSS[2:])
+ nachweise=SCHLUSS[:2]+['Der Index LOGBUCH_EINTRAG_TXT_IDX wurde für das Video nicht wirklich angelegt; seine Anzeige ist aus','aufgezeichneten Antworten zusammengesetzt (Zeilenzahl der Tabelle, Einstellungen von MELDUNG_IX).']+SCHLUSS[2:])
 if __name__=='__main__': B.zeig(p1)

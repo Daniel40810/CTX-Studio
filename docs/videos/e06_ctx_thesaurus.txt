@@ -1,0 +1,61 @@
+KENNUNG: E06
+TITEL: Thesaurus
+REIHE: CTX Studio - Erklärvideos
+STAFFEL: 2 - Arbeiten
+DATEI: e06_ctx_thesaurus.mp4
+DATEI_OHNE_STIMME: e06_ctx_thesaurus_ohne_stimme.mp4
+DAUER: 1:00
+DAUER_S: 60.1
+FORMAT: MP4, H.264 und AAC, 1920 x 1080, 30 Bilder/s
+SPRACHE: de
+STAND: CTX Studio Deluxe 1.0
+ERSTELLT: 2026-12-24
+SCHLAGWORTE: Oracle Text, CTX_THES, Thesaurus, Oberbegriff, Unterbegriff, Synonym, BT, NT, RT, SYN, Expansion, COUNT_HITS, Netz, CREATE_RELATION
+
+== KURZBESCHREIBUNG ==
+Das Video zeigt im Modul „Thesaurus“ von CTX Studio die Begriffe rund um die Küste, sucht mit ihnen nach
+allen Arten von Schiffen auf einmal und ergänzt ein neues Wort.
+
+== KAPITEL ==
+0:00  Vorspann
+0:07  Begriffe
+0:19  Mehr finden
+0:38  Ergänzen
+0:50  Kurz gemerkt
+
+== SCHRITTE ==
+1. Links „Thesaurus“ wählen. Der Baum ordnet die Begriffe vom Oberbegriff zum Unterbegriff.
+2. Der Reiter „Netz“ zeigt die Beziehungen als Bild, mit „Ganzer Thesaurus“ alle auf einmal: grün Ober- und Unterbegriffe, gelb Synonyme, rot gestrichelt verwandte Begriffe.
+3. Im Reiter „Expansion“ den Operator NT und zwei Ebenen wählen und „Expandieren“ anklicken: So sieht man, welche Wörter Oracle Text einsetzt.
+4. Unten einen Index wählen und „Treffer zählen“ anklicken: Das Wort allein und der Operator stehen im Vergleich.
+5. „Im Query-Labor“ übergibt die Suche, hier NT(schiff, 2, KUESTE).
+6. Im Reiter „Begriffskarte“ mit „Beziehung …“ einen Unterbegriff ergänzen, hier BARKASSE. Ein unbekanntes Wort wird dabei angelegt.
+7. Änderungen sammeln sich rechts als Befehl. Erst „Speichern“ führt sie aus, „Verwerfen“ nimmt sie zurück.
+
+== TASTEN ==
+Enter        in Fenstern: bestätigen
+Doppelklick  auf einen Begriff im Netz: dorthin springen
+
+== GESPROCHENER TEXT ==
+0:01  Ein Thesaurus kennt verwandte Wörter. Damit findet die Suche mehr, als du eintippst.
+0:07  Links stehen die Begriffe. Unter „Schiff“ gehören Fähre, Frachter, Kutter und Segelschiff.
+0:13  Als Netz sieht man alle Beziehungen auf einmal. Gelbe Linien verbinden gleichbedeutende Wörter.
+0:19  „Expansion“ zeigt, welche Wörter Oracle für dich einsetzt: hier alle Unterbegriffe über zwei Ebenen.
+0:26  „Treffer zählen“ vergleicht: „Schiff“ allein findet 7 Meldungen, mit den Unterbegriffen sind es 48.
+0:33  Ein Klick übergibt die Suche ans Query-Labor. Jetzt ist auch der Frachter markiert.
+0:38  Neue Wörter ergänzt du mit dem Knopf „Beziehung“. Auch eine Barkasse ist ein Schiff.
+0:44  Rechts entsteht der Befehl dazu. Erst „Speichern“ führt ihn aus.
+0:51  Viel Freude mit deinem Thesaurus! Im nächsten Video geht es um die Pflege der Indizes.
+
+== SIEHE AUCH ==
+E02 Suchen im Query-Labor
+E05 Preferences
+E07 Index pflegen
+
+== NACHWEISE ==
+Bilder: CTX Studio Deluxe 1.0; die Antworten der Datenbank sind ein Mitschnitt aus dem Schema CTX_DEMO
+(Oracle Database 21c, Oracle Text 21.3).
+Der Begriff BARKASSE wurde für das Video nicht wirklich gespeichert.
+Musik: G. Puccini, Turandot, „Nessun dorma“ (1926), gemeinfrei. Noten nach Ricordi 1926, Platte 120205, für diese
+Videos gesetzt, neu besetzt und mit FluidSynth und MuseScore_General eingespielt.
+Stimme: Piper, deutsche Stimme „Thorsten“ (CC0). Computerstimme.

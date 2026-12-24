@@ -2,7 +2,7 @@
  ["s00", "Damit Orrakel Text suchen kann, braucht die Tabelle einen Index. Ein Assistent hilft beim Anlegen.", "Damit Oracle Text suchen kann, braucht die Tabelle einen Index. Ein Assistent hilft beim Anlegen."],
  ["s10", "Im Index-Manager öffnet der Knopf Neu den Assistenten.", "Im Index-Manager öffnet der Knopf „Neu“ den Assistenten."],
  ["s11", "Zuerst kommt die Tabelle, hier sind es Einträge aus einem Logbuch. Die Textspalte findet der Assistent selbst.", "Zuerst kommt die Tabelle, hier sind es Einträge aus einem Logbuch. Die Textspalte findet der Assistent selbst."],
- ["s12", "Dann bekommt der Index einen Namen.", "Dann bekommt der Index einen Namen."],
+ ["s12", "Auch einen Namen schlägt er vor.", "Auch einen Namen schlägt er vor."],
  ["s20", "Rechts entsteht dabei der fertige Befehl. Er ändert sich mit jeder Auswahl.", "Rechts entsteht dabei der fertige Befehl. Er ändert sich mit jeder Auswahl."],
  ["s21", "Der Lexer zerlegt jeden Text in einzelne Wörter. Dieser hier ist für deutsche Texte gemacht.", "Der Lexer zerlegt jeden Text in einzelne Wörter. Dieser hier ist für deutsche Texte gemacht."],
  ["s22", "Die Wortliste hilft bei Wortformen und Tippfehlern. Die Stoppliste lässt Wörter wie aber und auch weg.", "Die Wortliste hilft bei Wortformen und Tippfehlern. Die Stoppliste lässt Wörter wie „aber“ und „auch“ weg."],
