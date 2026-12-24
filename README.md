@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="Java 21" src="https://img.shields.io/badge/Java-21-00B5AD?style=for-the-badge">
-  <img alt="Code Java 8 kompatibel" src="https://img.shields.io/badge/Code-Java%208%20kompatibel-01676A?style=for-the-badge">
+  <img alt="Oberfläche mit FStyle" src="https://img.shields.io/badge/Oberfl%C3%A4che-FStyle-01676A?style=for-the-badge">
   <img alt="Oracle Database 21c" src="https://img.shields.io/badge/Oracle%20Database-21c-8B0024?style=for-the-badge">
   <img alt="Oracle Text 21.3" src="https://img.shields.io/badge/Oracle%20Text-CTXSYS%2021.3-CC0066?style=for-the-badge">
   <img alt="Swing im F-Style" src="https://img.shields.io/badge/Swing-F--Style-1A222D?style=for-the-badge">
@@ -63,7 +63,7 @@ jedes Statement im Protokoll und als Session-Script exportierbar.
 ## Schnellstart
 
 **Voraussetzungen:** Oracle Database mit Oracle Text (entwickelt und geprüft mit 21c, CTXSYS 21.3), JDK 21, NetBeans mit Ant.
-Der Code ist Java-8-kompatibel (geprüft mit `javac --release 8`).
+`lib/FStyle.jar` steht in den Projekteigenschaften unter *Libraries*; daraus kommen Dateiauswahl und Scrollbereiche.
 
 **Starten:** `com.dan.ctxstudio.app.CtxStudio` (in `project.properties` als `main.class` eingetragen) – in NetBeans
 einfach *Run*. Das Fenster startet maximiert; über das Zahnrad ein Verbindungsprofil anlegen und verbinden.
@@ -83,14 +83,14 @@ Empfohlene Rechte für den DB-Benutzer: Rolle `CTXAPP`, für Wartungsjobs zusät
 ### Exe (Abbild mit eigener Java-Laufzeit)
 
 **In NetBeans:** im Fenster *Files* Rechtsklick auf `build.xml` → *Run Target* → *Other Targets* → **`exe`**. Es entsteht der
-Ordner `exe\CTX_Studio` mit `CTX_Studio.exe`, Programmsymbol, Oracle-Treiber aus `lib` und eigener Java-Laufzeit (rund 94 MB).
+Ordner `exe\CTX_Studio` mit `CTX_Studio.exe`, Programmsymbol, FStyle, Oracle-Treiber aus `lib` und eigener Java-Laufzeit (rund 110 MB).
 Der Zielrechner braucht kein Java; der Ordner gehört als Ganzes zusammen. `ant clean` lässt ihn stehen.
 
 **Ohne NetBeans:** `tools\abbild.cmd [<Version>]` – Doppelklick genügt (Version dann 1.0.0). Ablauf wie im Steuerhaus: `ant clean jar`,
 Programmsymbol aus dem Code (`dev.IconExport` malt `icons.AppIcon` nach `build\symbol\CTX_Studio.ico`, 16 bis 256 Pixel),
 dann jpackage. Ergebnis: `dist\abbild\CTX Studio Deluxe\CTX Studio Deluxe.exe` (Ordner mit `app\` und `runtime\`,
-rund 94 MB, läuft ohne installiertes Java). Der Treiber `lib\ojdbc11.jar` (oder `ojdbc8.jar`) kommt mit und steht im
-Abbild auf dem Classpath. Ist das WiX Toolset 3 da (`candle.exe`), entsteht zusätzlich ein Installationsprogramm
+rund 110 MB, läuft ohne installiertes Java). `FStyle.jar` und der Treiber `lib\ojdbc11.jar` (oder `ojdbc8.jar`) kommen mit und
+stehen im Abbild auf dem Classpath. Ist das WiX Toolset 3 da (`candle.exe`), entsteht zusätzlich ein Installationsprogramm
 `dist\abbild\CTX Studio Deluxe-<Version>.exe` (Startmenü „CTX Studio“, Desktop-Verknüpfung, feste Upgrade-UUID).
 Protokoll: `logs\abbild.log` (`ant clean` löscht `dist\`). Die Laufzeit enthält `java.se` und `jdk.localedata`
 (Sprachdaten de/en) – ohne `jdk.localedata` formatiert `Locale.GERMANY` im Abbild wie Englisch (2,695 statt 2.695).

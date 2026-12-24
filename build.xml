@@ -109,13 +109,21 @@
             <arg file="${exe.symbol}"/>
             <arg value="${exe.name}"/>
         </java>
-        <!-- Nur Programm und Oracle-Treiber ins Paket: In dist liegt auch das Abbild von tools/abbild.cmd, in lib auch FStyle und Steuerhaus -->
+        <!-- Ins Paket gehoeren das Programm, seine Bibliothek FStyle (dist/lib, wohin das Manifest der Jar zeigt) und der Oracle-Treiber.
+             Nicht dazu gehoeren das Abbild von tools/abbild.cmd in dist und Steuerhaus in lib. -->
+        <fail message="dist/lib/FStyle.jar fehlt. FStyle.jar muss in den Projekteigenschaften unter Libraries stehen, sonst startet die Exe nicht.">
+            <condition>
+                <not>
+                    <available file="${dist.dir}/lib/FStyle.jar"/>
+                </not>
+            </condition>
+        </fail>
         <condition property="exe.treiber" value="ojdbc11.jar" else="ojdbc8.jar">
             <available file="lib/ojdbc11.jar"/>
         </condition>
         <delete dir="${exe.input}"/>
         <copy todir="${exe.input}">
-            <fileset file="${dist.jar}"/>
+            <fileset dir="${dist.dir}" includes="${exe.jar},lib/*.jar"/>
             <fileset dir="lib" includes="${exe.treiber}"/>
         </copy>
         <condition property="exe.ohne.treiber">

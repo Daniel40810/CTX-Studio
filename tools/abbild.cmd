@@ -3,7 +3,7 @@ rem CTX Studio Deluxe: Exe mit eigener Java-Laufzeit (jpackage, Java 21) und Pro
 rem Aufruf: tools\abbild.cmd [<Version>]       etwa: tools\abbild.cmd 1.0.0     (Doppelklick genuegt, Version dann 1.0.0)
 rem Ablauf: 1 ant clean jar
 rem         2 Programmsymbol aus dem Code: dev.IconExport malt AppIcon nach build\symbol\CTX_Studio.ico (16 bis 256)
-rem         3 Eingabe: dist\CTX_Studio.jar und der Oracle-Treiber lib\ojdbc11.jar (oder ojdbc8.jar) - im Abbild auf dem Classpath
+rem         3 Eingabe: dist\CTX_Studio.jar mit dist\lib\FStyle.jar und der Oracle-Treiber lib\ojdbc11.jar (oder ojdbc8.jar) - im Abbild auf dem Classpath
 rem         4 jpackage app-image: dist\abbild\CTX Studio Deluxe\CTX Studio Deluxe.exe (mit app\ und runtime\)
 rem         5 mit WiX Toolset 3 (candle.exe) dazu ein Installationsprogramm dist\abbild\CTX Studio Deluxe-<Version>.exe
 rem Module: java.se (alles, was ojdbc braucht) und jdk.localedata (deutsche Zahlen 2.695 - ohne das Modul stuende 2,695 da),
@@ -82,6 +82,14 @@ if exist "%IN%" rmdir /s /q "%IN%"
 mkdir "%IN%"
 copy /y "%PROJ%\dist\%JAR%" "%IN%\" >nul
 if errorlevel 1 exit /b 1
+if not exist "%PROJ%\dist\lib\FStyle.jar" (
+  echo dist\lib\FStyle.jar fehlt nach dem Bauen: FStyle.jar muss in den Projekteigenschaften unter Libraries stehen.
+  exit /b 1
+)
+mkdir "%IN%\lib"
+copy /y "%PROJ%\dist\lib\*.jar" "%IN%\lib\" >nul
+if errorlevel 1 exit /b 1
+echo Bibliothek: %PROJ%\dist\lib\FStyle.jar
 set "TREIBER="
 for %%f in ("%PROJ%\lib\ojdbc11.jar" "%PROJ%\lib\ojdbc8.jar") do if not defined TREIBER if exist "%%~f" set "TREIBER=%%~f"
 if not defined TREIBER echo Kein ojdbc*.jar in lib - im Abbild den Treiber dann im Verbindungsprofil angeben.
