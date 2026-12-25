@@ -53,7 +53,7 @@ public class FTabbedPaneUI extends BasicTabbedPaneUI {
         Graphics2D g2 = (Graphics2D) g.create();
         FTheme.hints(g2);
         g2.setFont(font);
-        g2.setColor(sel ? FTheme.TEXT : (tabPane.isEnabledAt(idx) ? FTheme.TEXT_DIM : FTheme.TEXT_MUTED));
+        g2.setColor(sel ? FTheme.TEXT : (tabPane.isEnabledAt(idx) ? FTheme.TEXT_DIM : FTheme.TEXT_OFF));
         g2.drawString(title, textRect.x, textRect.y + fm.getAscent());
         g2.dispose();
     }

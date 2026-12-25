@@ -300,7 +300,7 @@ final class SentimentEvalTab extends SentimentTab {
                 .append(EntityTab.esc(shown.cls.label())).append(" · ").append(String.format(Locale.GERMANY, "%.1f s", r.millis / 1000.0));
         if (errors > 0) s.append(" · <font color='#E04058'>").append(errors).append(" nicht bewertet</font>");
         if (r.rows.size() >= shown.max) s.append(" · <font color='#F0A030'>nur die ersten ").append(shown.max).append("</font>");
-        s.append("<br><font color='#5C6B7A'>Klick in die Matrix filtert die Liste · Doppelklick öffnet das Dokument</font>");
+        s.append("<br><font color='#8595A4'>Klick in die Matrix filtert die Liste · Doppelklick öffnet das Dokument</font>");
         info.setText(s.append("</html>").toString());
         fillTable();
     }

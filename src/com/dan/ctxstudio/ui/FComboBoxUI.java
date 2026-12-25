@@ -50,7 +50,7 @@ public class FComboBoxUI extends BasicComboBoxUI {
         Object v = comboBox.getSelectedItem();
         Component c = r.getListCellRendererComponent(listBox, v, -1, false, false);
         c.setFont(comboBox.getFont());
-        c.setForeground(comboBox.isEnabled() ? comboBox.getForeground() : FTheme.TEXT_MUTED);
+        c.setForeground(comboBox.isEnabled() ? comboBox.getForeground() : FTheme.TEXT_OFF);
         if (c instanceof JComponent) ((JComponent) c).setOpaque(false);
         currentValuePane.paintComponent(g, c, comboBox, bounds.x, bounds.y, bounds.width, bounds.height, false);
     }

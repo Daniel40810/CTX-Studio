@@ -21,7 +21,10 @@ public final class FTheme {
     // ---- Text ----
     public static final Color TEXT        = new Color(0xE6EEF5);
     public static final Color TEXT_DIM    = new Color(0x8A9AAA);
-    public static final Color TEXT_MUTED  = new Color(0x5C6B7A);
+    /** Leise Schrift: Nebenzeilen, Achsen, Hinweise. In HTML-Texten steht derselbe Wert als {@code #8595A4}. */
+    public static final Color TEXT_MUTED  = new Color(0x8595A4);
+    /** Gesperrte Bedienelemente; dunkler als die leise Schrift, damit sie als gesperrt zu erkennen sind. */
+    public static final Color TEXT_OFF    = new Color(0x5C6B7A);
 
     // ---- ReagenzglasBar-Palette ----
     public static final Color TEAL        = new Color(0x00B5AD);
@@ -43,7 +46,7 @@ public final class FTheme {
     public static final Color SYN_KEYWORD = new Color(0x4FE0D8);
     public static final Color SYN_CTX     = new Color(0xFF6FAE);
     public static final Color SYN_STRING  = new Color(0xF0C674);
-    public static final Color SYN_COMMENT = new Color(0x5C7080);
+    public static final Color SYN_COMMENT = new Color(0x7F93A3);
     public static final Color SYN_NUMBER  = new Color(0xB294FF);
 
     public static final Font FONT        = font("Segoe UI", Font.PLAIN, 13);

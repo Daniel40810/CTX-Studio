@@ -271,7 +271,7 @@ final class SentimentLabelsTab extends SentimentTab {
         if (src.labels() == null) b.append(" · <font color='#F0A030'>keine Label-Tabelle</font>");
         if (!draft.isEmpty()) b.append(" · <font color='#F0A030'>").append(draft.size()).append(" Änderungen im Entwurf</font>");
         if (suggestedBy != null) b.append(" <font color='#8A9AAA'>· Vorschläge: ").append(EntityTab.esc(suggestedBy)).append("</font>");
-        b.append("<br><font color='#5C6B7A'>Tasten 1 / 2 / 0 / Entf setzen das Label der gewählten Zeilen · Doppelklick öffnet das Dokument</font>");
+        b.append("<br><font color='#8595A4'>Tasten 1 / 2 / 0 / Entf setzen das Label der gewählten Zeilen · Doppelklick öffnet das Dokument</font>");
         info.setText(b.append("</html>").toString());
         updateButtons();
         host.scriptChanged();

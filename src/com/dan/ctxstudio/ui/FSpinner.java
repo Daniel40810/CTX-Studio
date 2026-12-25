@@ -45,7 +45,7 @@ public class FSpinner extends JSpinner {
     public void setEnabled(boolean on) {
         super.setEnabled(on);
         JTextField f = field();
-        if (f != null) f.setForeground(on ? getForeground() : FTheme.TEXT_MUTED);
+        if (f != null) f.setForeground(on ? getForeground() : FTheme.TEXT_OFF);
         repaint();
     }
 
@@ -61,8 +61,8 @@ public class FSpinner extends JSpinner {
         f.setOpaque(false);
         f.setBorder(BorderFactory.createEmptyBorder());
         f.setFont(FTheme.FONT);
-        f.setForeground(isEnabled() ? FTheme.TEXT : FTheme.TEXT_MUTED);
-        f.setDisabledTextColor(FTheme.TEXT_MUTED);
+        f.setForeground(isEnabled() ? FTheme.TEXT : FTheme.TEXT_OFF);
+        f.setDisabledTextColor(FTheme.TEXT_OFF);
         f.setCaretColor(FTheme.TEAL_LIGHT);
         f.setSelectionColor(FTheme.alpha(FTheme.TEAL, 120));
         f.setSelectedTextColor(Color.WHITE);
@@ -198,7 +198,7 @@ public class FSpinner extends JSpinner {
                     p.lineTo(x + 4, y - 2 * s);
                     p.lineTo(x, y + 2.5f * s);
                     p.closePath();
-                    g2.setColor(!isEnabled() ? FTheme.TEXT_MUTED : up ? FTheme.TEAL_LIGHT : FTheme.MAGENTA);
+                    g2.setColor(!isEnabled() ? FTheme.TEXT_OFF : up ? FTheme.TEAL_LIGHT : FTheme.MAGENTA);
                     g2.fill(p);
                     g2.dispose();
                 }

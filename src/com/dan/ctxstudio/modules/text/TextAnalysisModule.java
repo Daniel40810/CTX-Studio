@@ -827,7 +827,7 @@ public class TextAnalysisModule implements StudioModule, EntityTab.Host {
                         : "Trainiert mit CTX_CLS.SA_TRAIN_MODEL – Tabelle, Index " + k.rsIndex + ", Modell " + (k.model == null ? "?" : k.model));
             } else if (u instanceof String) {
                 int n = ((DefaultMutableTreeNode) value).getChildCount();
-                setText("<html><b>" + u + "</b> <font color='#5C6B7A'>" + n + "</font></html>");
+                setText("<html><b>" + u + "</b> <font color='#8595A4'>" + n + "</font></html>");
                 setIcon(FGlyph.TREE.asSwingIcon(14));
             }
             return this;

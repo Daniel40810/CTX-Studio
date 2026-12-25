@@ -587,7 +587,7 @@ public class ThesaurusModule implements StudioModule {
             Object u = ((DefaultMutableTreeNode) value).getUserObject();
             if (u instanceof GroupNode) {
                 GroupNode g = (GroupNode) u;
-                setText("<html><b>" + g.label + "</b> <font color='#5C6B7A'>" + g.count + "</font></html>");
+                setText("<html><b>" + g.label + "</b> <font color='#8595A4'>" + g.count + "</font></html>");
                 setIcon(FGlyph.TREE.asSwingIcon(14));
             } else if (u instanceof TermNode) {
                 TermNode n = (TermNode) u;
@@ -595,10 +595,10 @@ public class ThesaurusModule implements StudioModule {
                 String color = sel ? "#FFFFFF" : isNew ? "#4FE0D8" : "#E6EEF5";
                 StringBuilder sb = new StringBuilder("<html><font color='").append(color).append("'>").append(TermCard.esc(n.key)).append("</font>");
                 if (n.kind != null && !n.kind.isEmpty()) {
-                    sb.append(" <font color='#5C6B7A'>").append("G".equals(n.kind) ? "generisch" : "P".equals(n.kind) ? "Teil" : "Instanz").append("</font>");
+                    sb.append(" <font color='#8595A4'>").append("G".equals(n.kind) ? "generisch" : "P".equals(n.kind) ? "Teil" : "Instanz").append("</font>");
                 }
                 ThesModel.Ring r = draft == null ? null : draft.current().ring(n.key);
-                if (r != null && n.key.equals(r.pt)) sb.append(" <font color='#5C6B7A'>PT</font>");
+                if (r != null && n.key.equals(r.pt)) sb.append(" <font color='#8595A4'>PT</font>");
                 if (isNew) sb.append(" <font color='#4FE0D8'>neu</font>");
                 sb.append("</html>");
                 setText(sb.toString());

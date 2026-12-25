@@ -554,7 +554,7 @@ public class ClassifyModule implements StudioModule, ClassifyTab.Host {
             setBorder(new EmptyBorder(3, 0, 3, 0));
             if (u instanceof Group) {
                 Group g = (Group) u;
-                setText("<html><b>" + g.label + "</b> <font color='#5C6B7A'>" + g.count + "</font></html>");
+                setText("<html><b>" + g.label + "</b> <font color='#8595A4'>" + g.count + "</font></html>");
                 setIcon(FGlyph.TREE.asSwingIcon(14));
             } else if (u instanceof RuleIndex) {
                 RuleIndex r = (RuleIndex) u;

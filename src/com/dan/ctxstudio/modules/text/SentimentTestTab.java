@@ -179,12 +179,12 @@ final class SentimentTestTab extends SentimentTab {
                     + "trainierten Klassifizierer – der wertet jeden Index aus.");
         } else if (k.standard()) {
             hint.setText("<html>Standard · Sprache je Dokument erkannt und festgelegt"
-                    + " <font color='#5C6B7A'>· geprüft für Englisch und Deutsch</font></html>");
+                    + " <font color='#8595A4'>· geprüft für Englisch und Deutsch</font></html>");
             hint.setToolTipText("<html>Die Sitzung legt sich bei fast jeder AUTO_LEXER-Aktion auf die aktuelle NLS_LANGUAGE fest – danach rechnet<br>"
                     + "jede Gesamtbewertung in dieser Sprache. Das Studio erkennt deshalb die Sprache jedes Dokuments (POLICY_LANGUAGES mit dem Index)<br>"
                     + "und legt sie je Sprachgruppe gezielt fest. NLS steht danach wieder wie vorher.</html>");
         } else {
-            hint.setText("<html>Trainiert · <font color='#5C6B7A'>unabhängig von Sprache und NLS, wertet jeden Index aus</font></html>");
+            hint.setText("<html>Trainiert · <font color='#8595A4'>unabhängig von Sprache und NLS, wertet jeden Index aus</font></html>");
             hint.setToolTipText(null);
         }
     }
@@ -306,7 +306,7 @@ final class SentimentTestTab extends SentimentTab {
             }
         }
         if (firstError != null) s.append("<br><font color='#E04058'>").append(EntityTab.esc(firstError)).append("</font>");
-        s.append("<br><font color='#5C6B7A'>Doppelklick öffnet das Dokument im Modul Dokumente</font>");
+        s.append("<br><font color='#8595A4'>Doppelklick öffnet das Dokument im Modul Dokumente</font>");
         summary.setText(s.append("</html>").toString());
     }
 

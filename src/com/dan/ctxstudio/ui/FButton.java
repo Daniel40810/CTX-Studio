@@ -132,7 +132,7 @@ public class FButton extends JButton {
         int ty = cy + (fm.getAscent() - fm.getDescent()) / 2;
         g2.setColor(new Color(0, 0, 0, 90));
         g2.drawString(text, x, ty + 1);
-        g2.setColor(en ? getForeground() : FTheme.TEXT_MUTED);
+        g2.setColor(en ? getForeground() : FTheme.TEXT_OFF);
         g2.drawString(text, x, ty);
         g2.dispose();
     }

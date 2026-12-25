@@ -118,7 +118,7 @@ final class DictionaryTab extends EntityTab {
         if (dirty()) b.append(" · <font color='#F0A030'>noch nicht in Oracle geladen</font>");
         List<String> p = dict().problems();
         if (!p.isEmpty()) b.append("<br><font color='#E04058'>").append(esc(p.get(0))).append(p.size() > 1 ? " (+" + (p.size() - 1) + ")" : "").append("</font>");
-        b.append("<br><font color='#5C6B7A'>Kopie: ").append(esc(EntityDictionary.file(host.schema(), host.current().name).getPath())).append("</font>");
+        b.append("<br><font color='#8595A4'>Kopie: ").append(esc(EntityDictionary.file(host.schema(), host.current().name).getPath())).append("</font>");
         state.setText(b.append("</html>").toString());
     }
 

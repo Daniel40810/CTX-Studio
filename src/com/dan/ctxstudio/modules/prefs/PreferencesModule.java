@@ -1200,21 +1200,21 @@ public class PreferencesModule implements StudioModule {
             Object u = ((DefaultMutableTreeNode) value).getUserObject();
             if (u instanceof ClassNode) {
                 ClassNode c = (ClassNode) u;
-                setText("<html><b>" + label(c.cls) + "</b> <font color='#5C6B7A'>" + c.own + (c.system > 0 ? " + " + c.system : "") + "</font></html>");
+                setText("<html><b>" + label(c.cls) + "</b> <font color='#8595A4'>" + c.own + (c.system > 0 ? " + " + c.system : "") + "</font></html>");
                 setIcon(FGlyph.PREFERENCES.asSwingIcon(16));
             } else if (u instanceof TemplatesNode) {
-                setText("<html><b>Vorlagen</b> <font color='#5C6B7A'>" + ((TemplatesNode) u).count + "</font></html>");
+                setText("<html><b>Vorlagen</b> <font color='#8595A4'>" + ((TemplatesNode) u).count + "</font></html>");
                 setIcon(FGlyph.SCRIPT.asSwingIcon(16));
             } else if (u instanceof Template) {
                 Template tp = (Template) u;
-                setText("<html><font color='" + (sel ? "#FFFFFF" : "#E6EEF5") + "'>" + tp.name + "</font> <font color='#5C6B7A'>"
+                setText("<html><font color='" + (sel ? "#FFFFFF" : "#E6EEF5") + "'>" + tp.name + "</font> <font color='#8595A4'>"
                         + (tp.builtin ? "Werk · " : "") + tp.entries.size() + "</font></html>");
                 setIcon(FGlyph.SCRIPT.asSwingIcon(14));
             } else if (u instanceof CtxPreference) {
                 CtxPreference p = (CtxPreference) u;
                 boolean mine = isOwn(p);
                 String nameColor = sel ? "#FFFFFF" : mine ? "#E6EEF5" : "#8A9AAA";
-                setText("<html><font color='" + nameColor + "'>" + p.name + "</font> <font color='#5C6B7A'>"
+                setText("<html><font color='" + nameColor + "'>" + p.name + "</font> <font color='#8595A4'>"
                         + (mine ? "" : "CTXSYS · ") + p.object + "</font></html>");
                 setIcon((mine ? FGlyph.GEAR : FGlyph.DATABASE).asSwingIcon(14));
             }

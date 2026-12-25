@@ -154,7 +154,7 @@ public class ConnectionBar extends JPanel {
             int x = getWidth() - w - 2;
             RoundRectangle2D r = new RoundRectangle2D.Float(x, 4, w, getHeight() - 8, getHeight() - 8, getHeight() - 8);
             FTheme.glass(g2, r, 0f);
-            Color lamp = session == null ? FTheme.TEXT_MUTED : (session.isCtxAvailable() ? FTheme.OK : FTheme.WARN);
+            Color lamp = session == null ? FTheme.TEXT_OFF : (session.isCtxAvailable() ? FTheme.OK : FTheme.WARN);
             float a = session == null ? 0f : (float) (0.5 + 0.5 * Math.sin(pulse));
             int cy = getHeight() / 2;
             g2.setColor(FTheme.alpha(lamp, (int) (60 * a)));
